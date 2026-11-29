@@ -76,7 +76,7 @@ traces in minimal models}
 \author{Leslie P. Polzer}
 \newcommand{\authoraffiliation}{Independent Researcher}
 \newcommand{\authoremail}{polzer@fastmail.com}
-\date{November 25, 2026}
+\date{November 29, 2026}
 
 \makeatletter
 \renewcommand{\section}{%
@@ -545,16 +545,15 @@ Definition~\ref{def:generic-residue}: \(\mathcal{N}_{r,s}\) is the torus norm of
 the normalized singular vector and \(\mathcal{A}_{r,s}^{-1}\) its crossing scalar
 (Proposition~\ref{prop:imported-normalizations}).
 
-Throughout, \(t=b^2\), and \(h_{R,S}(t)\) denotes the Kac weight in this
-coordinate; this differs from~\cite[Section~7]{PolzerColliding2026}, where
-\(t=b-b_\star\).  The charge deformation in Section~\ref{sec:telescoping} is
+Throughout, \(T=b^2\), as in~\cite[Section~9]{PolzerColliding2026}, and
+\(h_{R,S}(T)\) denotes the Kac weight in this coordinate.  The charge deformation in Section~\ref{sec:telescoping} is
 \(b^2=b_\star^2+\delta\).  For \(b\in\mathbb{C}^\times\) we set \(Q=b+b^{-1}\),
-\(c(b)=1+6Q^2=13+6t+6t^{-1}\), and we extend the
+\(c(b)=1+6Q^2=13+6T+6T^{-1}\), and we extend the
 Kac weights of~\cite[Definition~3.1]{PolzerColliding2026} to all \(r,s\in\mathbb{Z}\):
 \begin{equation}\label{eq:kac-weight}
  h_{r,s}(b)
  :=\frac{Q^2-(rb+sb^{-1})^2}{4}
-  =\frac{(t+1)^2-(rt+s)^2}{4t},
+  =\frac{(T+1)^2-(rT+s)^2}{4T},
 \end{equation}
 so that \(h_{r,-s}(b)=h_{r,s}(b)+rs\).  When \(b_\star^2=-p'/p\) with
 coprime integers \(p,p'\geq2\), we have \(c_\star=c(b_\star)=1-6(p'-p)^2/(pp')\)
@@ -672,10 +671,10 @@ PBW coefficients polynomial in \((c,h)\); see also
 \cite[Propositions~5.1--5.2 and Corollary~5.2]{IoharaKoga2011},
 Proposition~\ref{prop:imported-normalizations} and
 Lemma~\ref{lem:regular-everywhere}.  Substituting the Laurent expressions of
-\(c(b)\) and \(h_{R,S}(b)\) in \(t=b^2\) gives Laurent polynomials in \(t\).
+\(c(b)\) and \(h_{R,S}(b)\) in \(T=b^2\) gives Laurent polynomials in \(T\).
 Their coefficients are rational: the normalized singular-vector equations
-have coefficients in \(\mathbb Q(t)\) and a unique solution, so the PBW
-coefficients lie in \(\mathbb Q(t)\cap\mathbb C[t,t^{-1}]=\mathbb Q[t,t^{-1}]\), which is part~(i).
+have coefficients in \(\mathbb Q(T)\) and a unique solution, so the PBW
+coefficients lie in \(\mathbb Q(T)\cap\mathbb C[T,T^{-1}]=\mathbb Q[T,T^{-1}]\), which is part~(i).
 Part~(ii) is Zamolodchikov's fusion polynomial
 \cite[\S5, (5.9)--(5.12)]{Zamolodchikov2004}; see also the
 fusion-polynomial display preceding (8) in
@@ -687,7 +686,8 @@ root list \eqref{eq:P-RS-roots}, set \(\Lambda_1=Rb+Sb^{-1}\).  Then
 
 \subsection{The braided orbit at minimal-model charges}
 
-The embedding diagram of Figure~\ref{fig:braided} is the braided form of the
+The embedding diagrams of Virasoro Verma modules are due to Feigin and
+Fuchs~\cite{FeiginFuchs1984}.  The embedding diagram of Figure~\ref{fig:braided} is the braided form of the
 Bernstein--Gelfand--Gelfand resolution.
 
 Fix coprime \(p,p'\geq2\), \(b_\star^2=-p'/p\), and an interior Kac weight
@@ -700,8 +700,8 @@ integers
   n^+_{2j+1}&:=2jpp'+n_1, &\qquad n^-_{2j+1}&:=2(j+1)pp'-n_1 \qquad (j\geq0),
  \end{aligned}
 \end{equation}
-(for \(k\geq1\) these are the Coulomb momenta written \(m^\pm_k\)
-in~\cite[Section~8]{PolzerColliding2026}; here \(m\) is a fusion index), and
+(for \(k\geq1\) these are the Coulomb momenta \(n^\pm_k\)
+of~\cite[Section~8]{PolzerColliding2026}), and
 the associated orbit weights
 \begin{equation}\label{eq:bgg-weights}
  \mu^\pm_k:=\frac{(n^\pm_k)^2-(p'-p)^2}{4pp'}, \qquad
@@ -752,10 +752,10 @@ Let \(\mu\in\mathcal{O}_{p,p'}(r,s)\) lie at layer \(k\geq0\).  Thus
    \(\kappa_i:=p'R_i-pS_i\in\{\pm n_\mu\}\) and \(\theta_i:=p'R_i+pS_i>0\) (\(i=1,2\)),
    we have
    \begin{equation}\label{eq:transverse-slope}
-    \left.\frac{d}{dt}\right|_{t=t_\star}
-    \bigl(h_{R_1,S_1}(t)-h_{R_2,S_2}(t)\bigr)
+    \left.\frac{d}{dT}\right|_{T=T_\star}
+    \bigl(h_{R_1,S_1}(T)-h_{R_2,S_2}(T)\bigr)
     =\frac{\kappa_2\theta_2-\kappa_1\theta_1}{4p'^2}\neq0,
-    \qquad t_\star=-\frac{p'}{p}.
+    \qquad T_\star=-\frac{p'}{p}.
    \end{equation}
    Moreover, \(\max(\ell^+_1,\ell^-_1)<\min(\ell^+_2,\ell^-_2)\).
 \end{enumerate}
@@ -769,7 +769,7 @@ and Theorem~6.3]{IoharaKoga2011}.  Since \(n_\mu\equiv\pm n_0\) or
 Hence the line \(p'x-py=n_\mu\) meets neither axis at an integer point, which
 places \(M(c_\star,\mu)\) in Class~\(\mathrm{III}_-\).  The fixed-\(c\) line
 \(c=c_\star\) is transverse to every Kac curve through \((c_\star,\mu)\),
-because \(dc/dt=6(1-t^{-2})\neq0\) at \(t_\star=-p'/p<0\).
+because \(dc/dT=6(1-T^{-2})\neq0\) at \(T_\star=-p'/p<0\).
 For part~(ii), \(h_{R,S}(b_\star)=\mu\) and \(h_{R,-S}(b_\star)=\nu\) are
 equivalent by \eqref{eq:mm-weight} to \(p'R+pS=n_\nu\) and
 \(p'R-pS=\sigma n_\mu\) for some \(\sigma\in\{+1,-1\}\), i.e.\
@@ -803,11 +803,11 @@ and Lemma~\ref{lem:regular-everywhere} gives its specialization at
 For part~(iv), \(R_1S_1=R_2S_2\) would mean \(n^+_{k+1}=n^-_{k+1}\), which
 requires \(n_0=0\) (for \(k+1\) even) or \(n_1=pp'\) (for \(k+1\) odd), both
 impossible since \(0<r<p\), \(0<s<p'\), and \(\gcd(p,p')=1\).  Differentiating
-\(h_{R,S}(t)=\frac{1-R^2}{4}t+\frac{1-RS}{2}+\frac{1-S^2}{4t}\) gives
-\(h'_{R,S}(t)=\frac{1-R^2}{4}-\frac{1-S^2}{4t^2}\), so at \(t_\star=-p'/p\),
+\(h_{R,S}(T)=\frac{1-R^2}{4}T+\frac{1-RS}{2}+\frac{1-S^2}{4T}\) gives
+\(h'_{R,S}(T)=\frac{1-R^2}{4}-\frac{1-S^2}{4T^2}\), so at \(T_\star=-p'/p\),
 \[
- 4p'^2\left.\frac{d}{dt}\right|_{t=t_\star}
- \bigl(h_{R_1,S_1}(t)-h_{R_2,S_2}(t)\bigr)
+ 4p'^2\left.\frac{d}{dT}\right|_{T=T_\star}
+ \bigl(h_{R_1,S_1}(T)-h_{R_2,S_2}(T)\bigr)
  =p'^2(R_2^2-R_1^2)-p^2(S_2^2-S_1^2)
  =\kappa_2\theta_2-\kappa_1\theta_1.
 \]
@@ -915,7 +915,7 @@ Moreover:
 \end{theorem}
 
 \begin{theorem}[First-layer ratio at generic charge]\label{thm:first-layer-ratio}
-Let \(b\in\mathbb{C}^\times\) be generic, put \(t=b^2\), fix integers
+Let \(b\in\mathbb{C}^\times\) be generic, put \(T=b^2\), fix integers
 \(R,S\geq1\), and let \(0\leq k\leq R-1\) and \(0\leq m\leq S-1\) with
 \(d=h_{2k+1,2m+1}(b)\).  Let \(\chi_{R,S}(b)\in M(c(b),h_{R,S}(b))_{RS}\) be
 the nonzero singular vector.  In~\eqref{eq:box-formula} below, the
@@ -927,27 +927,28 @@ Lemma~\ref{lem:singular-crossing}.  Let
 Then
 \begin{equation}\label{eq:box-formula}
  \begin{aligned}
- c_{R,S}(t;2k+1,2m+1)
+ c_{R,S}(T;2k+1,2m+1)
  &:=\frac{\left.\partial_\Delta\right|_{\Delta=h_{R,S}(b)}
          \rho_{\Delta,d}(\chi_{R,S},\chi_{R,S})}
         {\left.\partial_\Delta\right|_{\Delta=h_{R,S}(b)}
          B_\Delta(\chi_{R,S},\chi_{R,S})}\\
  &=\frac{\displaystyle\prod_{(a,e)\in\mathrm{Rect}_{R,S}\setminus\{(-k,-m)\}}
-        \bigl((a+k)t+(e+m)\bigr)}
+        \bigl((a+k)T+(e+m)\bigr)}
        {\displaystyle\prod_{(a,e)\in\mathrm{Rect}_{R,S}\setminus\{(0,0)\}}
-        (at+e)}.
+        (aT+e)}.
  \end{aligned}
 \end{equation}
-Moreover, setting \(\varpi_{R,S}=(Rb+Sb^{-1})/2\) and
-\(\varpi_{R,-S}=(Rb-Sb^{-1})/2\), this rational function factorizes as
-\(c_{R,S}(t;2k+1,2m+1)=\Psi_{2k+1,2m+1}(\varpi_{R,-S};b)/\Psi_{2k+1,2m+1}(\varpi_{R,S};b)\),
+Moreover, with the momenta \(\Lambda_{R,S}=Rb+Sb^{-1}\) and
+\(\Lambda_{R,-S}=Rb-Sb^{-1}\) of \(h_{R,S}(b)\) and \(h_{R,-S}(b)\) (so that
+\(h_{R,\pm S}(b)=(Q^2-\Lambda_{R,\pm S}^2)/4\)), this rational function factorizes as
+\(c_{R,S}(T;2k+1,2m+1)=\Psi_{2k+1,2m+1}(\Lambda_{R,-S};b)/\Psi_{2k+1,2m+1}(\Lambda_{R,S};b)\),
 where
 \begin{equation}\label{eq:gamma-potential}
  \begin{aligned}
-  \Psi_{2k+1,2m+1}(\varpi;b)
-  :=\prod_{j=1}^m&\frac{1}{\Gamma\bigl(1+\tfrac{2\varpi}{b}+\tfrac{j}{b^2}\bigr)
-                           \Gamma\bigl(1-\tfrac{2\varpi}{b}+\tfrac{j}{b^2}\bigr)}\\
-   \times\prod_{i=1}^k&\frac{1}{\Gamma(1+2\varpi b+ib^2+m)\,\Gamma(1-2\varpi b+ib^2+m)}.
+  \Psi_{2k+1,2m+1}(\Lambda;b)
+  :=\prod_{j=1}^m&\frac{1}{\Gamma\bigl(1+\tfrac{\Lambda}{b}+\tfrac{j}{b^2}\bigr)
+                           \Gamma\bigl(1-\tfrac{\Lambda}{b}+\tfrac{j}{b^2}\bigr)}\\
+   \times\prod_{i=1}^k&\frac{1}{\Gamma(1+\Lambda b+ib^2+m)\,\Gamma(1-\Lambda b+ib^2+m)}.
  \end{aligned}
 \end{equation}
 \end{theorem}
@@ -968,7 +969,7 @@ momentum \(n_\mu\) from~\eqref{eq:bgg-momenta}: \(n_\lambda=n_0\) and
  \end{aligned}
 \end{equation}
 the value of~\eqref{eq:gamma-potential} at \(b=b_\star\) and
-\(2\varpi/b_\star=n_\mu/p'\).  No Gamma argument in~\eqref{eq:psi-star} is a
+\(\Lambda/b_\star=n_\mu/p'\).  No Gamma argument in~\eqref{eq:psi-star} is a
 nonpositive integer, so \(\Psi^\star_{2k+1,2m+1}(\mu)\) is finite and nonzero
 (proof of Proposition~\ref{prop:bgg-cocycle}).  For
 \(\mu,\xi\in\mathcal O_{p,p'}(r,s)\) define the ratio
@@ -1421,7 +1422,7 @@ derivative of \(P_{R,S}\) times a value of \(P_{R,S}\), and dividing the cases
 factorization through \(\Psi_{2k+1,2m+1}\) then follows from
 \(\Gamma(z+1)=z\Gamma(z)\).
 
-Fix generic \(b\in\mathbb{C}^\times\), \(t=b^2\), \(R,S\geq1\), and
+Fix generic \(b\in\mathbb{C}^\times\), \(T=b^2\), \(R,S\geq1\), and
 \(0\leq k\leq R-1\), \(0\leq m\leq S-1\).  Let \(\mathcal{X}_{R,S}\in U(\Vir_-)_{RS}\)
 be the constant-coefficient PBW operator such that
 \(\chi_{R,S}(b)=\mathcal{X}_{R,S}v_{h_{R,S}(b)}\).  For any \(d\in\mathbb{C}\),
@@ -1480,7 +1481,7 @@ Dividing \eqref{eq:f-diag-deriv} for \(d=h_{2k+1,2m+1}(b)\) by
 \eqref{eq:f-diag-deriv} for \(d=0\) cancels \(2C_{R,S}(b)^2\) identically:
 \begin{equation}\label{eq:ratio-from-P}
  \begin{aligned}
- c_{R,S}(t;2k+1,2m+1)
+ c_{R,S}(T;2k+1,2m+1)
  &=\frac{\left.\partial_{\Delta_1}\right|_{\Delta_1=h_{R,S}(b)}
         P_{R,S}(b;\Delta_1,h_{2k+1,2m+1}(b))}
        {\left.\partial_{\Delta_1}\right|_{\Delta_1=h_{R,S}(b)}
@@ -1493,31 +1494,31 @@ Dividing \eqref{eq:f-diag-deriv} for \(d=h_{2k+1,2m+1}(b)\) by
 
 To evaluate \eqref{eq:ratio-from-P}, rescale the momenta in
 \eqref{eq:P-RS-def} by \(L_i:=b\Lambda_i\).  Then
-\(\Delta_1=(Q^2-L_1^2/t)/4\), and the chain rule gives
-\(\partial_{\Delta_1}=(-2t/L_1)\partial_{L_1}\).  Put \(L_{\mathrm{in}}:=Rt+S\).
-The prefactor \(-2t/L_{\mathrm{in}}\) cancels between the numerator and the
+\(\Delta_1=(Q^2-L_1^2/T)/4\), and the chain rule gives
+\(\partial_{\Delta_1}=(-2T/L_1)\partial_{L_1}\).  Put \(L_{\mathrm{in}}:=RT+S\).
+The prefactor \(-2T/L_{\mathrm{in}}\) cancels between the numerator and the
 denominator of \eqref{eq:ratio-from-P}.  Put
-\(L_{\mathrm{out}}:=Rt-S\) and \(L_d:=(2k+1)t+(2m+1)\).  At generic \(t\), the
+\(L_{\mathrm{out}}:=RT-S\) and \(L_d:=(2k+1)T+(2m+1)\).  At generic \(T\), the
 factorized product \(P_{R,S}(b;\Delta_1,d)\) in \eqref{eq:P-RS-def} has a
 unique vanishing linear factor at \(L_1=L_{\mathrm{in}}\), namely
-\(L_1-L_d+j_0t+l_0\) with \((j_0,l_0)=(2k+1-R,2m+1-S)\), whose
+\(L_1-L_d+j_0T+l_0\) with \((j_0,l_0)=(2k+1-R,2m+1-S)\), whose
 \(L_1\)-derivative is \(1\).  The remaining \(4RS-1\) linear factors of
 \(\partial_{L_1}P_{R,S}|_{L_{\mathrm{in}}}\cdot P_{R,S}|_{L_{\mathrm{out}}}\),
 apart from a power of \(2b\) independent of \((k,m)\), fall into four
 quadrants indexed by
 \((j,l)\in\{1-R,3-R,\ldots,R-1\}\times\{1-S,3-S,\ldots,S-1\}\):
 \begin{align*}
- \tfrac{1}{2}(L_{\mathrm{in}}+L_d+p't+l)
- &=(a+k)t+(e+m),
+ \tfrac{1}{2}(L_{\mathrm{in}}+L_d+p'T+l)
+ &=(a+k)T+(e+m),
  \quad (a,e)\in[1,R]\times[1,S],\\
- -\tfrac{1}{2}(L_{\mathrm{in}}-L_d+p't+l)
- &=(a+k)t+(e+m),
+ -\tfrac{1}{2}(L_{\mathrm{in}}-L_d+p'T+l)
+ &=(a+k)T+(e+m),
  \quad (a,e)\in[1-R,0]\times[1-S,0],\\
- \tfrac{1}{2}(L_{\mathrm{out}}+L_d+p't+l)
- &=(a+k)t+(e+m),
+ \tfrac{1}{2}(L_{\mathrm{out}}+L_d+p'T+l)
+ &=(a+k)T+(e+m),
  \quad (a,e)\in[1,R]\times[1-S,0],\\
- -\tfrac{1}{2}(L_{\mathrm{out}}-L_d+p't+l)
- &=(a+k)t+(e+m),
+ -\tfrac{1}{2}(L_{\mathrm{out}}-L_d+p'T+l)
+ &=(a+k)T+(e+m),
  \quad (a,e)\in[1-R,0]\times[1,S],
 \end{align*}
 where the four bijections are, respectively,
@@ -1537,32 +1538,34 @@ intersection between the two boxes in \eqref{eq:box-formula} in two steps:
 first shift \(e\) by \(m\) at fixed \(a\in[1-R,R]\), then shift \(a\) by \(k\)
 at fixed \(e\in[1-S+m,S+m]\).  This writes \eqref{eq:box-formula} as
 \begin{equation}\label{eq:two-step-box}
- c_{R,S}(t;2k+1,2m+1)
- =\left(\prod_{j=1}^m\prod_{a=1-R}^R\frac{at+S+j}{at-S+j}\right)
-  \left(\prod_{i=1}^k\prod_{e=1-S+m}^{S+m}\frac{(R+i)t+e}{(-R+i)t+e}\right).
+ c_{R,S}(T;2k+1,2m+1)
+ =\left(\prod_{j=1}^m\prod_{a=1-R}^R\frac{aT+S+j}{aT-S+j}\right)
+  \left(\prod_{i=1}^k\prod_{e=1-S+m}^{S+m}\frac{(R+i)T+e}{(-R+i)T+e}\right).
 \end{equation}
-Set \(x_{\mathrm{in}}:=2\varpi_{R,S}/b=R+S/t\), \(x_{\mathrm{out}}:=2\varpi_{R,-S}/b=R-S/t\),
-\(y_{\mathrm{in}}:=2\varpi_{R,S}b=Rt+S\), and \(y_{\mathrm{out}}:=2\varpi_{R,-S}b=Rt-S\).
+Set \(x_{\mathrm{in}}:=\Lambda_{R,S}/b=R+S/T\), \(x_{\mathrm{out}}:=\Lambda_{R,-S}/b=R-S/T\),
+\(y_{\mathrm{in}}:=\Lambda_{R,S}b=RT+S\), and \(y_{\mathrm{out}}:=\Lambda_{R,-S}b=RT-S\).
 The paired Gamma arguments differ by positive integers:
 \begin{align*}
- (1+x_{\mathrm{in}}+j/t)-(1-x_{\mathrm{out}}+j/t)
- &=(1+x_{\mathrm{out}}+j/t)-(1-x_{\mathrm{in}}+j/t)=2R,\\
- (1+y_{\mathrm{in}}+it+m)-(1+y_{\mathrm{out}}+it+m)
- &=(1-y_{\mathrm{out}}+it+m)-(1-y_{\mathrm{in}}+it+m)=2S.
+ (1+x_{\mathrm{in}}+j/T)-(1-x_{\mathrm{out}}+j/T)
+ &=(1+x_{\mathrm{out}}+j/T)-(1-x_{\mathrm{in}}+j/T)\\
+ &=2R,\\
+ (1+y_{\mathrm{in}}+iT+m)-(1+y_{\mathrm{out}}+iT+m)
+ &=(1-y_{\mathrm{out}}+iT+m)-(1-y_{\mathrm{in}}+iT+m)\\
+ &=2S.
 \end{align*}
 Iterating \(\Gamma(z+1)=z\Gamma(z)\) therefore gives
 \begin{align*}
- \prod_{a=1-R}^R\frac{a+(S+j)/t}{a+(-S+j)/t}
- &=\frac{\Gamma(1+x_{\mathrm{in}}+j/t)}{\Gamma(1-x_{\mathrm{out}}+j/t)}
-   \frac{\Gamma(1-x_{\mathrm{in}}+j/t)}{\Gamma(1+x_{\mathrm{out}}+j/t)},\\
- \prod_{e=1-S+m}^{S+m}\frac{(R+i)t+e}{(-R+i)t+e}
- &=\frac{\Gamma(1+y_{\mathrm{in}}+it+m)}{\Gamma(1+y_{\mathrm{out}}+it+m)}
-   \frac{\Gamma(1-y_{\mathrm{in}}+it+m)}{\Gamma(1-y_{\mathrm{out}}+it+m)}.
+ \prod_{a=1-R}^R\frac{a+(S+j)/T}{a+(-S+j)/T}
+ &=\frac{\Gamma(1+x_{\mathrm{in}}+j/T)}{\Gamma(1-x_{\mathrm{out}}+j/T)}
+   \frac{\Gamma(1-x_{\mathrm{in}}+j/T)}{\Gamma(1+x_{\mathrm{out}}+j/T)},\\
+ \prod_{e=1-S+m}^{S+m}\frac{(R+i)T+e}{(-R+i)T+e}
+ &=\frac{\Gamma(1+y_{\mathrm{in}}+iT+m)}{\Gamma(1+y_{\mathrm{out}}+iT+m)}
+   \frac{\Gamma(1-y_{\mathrm{in}}+iT+m)}{\Gamma(1-y_{\mathrm{out}}+iT+m)}.
 \end{align*}
 Multiplying over \(j=1,\ldots,m\) and \(i=1,\ldots,k\) gives
 \[
- c_{R,S}(t;2k+1,2m+1)
- =\frac{\Psi_{2k+1,2m+1}(\varpi_{R,-S};b)}{\Psi_{2k+1,2m+1}(\varpi_{R,S};b)}.
+ c_{R,S}(T;2k+1,2m+1)
+ =\frac{\Psi_{2k+1,2m+1}(\Lambda_{R,-S};b)}{\Psi_{2k+1,2m+1}(\Lambda_{R,S};b)}.
 \]
 \end{proof}
 
@@ -1616,12 +1619,13 @@ then \(a\equiv r+i\in\{r+1,\ldots,p-1\}\) (when \(R\equiv r\pmod p\)) or
 \eqref{eq:reduced-box-mm}.
 
 For~(ii), set \(z_\mu:=n_\mu/p'\) for each \(\mu\in\mathcal{O}_{p,p'}(r,s)\)
-(so \(2\varpi_\mu/b_\star=\pm z_\mu\) and \(2\varpi_\mu b_\star=\pm t_\star z_\mu=\mp n_\mu/p\)),
+(so a momentum \(\Lambda_\mu\) of \(\mu\), with \(\mu=(Q_\star^2-\Lambda_\mu^2)/4\) and
+\(Q_\star=b_\star+b_\star^{-1}\), has \(\Lambda_\mu/b_\star=\pm z_\mu\) and \(\Lambda_\mu b_\star=\pm T_\star z_\mu=\mp n_\mu/p\)),
 and evaluate the Gamma product \eqref{eq:gamma-potential} at
 \(b=b_\star\):
 \[
  \begin{aligned}
- \Psi_{2k+1,2m+1}(\varpi_\mu;b_\star)
+ \Psi_{2k+1,2m+1}(\Lambda_\mu;b_\star)
  &=\prod_{j=1}^m\frac{1}{\Gamma\bigl(1+\tfrac{n_\mu-jp}{p'}\bigr)
                          \Gamma\bigl(1+\tfrac{-n_\mu-jp}{p'}\bigr)}\\
  &\quad\times\prod_{i=1}^k\frac{1}{\Gamma\bigl(1+m+\tfrac{-n_\mu-ip'}{p}\bigr)
@@ -1637,21 +1641,21 @@ None of the Gamma arguments is an integer.  By \eqref{eq:bgg-momenta},
 \(1\leq i\leq k<\min(r,p-r)\), which is impossible because
 \(1\leq r-i\leq r-1<p\) and \(2\leq r+i\leq p-1<p\).  Since \(\Gamma\) has no
 zeros and has poles only at \(\mathbb{Z}_{\leq0}\), every factor in
-\(\Psi_{2k+1,2m+1}(\varpi_\mu;b_\star)\) is finite and nonzero, so
-\(\Psi_{2k+1,2m+1}(\varpi_\mu;b_\star)\in\mathbb{C}^\times\).  Since
-\eqref{eq:gamma-potential} is even in \(\varpi\), this value depends only on
+\(\Psi_{2k+1,2m+1}(\Lambda_\mu;b_\star)\) is finite and nonzero, so
+\(\Psi_{2k+1,2m+1}(\Lambda_\mu;b_\star)\in\mathbb{C}^\times\).  Since
+\eqref{eq:gamma-potential} is even in \(\Lambda\), this value depends only on
 \(\mu\); it is \(\Psi^\star_{2k+1,2m+1}(\mu)\) of~\eqref{eq:psi-star}.
 
 For any primitive arrow \(\alpha\to\beta\) of label \((R,S)\) with
 \(p'R-pS=\sigma n_\alpha\) (\(\sigma\in\{+1,-1\}\)) and \(p'R+pS=n_\beta\),
-we have \(R+S/t_\star=\sigma n_\alpha/p'\), \(R-S/t_\star=n_\beta/p'\),
-\(Rt_\star+S=-\sigma n_\alpha/p\), and \(Rt_\star-S=-n_\beta/p\).  Since
+we have \(R+S/T_\star=\sigma n_\alpha/p'\), \(R-S/T_\star=n_\beta/p'\),
+\(RT_\star+S=-\sigma n_\alpha/p\), and \(RT_\star-S=-n_\beta/p\).  Since
 every Gamma value is finite and nonzero, the \(\Gamma(z+1)=z\Gamma(z)\)
 telescoping in the proof of Theorem~\ref{thm:first-layer-ratio} holds pointwise
-at \(t=t_\star=-p'/p\), giving
+at \(T=T_\star=-p'/p\), giving
 \begin{equation}\label{eq:arrow-is-psi-ratio}
  c_{R,S}\Bigl(-\frac{p'}{p};2k+1,2m+1\Bigr)
- =\frac{\Psi_{2k+1,2m+1}(\varpi_\beta;b_\star)}{\Psi_{2k+1,2m+1}(\varpi_\alpha;b_\star)}
+ =\frac{\Psi_{2k+1,2m+1}(\Lambda_\beta;b_\star)}{\Psi_{2k+1,2m+1}(\Lambda_\alpha;b_\star)}
  =\frac{\Psi^\star_{2k+1,2m+1}(\beta)}{\Psi^\star_{2k+1,2m+1}(\alpha)},
 \end{equation}
 which is~\eqref{eq:diamond-cocycle}.  Along a directed path from \(\mu\) to
@@ -1712,15 +1716,15 @@ step (Step~3), so the trace over the quotient tends to the irreducible trace at
 \(\mu\) plus \(\Omega_{u,v}(\mu\to\nu_2)\) times the irreducible trace at
 \(\nu_2\) (Step~4).
 
-Set \(t_0:=b_\star^2=-p'/p\).  Let \(\delta\) be a formal deformation
-parameter, with \(t(\delta):=t_0+\delta\) and \(b(\delta):=\sqrt{t(\delta)}\) near
+Set \(T_0:=b_\star^2=-p'/p\).  Let \(\delta\) be a formal deformation
+parameter, with \(T(\delta):=T_0+\delta\) and \(b(\delta):=\sqrt{T(\delta)}\) near
 \(b_\star\).  Put \(\Delta_1(\delta):=h_{R_1,S_1}(b(\delta))\),
 \(\Delta_2(\delta):=h_{R_2,S_2}(b(\delta))\), and
 \(d(\delta):=h_{2k+1,2m+1}(b(\delta))\).  By Lemma~\ref{lem:bgg-arrows}(iii),
 \(0\leq k<R_i\) and \(0\leq m<S_i\) for \(i=1,2\).
 
 \emph{Step 1: Generic-\(\delta\) splitting.}
-Fix generic \(\delta\neq0\) so that \(t(\delta)\) is irrational.  Then the module
+Fix generic \(\delta\neq0\) so that \(T(\delta)\) is irrational.  Then the module
 \(M\bigl(c(b(\delta)),\Delta_1(\delta)\bigr)\) has a unique proper nonzero
 submodule, generated by the singular vector \(\chi_{R_1,S_1}(b(\delta))\), which
 has weight \(h_{R_1,-S_1}(b(\delta))=\Delta_1(\delta)+R_1S_1\).  Denote its
@@ -1745,7 +1749,7 @@ generic \(\delta\neq0\),
  \begin{aligned}
   F_N\bigl(c(b(\delta)),\Delta_1(\delta),d(\delta)\bigr)
   &=\Tr_{V_{R_1,S_1}(b(\delta))_N}\bigl(V_{d(\delta)}(1)\bigr)\\
-  &\quad+c_{R_1,S_1}(t(\delta);u,v)\,
+  &\quad+c_{R_1,S_1}(T(\delta);u,v)\,
     F_{N-R_1S_1}\bigl(c(b(\delta)),h_{R_1,-S_1}(b(\delta)),d(\delta)\bigr).
  \end{aligned}
 \end{equation}
@@ -1793,35 +1797,35 @@ elements of \(\mathcal{J}_\delta^{(i)}\).  Each \(J_\delta^i\) is a \(\Vir\)-sub
 irreducible, \(J_\delta^2\) is either \(L(c_\star,\nu_2)\) or \(0\).
 Let \(w_2(\delta)\in\mathcal{V}_{R_2S_2}\) be the image of
 \(\chi_{R_2,S_2}(b(\delta))\in M(c(b(\delta)),\Delta_1(\delta))_{R_2S_2}\)
-(written with PBW coefficients polynomial in \(t(\delta),t(\delta)^{-1}\)).
+(written with PBW coefficients polynomial in \(T(\delta),T(\delta)^{-1}\)).
 Consider the two-variable regular functions
 \[
  \begin{aligned}
- g_B(t,\Delta)&:=B_{c(b),\Delta}\bigl(\chi_{R_2,S_2}(b),\chi_{R_2,S_2}(b)\bigr),\\
- g_\rho(t,\Delta)&:=\rho_{c(b),\Delta,h_{u,v}(b)}\bigl(\chi_{R_2,S_2}(b),\chi_{R_2,S_2}(b)\bigr),
+ g_B(T,\Delta)&:=B_{c(b),\Delta}\bigl(\chi_{R_2,S_2}(b),\chi_{R_2,S_2}(b)\bigr),\\
+ g_\rho(T,\Delta)&:=\rho_{c(b),\Delta,h_{u,v}(b)}\bigl(\chi_{R_2,S_2}(b),\chi_{R_2,S_2}(b)\bigr),
  \end{aligned}
 \]
-where \(b=\sqrt{t}\).  On \(\Delta=h_{R_2,S_2}(t)\), singularity of
+where \(b=\sqrt{T}\).  On \(\Delta=h_{R_2,S_2}(T)\), singularity of
 \(\chi_{R_2,S_2}(b)\) gives \(g_B=0\), and the ranges \(0\leq k<R_2\),
 \(0\leq m<S_2\) give \(g_\rho=0\).  Hence
-\(g_B(t,\Delta)=(\Delta-h_{R_2,S_2}(t))\tilde g_B(t,\Delta)\) and
-\(g_\rho(t,\Delta)=(\Delta-h_{R_2,S_2}(t))\tilde g_\rho(t,\Delta)\), with
-\(\tilde g_B\) and \(\tilde g_\rho\) regular at \((t_0,\mu)\).  By
+\(g_B(T,\Delta)=(\Delta-h_{R_2,S_2}(T))\tilde g_B(T,\Delta)\) and
+\(g_\rho(T,\Delta)=(\Delta-h_{R_2,S_2}(T))\tilde g_\rho(T,\Delta)\), with
+\(\tilde g_B\) and \(\tilde g_\rho\) regular at \((T_0,\mu)\).  By
 Lemma~\ref{lem:bgg-arrows}(iii),
-\(\tilde g_B(t_0,\mu)=\gamma_{R_2,S_2}(b_\star)\neq0\).  By
+\(\tilde g_B(T_0,\mu)=\gamma_{R_2,S_2}(b_\star)\neq0\).  By
 \eqref{eq:transverse-slope},
 \(\Delta_1(\delta)-\Delta_2(\delta)=\alpha\delta+O(\delta^2)\) with
 \(\alpha=(\kappa_2\theta_2-\kappa_1\theta_1)/(4p'^2)\neq0\), in the notation of
 Lemma~\ref{lem:bgg-arrows}.  Evaluating along
-\((t,\Delta)=(t_0+\delta,\Delta_1(\delta))\) gives
+\((T,\Delta)=(T_0+\delta,\Delta_1(\delta))\) gives
 \begin{equation}\label{eq:tau-deriv-chain}
  \begin{aligned}
   \bar B_{V,\delta}(w_2(\delta),w_2(\delta))
-  &=g_B(t_0+\delta,\Delta_1(\delta))
+  &=g_B(T_0+\delta,\Delta_1(\delta))
    =\alpha\,\gamma_{R_2,S_2}(b_\star)\,\delta+O(\delta^2),\\
   \bar\rho_{V,\delta}(w_2(\delta),w_2(\delta))
-  &=g_\rho(t_0+\delta,\Delta_1(\delta))
-   =\alpha\,\tilde g_\rho(t_0,\mu)\,\delta+O(\delta^2).
+  &=g_\rho(T_0+\delta,\Delta_1(\delta))
+   =\alpha\,\tilde g_\rho(T_0,\mu)\,\delta+O(\delta^2).
  \end{aligned}
 \end{equation}
 Any other lift of \(w_2(0)\) to \(\mathcal{V}_{R_2S_2}\) has the form
@@ -1860,15 +1864,15 @@ The term
 on \(L(c_\star,\nu_2)\).  By uniqueness of the contravariant and primary forms
 on the irreducible quotient \(L(c_\star,\nu_2)\), we have
 \(\bar B^{(1)}_\delta=\alpha\,\gamma_{R_2,S_2}(b_\star)\,\bar B_{L(\nu_2)}\) and
-\(\bar\rho^{(1)}_\delta=\alpha\,\tilde g_\rho(t_0,\mu)\,\bar\rho_{L(\nu_2),d_\star}\).
+\(\bar\rho^{(1)}_\delta=\alpha\,\tilde g_\rho(T_0,\mu)\,\bar\rho_{L(\nu_2),d_\star}\).
 Both \(\gamma_{R_2,S_2}(b_\star)\) and the reduced box denominator of
-Proposition~\ref{prop:bgg-cocycle}(i) are nonzero at \(t=t_0\), so the
+Proposition~\ref{prop:bgg-cocycle}(i) are nonzero at \(T=T_0\), so the
 rational identity of Theorem~\ref{thm:first-layer-ratio} specializes there,
 and the ratio of the two forms is
 \[
- \frac{\alpha\,\tilde g_\rho(t_0,\mu)}{\alpha\,\gamma_{R_2,S_2}(b_\star)}
- =\frac{\tilde g_\rho(t_0,\mu)}{\gamma_{R_2,S_2}(b_\star)}
- =c_{R_2,S_2}(t_0;u,v)
+ \frac{\alpha\,\tilde g_\rho(T_0,\mu)}{\alpha\,\gamma_{R_2,S_2}(b_\star)}
+ =\frac{\tilde g_\rho(T_0,\mu)}{\gamma_{R_2,S_2}(b_\star)}
+ =c_{R_2,S_2}(T_0;u,v)
  =\Omega_{u,v}(\mu\to\nu_2),
 \]
 the last equality by Proposition~\ref{prop:bgg-cocycle}(ii).
@@ -1992,8 +1996,8 @@ and \(2m\leq2\min(s,p'-s)-2\leq p'-2\).  We check
 the three obstructions for the active labels \((R,S)\) with \(1\leq S\leq m\):
 \begin{enumerate}
  \item \emph{No \(b\)-poles in \(\mathcal{R}_{R,S}(b,d(b))\) at \(b=b_\star\):}
-   the denominator factors of \(\mathcal{A}_{R,S}(b)\) are \(ab+eb^{-1}=(at+e)/b\) with
-   \(1-S\leq e\leq S\) and \((a,e)\neq(0,0)\).  At \(t_\star=-p'/p\),
+   the denominator factors of \(\mathcal{A}_{R,S}(b)\) are \(ab+eb^{-1}=(aT+e)/b\) with
+   \(1-S\leq e\leq S\) and \((a,e)\neq(0,0)\).  At \(T_\star=-p'/p\),
    \(pe-p'a=0\) requires \(p'\mid e\).  Since \(|e|\leq S\leq m<p'/2\), this
    forces \(e=0\) and hence \(a=0\), which is excluded.
  \item \emph{No primary collisions:}
@@ -2021,7 +2025,7 @@ truncated recursion for \(H_N(c_\star,\mu,d_\star)\) is nonzero at
 
 \subsection{Ising model \texorpdfstring{\((3,4)\), \(\lambda=1/16\), \(d=1/2\)}{(3,4), lambda=1/16, d=1/2}}
 
-Here \(c_\star=1/2\), \(t_\star=-4/3\), \((r,s)=(1,2)\), and
+Here \(c_\star=1/2\), \(T_\star=-4/3\), \((r,s)=(1,2)\), and
 \(\mathcal{F}_{3,4}(1,2)=\{h_{1,1},h_{1,3}\}=\{0,1/2\}\).  At \(d=h_{1,3}=1/2\)
 (\(k=0,m=1\)), the levels \(\ell\) and signed ratios
 \((-1)^j\Omega_{1,3}(\lambda\to\mu^\pm_j)\) through level \(30\) (Jantzen
@@ -2073,7 +2077,7 @@ of Verma blocks weighted by the ratios \(\Omega\) in the table.
 
 \subsection{Lee--Yang model \texorpdfstring{\((2,5)\), \(\lambda=-1/5\), \(d=-1/5\)}{(2,5), lambda=-1/5, d=-1/5}}
 
-Here \(c_\star=-22/5\), \(t_\star=-5/2\), \((r,s)=(1,2)\), and
+Here \(c_\star=-22/5\), \(T_\star=-5/2\), \((r,s)=(1,2)\), and
 \(\mathcal{F}_{2,5}(1,2)=\{0,-1/5\}\) with \(d=-1/5=h_{1,3}(b_\star)\)
 (\(k=0,m=1\)).  The level shifts and signed ratios through
 level \(25\) (layers
@@ -2119,7 +2123,7 @@ level-\(2\) torus form
 
 \subsection{Tricritical Ising model \texorpdfstring{\((4,5)\), \(\lambda=3/80\)}{(4,5), lambda=3/80}, two-index fusion}
 
-Let \((p,p')=(4,5)\), so that \(c_\star=7/10\) and \(t_\star=-5/4\), and take
+Let \((p,p')=(4,5)\), so that \(c_\star=7/10\) and \(T_\star=-5/4\), and take
 \((r,s)=(2,2)\).  Then \(\lambda=h_{2,2}=3/80\), \(\ell^+_1=4\) and
 \(\ell^-_1=6\).  The fusion set \eqref{eq:fusion-set} has four elements:
 \(\mathcal{F}_{4,5}(2,2)=\{h_{1,1},h_{1,3},h_{3,1},h_{3,3}\}=\{0,\frac{3}{5},\frac{3}{2},\frac{1}{10}\}\).
@@ -2200,9 +2204,9 @@ following two results.
    \((r,s)=(1,3)\), \(d=h_{1,5}=8/5\), \(P_{1,3}(d)=0\) gives \(\ord_xF_3=0\)
    and \(P_{2,2}(d)\neq0\) gives \(\ord_xF_4=-1\).
  \item Theorem~\ref{thm:first-layer-ratio} at four choices of
-   \((R,S;k,m)\), computed from the two-weight Ward identity at \(t=3/5\),
+   \((R,S;k,m)\), computed from the two-weight Ward identity at \(T=3/5\),
    and its Gamma-product form at five choices, as identities in
-   \(\mathbb{Q}(t)\).
+   \(\mathbb{Q}(T)\).
 \end{enumerate}
 
 {\small
@@ -2235,6 +2239,13 @@ P.~Di~Francesco, H.~Saleur and J.-B.~Zuber,
 Nucl.\ Phys.\ B \textbf{290} (1987) 527--581,
 \href{https://doi.org/10.1016/0550-3213(87)90202-1}%
 {doi:\allowbreak 10.1016/0550-3213(87)90202-1}.
+
+\bibitem[FF84]{FeiginFuchs1984}
+B.~L.~Feigin and D.~B.~Fuchs,
+\emph{Verma modules over the Virasoro algebra},
+in \emph{Topology (Leningrad, 1982)}, Lecture Notes in Mathematics, Springer,
+Berlin (1984) 230--245,
+\href{https://doi.org/10.1007/BFb0099939}{doi:\allowbreak 10.1007/BFb0099939}.
 
 \bibitem[Fel89]{Felder1989}
 G.~Felder,
@@ -2302,7 +2313,7 @@ JHEP \textbf{12} (2009) 038,
 L.~P.~Polzer,
 \emph{Colliding poles of Virasoro conformal blocks at rational central
 charge},
-companion manuscript, version of November 25, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
+companion manuscript, version of November 29, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
 
 \bibitem[RC85]{RochaCaridi1985}
 A.~Rocha-Caridi,

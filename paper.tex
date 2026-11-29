@@ -73,13 +73,14 @@
 \newcommand{\wt}{\operatorname{wt}}
 \newcommand{\Res}{\operatorname{Res}}
 \newcommand{\CT}{\operatorname{CT}}
+\newcommand{\Hsph}{H^{\mathrm{sph}}}
 
 \title{Colliding poles of Virasoro conformal blocks at\\
 rational central charge}
 \author{Leslie P. Polzer}
 \newcommand{\authoraffiliation}{Independent Researcher}
 \newcommand{\authoremail}{polzer@fastmail.com}
-\date{November 25, 2026}
+\date{November 29, 2026}
 
 \makeatletter
 \renewcommand{\section}{%
@@ -137,26 +138,23 @@ rational central charge}
 \maketitle
 
 \begin{abstract}
-Zamolodchikov's recursion for sphere four-point blocks and Poghossian's
-recursion for torus one-point blocks compute Virasoro conformal blocks level
-by level from their simple poles in the internal weight at generic \(b\).  At
-rational \(b^2\), Kac poles can collide and individual residues can be
-singular in \(b\), so the recursions cannot in general be evaluated term by
-term.  For both blocks and every fixed \(b_\star\ne0\), we give the principal
-part of each block coefficient at each Kac weight as a sum of constant terms
-of finite Laurent expansions in \(b-b_\star\), and turn this into a recursion
-at fixed central charge whose coefficients do not depend on the level.  At an
-interior Kac weight of a minimal model, the pole order of the level-\(N\)
-coefficient is at most the number of layers of the Verma module's embedding
-diagram that begin at level \(N\) or below, with equality for indeterminate
-external weights; when this number is positive, the coefficient of the top
-pole is a sum of blocks at
-shifted weights, weighted by matrix elements of singular vectors divided by
-their Jantzen norms.  For the torus block we also give, at interior weights,
-closed forms for the recursion coefficients of the highest derivative order
-allowed at each pole order, and, at the boundary weights of Class \(R^+\)
-(single-chain embedding diagrams), the exact pole order for indeterminate
-external weight and the top coefficient.
+Zamolodchikov's and Poghossian's recursions compute sphere four-point and
+torus one-point Virasoro blocks from their simple poles in the internal
+weight at generic \(b\).  At rational \(b^2\) poles can collide and residues
+can be singular in \(b\), so the recursions cannot in general be evaluated
+term by term.  For both blocks and every \(b_\star\ne0\) we compute each
+principal part from finite Laurent expansions in \(b-b_\star\), and obtain a
+recursion at fixed central charge with coefficients that do not depend on
+the level.  At an interior Kac weight of a minimal model, the pole order at
+level \(N\) is at most the number of embedding-diagram layers that begin at
+level \(N\) or below, with equality for indeterminate external weights; when
+this number is positive, the top coefficient is a sum of blocks at shifted
+weights weighted by singular-vector matrix elements over Jantzen norms.  For
+the torus block we also give closed forms, at interior weights, for the
+recursion coefficients of the highest derivative order allowed at each pole
+order, and, at the boundary weights of Class \(R^+\) (single-chain embedding
+diagrams), the exact pole order for indeterminate external weight and the
+top coefficient.
 
 \vskip5pt
 \noindent\textbf{Keywords.}\enspace Virasoro algebra; conformal blocks;
@@ -262,7 +260,7 @@ Let \(b_\star\in\mathbb C^\times\) and \(N\geq1\).  Then
 \end{equation}
 and only finitely many of the coefficients \(A^\star_{\lambda,k,N}\) are
 nonzero.  The same formula, with the residues and lower coefficients of the
-sphere block, gives the elliptic coefficients \(H_N\) of the sphere
+sphere block, gives the elliptic coefficients \(\Hsph_N\) of the sphere
 four-point block.
 \end{introtheorem}
 
@@ -328,8 +326,8 @@ comments on the relation.
 
 At a minimal-model charge \(b_\star^2=-p'/p\), with \(p,p'\geq2\) coprime, and
 an interior Kac weight \(\lambda=h_{r,s}(b_\star)\), with \(0<r<p\) and
-\(0<s<p'\), the Feigin--Fuchs
-embedding diagram describes the Jantzen filtration \(J^\bullet\) of the
+\(0<s<p'\), the embedding diagram of Feigin and
+Fuchs~\cite{FeiginFuchs1984} describes the Jantzen filtration \(J^\bullet\) of the
 specialized Verma module (Theorem~\ref{thm:jantzen-smith} and
 Figure~\ref{fig:braided}).  Its dimensions determine the multiplicities of
 the local Smith exponents \(e_j\) of the Shapovalov matrix:
@@ -382,10 +380,10 @@ embedding diagram occur, and the number vanishes when \(k+j>L\).  On the line
 \(k+j=L\) it is explicit (Theorem~\ref{thm:diagonal},
 Corollary~\ref{cor:diagonal-lambda}): the top coefficient
 \(\langle w^\pm_L|V_d(1)|w^\pm_L\rangle/\gamma^\pm_L\) of~\eqref{eq:intro-top}, times
-\((\pm m^\pm_L/n_0)^j\), times a rational number \(f_j(0,L)/j!\) that depends
+\((\pm n^\pm_L/n_0)^j\), times a rational number \(f_j(0,L)/j!\) that depends
 only on \(L\) and \(j\) and is obtained from the coefficients of a terminating
 hypergeometric polynomial.  Here \(n_0\)
-and \(m^\pm_L\) are the Coulomb momenta of \(\lambda\) and \(\mu\), the integers
+and \(n^\pm_L\) are the Coulomb momenta of \(\lambda\) and \(\mu\), the integers
 \(x\) with weight \((x^2-(p'-p)^2)/(4pp')\).  At the
 boundary weights of Class \(R^+\) (momentum divisible by exactly one of
 \(p,p'\)), where the embedding diagram is a single chain, the pole order over
@@ -407,7 +405,9 @@ Zamolodchikov introduced residue recursions for sphere four-point
 blocks~\cite{Zamolodchikov1984,Zamolodchikov1987}.  Cho, Collier and Yin give
 central-charge recursions in the plumbing frame at arbitrary genus and
 internal-weight recursions in the sphere linear and torus necklace
-channels~\cite{ChoCollierYin2017}.  Alday, Gaiotto and Tachikawa conjectured
+channels~\cite{ChoCollierYin2017}.  Perlmutter obtains closed-form expansions
+of sphere four-point blocks by solving Zamolodchikov's
+recursions~\cite{Perlmutter2015}.  Alday, Gaiotto and Tachikawa conjectured
 that, after an explicit \(U(1)\) factor is separated, the sphere four-point
 and torus one-point blocks are sums over pairs of Young
 diagrams~\cite[\S\S3.2--3.3]{AldayGaiottoTachikawa2010}, and Alba, Fateev,
@@ -462,7 +462,9 @@ proves that the bound is attained, and Section~\ref{sec:ising} treats the
 Ising model.  Part~II follows the same order for the sphere block and uses
 the results of Part~I on the Verma module.  Section~\ref{sec:scope} lists
 what the paper leaves open.  Appendix~\ref{app:h13} contains the integrality
-and level-polynomiality proofs used in Section~\ref{sec:sharpness}.
+and level-polynomiality proofs used in Section~\ref{sec:sharpness}, and
+Appendix~\ref{app:case3} the valuation count of Case~3 of
+Proposition~\ref{prop:two-term-criteria}.
 
 \begin{center}\large\bfseries Part I.\enspace Torus one-point blocks\end{center}
 
@@ -570,7 +572,7 @@ Symbol & Meaning (where defined)\\
 \(S_{a,M}\), \(\widetilde A^\star_{\lambda,k,N}\) & shifted Laurent blocks and collision moments (Definitions~\ref{def:shifted-laurent}, \ref{def:collision-moments})\\
 \(h^\star_g\), \(\delta_g\), \(\psi\), \(c^{(k)}_{\lambda\to\mu,j}\) & weight at \(b_\star\) and local coordinate of a label, a chain, chain functions (Section~\ref{sec:fixed-charge}, Definition~\ref{def:chains})\\
 \(J^i\), \(B^i\) & Jantzen filtration and Jantzen forms (Definition~\ref{def:jantzen-layers}, Lemma~\ref{lem:top-coefficient})\\
-\(n_0,n_1\), \(\ell^\pm_k\), \(j_N(\lambda)\) & momenta, layer levels and Jantzen depth at an interior weight (Section~\ref{sec:mm-layers})\\
+\(n_0,n_1\), \(n^\pm_k\), \(\ell^\pm_k\), \(j_N(\lambda)\) & momenta of \(\lambda\) and of the layer nodes, layer levels and Jantzen depth at an interior weight (Section~\ref{sec:mm-layers})\\
 \(w^\pm_k\), \(\mathcal N^\pm_k\), \(\gamma^\pm_k\) & layer singular vectors, their torus norms and Jantzen norms (Theorems~\ref{thm:jantzen-smith}, \ref{thm:top-layer})\\
 \(N_0=2pp'\), \(L_\nu\), \(D(a,\mu)\) & layer of a node of the embedding diagram, layer distance (Section~\ref{sec:diagonal})\\
 \(\tilde m_\nu\), \(\pi_\nu\), \(\alpha\), \(\beta\), \(\mathfrak c_\nu\) & signed momentum and position of a node, class centres, centre of the class of \(\nu\) (Section~\ref{sec:diagonal})\\
@@ -579,10 +581,10 @@ Symbol & Meaning (where defined)\\
 \(\operatorname{Top}(a\to\mu)\), \(\mathrm{FS}(a\to\mu)\) & top chain value, possible first steps of a chain (Section~\ref{sec:diagonal})\\
 \(\kappa\), \(f_j\) & normalized ratio of top coefficients and diagonal factors (Proposition~\ref{prop:top-ratios}, Lemma~\ref{lem:diagonal-values}, Theorem~\ref{thm:diagonal})\\
 \(x_0\), \(\epsilon\), \(\mu_k\), \(\pi_k\), \(\tilde m_k\), \(m_k\) & momentum of a boundary weight \(\lambda=d_{x_0}\); \(\epsilon=\pm1\) as \(p\) or \(p'\) divides \(x_0\); its nodes, their positions, signed and absolute momenta (Section~\ref{sec:boundary})\\
-\(\varpi\), \(E\) & odd prime dividing \(p'\) in Section~\ref{sec:sharpness} and Appendix~\ref{app:h13}; \(E=v_\varpi(p')\) in Section~\ref{sec:sharpness}\\
-\(t\), \(T\) & \(t=b-b_\star\) (Sections~\ref{sec:all-order}, \ref{sec:mm-layers} and~\ref{sec:confluence}); \(T=b^2\) (Remark~\ref{rem:nu-parameter}, Section~\ref{sec:sharpness} and Appendix~\ref{app:h13})\\
+\(\varpi\), \(E\) & odd prime dividing \(p'\) in Section~\ref{sec:sharpness} and Appendices~\ref{app:h13} and~\ref{app:case3}; \(E=v_\varpi(p')\) in Section~\ref{sec:sharpness} and Appendix~\ref{app:case3}\\
+\(t\), \(T\) & \(t=b-b_\star\) (Sections~\ref{sec:all-order}, \ref{sec:mm-layers} and~\ref{sec:confluence}); \(T=b^2\) (Remark~\ref{rem:nu-parameter}, Section~\ref{sec:sharpness} and Appendices~\ref{app:h13} and~\ref{app:case3})\\
 \(\tau\) & modular parameter of the torus, \(q=e^{2\pi i\tau}\) (Section~\ref{sec:blocks})\\
-\(\mathcal B_N\), \(H_N\) (Part~II) & cross-ratio and elliptic coefficients of the sphere block (Definitions~\ref{def:sphere-block}, \ref{def:H-series})\\
+\(\mathcal B_N\), \(\Hsph_N\) & cross-ratio and elliptic coefficients of the sphere block (Definitions~\ref{def:sphere-block}, \ref{def:H-series})\\
 \hline
 \end{tabular}
 \caption{Main notation.}\label{tab:notation}
@@ -673,6 +675,11 @@ therefore tend to the same invertible diagonal matrix \(D_N\).
 Then \(F_N\to\Tr(D_N^{-1}D_N)=p(N)\), and
 \((\sum_j\eta_jq^j)(\sum_kp(k)q^k)=1\) gives the limit of \(H_N\).
 \end{proof}
+
+Kraus and Maloney obtain the limit of \(F_N\), with an error of order
+\(\Delta^{-1}\), by the same count of commutators, and use it to derive
+asymptotic three-point coefficients from torus one-point
+functions~\cite[\S4 and Appendix~A.2]{KrausMaloney2017}.
 
 \begin{theorem}[Finite pole expansion at a fixed specialization]
 \label{thm:general-partial-fractions}
@@ -1807,14 +1814,14 @@ diagram that these levels describe.
 For an integer \(x\) put \(d_x=(x^2-(p'-p)^2)/(4pp')\), so that
 \(h_{u,v}(b_\star)=d_{p'u-pv}\); we call \(|x|\) the \emph{Coulomb momentum} of
 the weight \(d_x\).  The weight \(\lambda\) has momentum \(|n_0|\), and
-\(\lambda+\ell^\pm_k=d_{m^\pm_k}\) with the positive integers
+\(\lambda+\ell^\pm_k=d_{n^\pm_k}\) with the positive integers
 \[
  \begin{aligned}
-  m^+_{2j+1}&=2jpp'+n_1,& m^-_{2j+1}&=2(j+1)pp'-n_1&&(j\geq0),\\
-  m^+_{2j}&=2jpp'+n_0,& m^-_{2j}&=2jpp'-n_0&&(j\geq1),
+  n^+_{2j+1}&=2jpp'+n_1,& n^-_{2j+1}&=2(j+1)pp'-n_1&&(j\geq0),\\
+  n^+_{2j}&=2jpp'+n_0,& n^-_{2j}&=2jpp'-n_0&&(j\geq1),
  \end{aligned}
 \]
-which satisfy \(m^+_k+m^-_k=2kpp'\).
+which satisfy \(n^+_k+n^-_k=2kpp'\).
 
 \begin{figure}[ht]
 \centering
@@ -1872,7 +1879,7 @@ the braided diagram of~\cite[Proposition~5.4 and Figure~5.4]{IoharaKoga2011}.
 By \cite[(5.4) and (5.22)]{IoharaKoga2011}, \(\xi_0=\lambda\)
 and, for \(k\geq1\), the weights \(\xi_{\pm k}\) have squared Coulomb-gas
 momenta \((2jpp'\mp n_0)^2\) when \(k=2j\), and \((2(j+1)pp'-n_1)^2\) and
-\((2jpp'+n_1)^2\) when \(k=2j+1\), that is, \((m^\mp_k)^2\).  So
+\((2jpp'+n_1)^2\) when \(k=2j+1\), that is, \((n^\mp_k)^2\).  So
 \(\xi_{\pm k}=\lambda+\ell^\mp_k\); note that the sign of \(\xi_{\pm k}\) is
 opposite to that of the level.
 
@@ -2011,7 +2018,7 @@ of this subsection use the following data.
  \tilde m(\mu^+_{2j+1})=n_1+jN_0,\qquad \tilde m(\mu^-_{2j+1})=n_1-(j+1)N_0,
  \end{gathered}
 \]
-  so that $|\tilde m(\mu^\pm_k)|=m^\pm_k$ and $\nu=d_{\tilde m_\nu}$.
+  so that $|\tilde m(\mu^\pm_k)|=n^\pm_k$ and $\nu=d_{\tilde m_\nu}$.
 \item The \emph{position} of a node: $\pi_\lambda=0$ and $\pi(\mu^\pm_k)=\pm k/2$.
 \item The \emph{class} of a node, the parity of its layer, and the
   \emph{class centres} $\alpha=n_0/N_0$ (even layers) and
@@ -2320,7 +2327,13 @@ proof takes the recursions that apply in each parity case and solves them by
 induction on the layer distance $D$.  The coefficients
 $\kappa$ are ratios of products of differences of positions, and
 evaluating the two sums over them in the induction gives the binomial formula.
-Its ratio $f_{2i}/f_{2i-2}=-(n-i+1)(l+n-i+1)/(i(l+D-i))$, for $1\leq i\leq n$,
+The binomials come from the pairing of the nodes: the two nodes of a layer
+$m$ sit at the positions $\pm m/2$, so a pair contributes a difference of
+squares such as $\pi_a^2-m^2/4$, a product of two factors linear in the layer
+index, and a product of such factors over consecutive layers is a product of
+two Pochhammer symbols.  So successive coefficients have the ratio of two
+linear factors to two linear factors, which is what makes the series
+hypergeometric.  The ratio $f_{2i}/f_{2i-2}=-(n-i+1)(l+n-i+1)/(i(l+D-i))$, for $1\leq i\leq n$,
 is that of successive coefficients of the terminating
 ${}_2F_1(-n,-n-l;1-D-l;x)$, and $f_0=1$.
 
@@ -2415,13 +2428,13 @@ Here $(l+k+1)_i=(l+2n-i+1)!/(l+2n-2i+1)!$.
 For $L\geq1$, $0\leq j\leq L-1$ and each sign,
 \[
  c^{(L-j)}_{\lambda\to\mu^\pm_L,j}(b_\star)
- =\frac{f_j(0,L)}{j!}\Bigl(\pm\frac{m^\pm_L}{n_0}\Bigr)^{j}
+ =\frac{f_j(0,L)}{j!}\Bigl(\pm\frac{n^\pm_L}{n_0}\Bigr)^{j}
  \frac{\mathcal N^\pm_L}{\gamma^\pm_L},\qquad
  f_{2i}(0,L)=(-1)^i\frac{\binom ni^2}{\binom{L-1}i},\quad
  n=\Bigl\lfloor\frac{L-1}2\Bigr\rfloor .
 \]
 In particular $c^{(1)}_{\lambda\to\mu^\pm_2,1}(b_\star)
-=\pm(m^\pm_2/n_0)\,\mathcal N^\pm_2/\gamma^\pm_2$, and with $w^\pm_2$
+=\pm(n^\pm_2/n_0)\,\mathcal N^\pm_2/\gamma^\pm_2$, and with $w^\pm_2$
 normalized to $L_{-1}^{\ell^\pm_2}$-coefficient $1$,
 \[
  \gamma^\pm_2=\mp\frac{n_1}{n_0}\,
@@ -2430,7 +2443,7 @@ normalized to $L_{-1}^{\ell^\pm_2}$-coefficient $1$,
 \end{corollary}
 
 \begin{proof}
-$\tilde m(\mu^\pm_L)=\pm m^\pm_L$ and $\tilde m_\lambda=n_0$.  To identify
+$\tilde m(\mu^\pm_L)=\pm n^\pm_L$ and $\tilde m_\lambda=n_0$.  To identify
 $\operatorname{Top}(\lambda\to\mu^\pm_L)$, take $\ell^\pm_L\leq N<\ell_{L+1}$
 in~\eqref{eq:fixed-charge} with $k=L$.  The chain functions
 $c^{(L)}_{\lambda\to\mu,j}$ with $L_\mu<L$, or with $L_\mu=L$ and $j\geq1$,
@@ -2487,8 +2500,8 @@ its first slope for $(k,j)=(2,0)$ and by its last slope for $(k,j)=(1,1)$:
  =-11\operatorname{Top}(0\to5).
 \end{align*}
 Corollary~\ref{cor:diagonal-lambda} gives the second value as
-$f_1(0,2)\,(-m^-_2/n_0)\operatorname{Top}(0\to5)$ with $f_1(0,2)=1$ and
-$m^-_2/n_0=11$, and it gives
+$f_1(0,2)\,(-n^-_2/n_0)\operatorname{Top}(0\to5)$ with $f_1(0,2)=1$ and
+$n^-_2/n_0=11$, and it gives
 $\gamma^-_2=5/({\mathcal A}_{1,1}{\mathcal A}_{1,4}(b_\star))
 =5/(\frac12\cdot(-\frac3{1120}))=-\frac{11200}3$, the value found in that
 example.  In~\eqref{eq:fixed-charge} with $k=1$ and $N\geq6$, the value
@@ -2536,6 +2549,9 @@ leads to a node $\mu_k$ with $k>i$.
 \end{lemma}
 
 \begin{proof}
+As in Lemmas~\ref{lem:node-labels} and~\ref{lem:node-poles}, congruences
+modulo $2p$ and $2p'$ fix the label, and counting the factors of
+${\mathcal A}_g$ that vanish at $b_\star$ gives the pole order.
 If $p\mid x_g$ then $y_g\equiv x_g\equiv-x_g\pmod{2p}$ and
 $y_g\equiv-x_g\pmod{2p'}$, so $y_g\equiv-x_g\pmod{N_0}$; if $p'\mid x_g$ then
 $y_g\equiv x_g\pmod{N_0}$.  A label of weight $\mu_i$ has $x_g=\pm \tilde m_i$, so
@@ -2661,7 +2677,7 @@ Part~II proves the same sharpness for the sphere block by a shorter route
 weights can be chosen so that the three-point factor of the higher singular
 vector vanishes, which removes one of the two terms.  For \(\mathcal B_N\) the
 surviving shifted coefficient is then evaluated through a solution of a BPZ
-equation; for \(H_N\) its leading coefficient in an external momentum is a
+equation; for \(\Hsph_N\) its leading coefficient in an external momentum is a
 nonzero value of a Hermite polynomial.  The torus block has the single
 external weight \(d\), and one value of \(d\) would have to do both things.
 The values at which the shifted torus blocks are under control are the
@@ -2680,7 +2696,7 @@ The proof below uses the external weights \(d_1=h_{1,3}(b_\star)\) and
 \(d_2=h_{1,-3}(b_\star)\) instead, where the size of each shifted block at an
 odd prime \(\varpi\) dividing \(p'\) is known.  At these weights the generic
 recursion keeps only the labels \((u,1)\).  In this section and in
-Appendix~\ref{app:h13} we write \(T=b^2\).  After its denominators are
+Appendices~\ref{app:h13} and~\ref{app:case3} we write \(T=b^2\).  After its denominators are
 cleared, \(H_M\) becomes a polynomial in \(T\) and \(Y=\Delta T^2\) with
 coefficients in \(\mathbb Z[\frac12]\) and constant term \(4^M\)
 (Proposition~\ref{prop:h13-nonvanishing}(i)).  At \(b=b_\star\) and
@@ -2731,7 +2747,7 @@ as~\eqref{eq:h13-valuation} gives with \(E=1\), so the sum
 
 \begin{proposition}[Layer coefficients at \(d=0\)]
 \label{prop:layer-coefficients}
-In the setting of Theorem~\ref{thm:top-layer}, let \(m^\pm_k\) be the
+In the setting of Theorem~\ref{thm:top-layer}, let \(n^\pm_k\) be the
 Coulomb momentum of \(\lambda+\ell^\pm_k\) (Section~\ref{sec:mm-layers}),
 \(\vartheta=-n_0/(2(p'-p))\), and
 \(\Theta_k=(-1)^{\lfloor k/2\rfloor}\binom{k-1}{\lfloor(k-1)/2\rfloor}\).  Then
@@ -2848,7 +2864,7 @@ Then
  4p'^2\dot h_{g_i}=p'^2-p^2-x_{i-1}x_i,
 \]
 so \(4p'^2(\dot h_{g_{i-1}}-\dot h_{g_i})=x_{i-1}(x_i-x_{i-2})\neq0\), and
-\(|x_i|\) is the momentum reached.  The endpoints \(\pm m^\pm_k\) are
+\(|x_i|\) is the momentum reached.  The endpoints \(\pm n^\pm_k\) are
 \(n_1+jN_0\) and \(n_1-(j+1)N_0\) for \(k=2j+1\), and \(n_0\pm jN_0\) for
 \(k=2j\).  The first steps of the chains ending there are \(x_1=n_1+iN_0\)
 with \(-j\leq i\leq j\), \(-j-1\leq i\leq j-1\) and \(-j\leq i\leq j-1\) in
@@ -3054,7 +3070,7 @@ Combined with~\eqref{eq:h13-valuation}, this shows that the two summands of
  \begin{aligned}
  V_\varpi^\pm(N):={}&\sum_{x\neq x_1}o^\pm_k(x)\,v_\varpi(x_1^2-x^2)
  -\sum_{x\neq x_0}o^\pm_k(x)\,v_\varpi(x_0^2-x^2)\\
- &-v_\varpi(M^\pm!)-M^\pm E-\sum_{u=1}^{M^\pm}v_\varpi\bigl((m^\pm_k)^2-(p'u-p)^2\bigr).
+ &-v_\varpi(M^\pm!)-M^\pm E-\sum_{u=1}^{M^\pm}v_\varpi\bigl((n^\pm_k)^2-(p'u-p)^2\bigr).
  \end{aligned}
 \]
 We show that the first two sums give the same total for both signs.  In
@@ -3094,8 +3110,8 @@ matching zero, whose partner \(\pm2(p'-p)\) is a \(3\)-adic unit, and keeps
 \(-e_\pm v_3(p'-3p)=-kv_3(p'-3p)\), independent of the sign.
 
 In both cases these sums cancel in \(V_\varpi^+(N)-V_\varpi^-(N)\).  Since
-\(m^+_k\equiv(-1)^{k+1}ps\) and \(m^-_k\equiv-(-1)^{k+1}ps\pmod{p'}\) give
-\((m^\pm_k)^2-(p'u-p)^2\equiv p^2(s^2-1)\not\equiv0\pmod\varpi\), the last sum
+\(n^+_k\equiv(-1)^{k+1}ps\) and \(n^-_k\equiv-(-1)^{k+1}ps\pmod{p'}\) give
+\((n^\pm_k)^2-(p'u-p)^2\equiv p^2(s^2-1)\not\equiv0\pmod\varpi\), the last sum
 also vanishes, leaving
 \[
  V_\varpi^+(N)-V_\varpi^-(N)=-\bigl(v_\varpi(M^+!)-v_\varpi(M^-!)\bigr)-(M^+-M^-)E,
@@ -3115,99 +3131,8 @@ two summands can have the same valuation at \(d_1\), and the proof compares
 \(X_kH_{\mathrm{rat}}\neq1\).  If the two summands cancelled at both points,
 taking the ratio of the two cancellation equations would eliminate the
 factors \(\gamma^\pm_k\) and give \(X_kH_{\mathrm{rat}}=1\).
-Solving
-\(|p'a'\pm pl|=p'+3p\) in odd positive \((a',l)\) yields \((1,3)\),
-\((1+2ip,2ip'-3)\) and \((2ip-1,2ip'+3)\) (\(i\geq1\)); counting on
-\(\mathcal N^\pm_k\) as in Case~1 gives
-\(\ord_{d=d_2}\mathcal N^+_k=\ord_{d=d_2}\mathcal N^-_k=k\).  Put
-\(x_1(\varepsilon)=p'-3p+\varepsilon\) and
-\(x_2(\varepsilon)=p'+3p-\varepsilon\).  As \(a'\) runs over odd
-\(1\leq a'<2R\), \(A\in\{1-a',1+a'\}\) runs once over
-\(\{0,\pm2,\ldots,\pm2(R-1),2R\}\), so
-\[
- \frac{{\mathcal N}_{R,S}(b_\star,d_{x_1(\varepsilon)})}
-      {{\mathcal N}_{R,S}(b_\star,d_{x_2(\varepsilon)})}
- =\prod_{A}\prod_{\text{odd }1\leq l<2S}
- \frac{(p'A-p(3+l)+\varepsilon)(p'A-p(3-l)+\varepsilon)}
-      {(p'A+p(3+l)-\varepsilon)(p'A+p(3-l)-\varepsilon)}.
-\]
-Sending \(A\mapsto-A\) in the denominator cancels every
-\(A\in\{0,\pm2,\ldots,\pm2(R-1)\}\) (with \((-1)^{2S}=+1\)), leaving
-\(A=2R\).  For each factor \({\mathcal N}_{R,S}\) of \(\mathcal N^\pm_k\) that is not
-common to both signs, \(p\nmid R\), so no factor \(2Rp'\pm2ip\) vanishes at
-\(\varepsilon=0\).  The values \(3\pm l\) form \(\{4-2S,6-2S,\dots,2S+2\}\);
-cancelling \(\{4-2S,\dots,2S-4\}\) with its negation leaves
-\(\{2S-2,2S,2S+2\}\), so
-\[
- \lim_{\varepsilon\to0}
- \frac{{\mathcal N}_{R,S}(b_\star,d_{x_1(\varepsilon)})}
-      {{\mathcal N}_{R,S}(b_\star,d_{x_2(\varepsilon)})}
- =\prod_{\epsilon\in\{-1,0,1\}}\frac{Rp'-Sp-\epsilon p}{Rp'+Sp+\epsilon p}.
-\]
-Since
-\[
- d_{x_1(\varepsilon)}-d_1=\tfrac{p'-3p}{2pp'}\varepsilon+O(\varepsilon^2),\qquad
- d_{x_2(\varepsilon)}-d_2=-\tfrac{p'+3p}{2pp'}\varepsilon+O(\varepsilon^2)
-\]
-(with \(p'\neq3p\) as \(\gcd(p,p')=1\) and \(p\geq2\)), and
-\(\ord_{d_1}\mathcal N^\pm_k=\ord_{d_2}\mathcal N^\pm_k=k\), the prefactors
-\((-(p'-3p)/(p'+3p))^k\) cancel in the ratio of the two branches.  For both
-parities of \(k\), the factors \((R^\pm,S^\pm)\) not common to both signs
-satisfy \(R^+p'-S^+p=-(R^-p'-S^-p)\notin\{0,\pm p\}\) (since \(p\nmid r\),
-hence \(p\nmid(R^+p'-S^+p)\)) and \(R^\pm p'+S^\pm p=m^\pm_k\).  With
-\(y=R^+p'-S^+p\), the limits above for these factors have the numerators and
-denominators
-\[
- \begin{aligned}
-  \prod_{\epsilon\in\{-1,0,1\}}(R^-p'-S^-p-\epsilon p)
-  &=\prod_{\epsilon}(-y-\epsilon p)=-\prod_{\epsilon}(y-\epsilon p),\\
-  \prod_{\epsilon\in\{-1,0,1\}}(R^\pm p'+S^\pm p+\epsilon p)
-  &=m^\pm_k\bigl((m^\pm_k)^2-p^2\bigr),
- \end{aligned}
-\]
-so the numerators of the two signs have ratio \(-1\), and
-\[
- X_k:=\frac{[(d-d_1)^k]\mathcal N^+_k\big/[(d-d_1)^k]\mathcal N^-_k}
-          {[(d-d_2)^k]\mathcal N^+_k\big/[(d-d_2)^k]\mathcal N^-_k}
- =-\frac{m^-_k\bigl((m^-_k)^2-p^2\bigr)}{m^+_k\bigl((m^+_k)^2-p^2\bigr)}.
-\]
-Using \(m^+_k+m^-_k=2kpp'\) and factoring \((m^+_k)^3+(m^-_k)^3\) gives
-\[
- X_k-1=\frac{-2kpp'\bigl(3(m^+_k)^2-p^2-6kpp'm^+_k+4k^2p^2p'^2\bigr)}
-            {m^+_k\bigl((m^+_k)^2-p^2\bigr)}.
-\]
-Because \(m^+_k\equiv\pm ps\equiv\pm p\pmod\varpi\) and \(\varpi\nmid2p\), both
-\(m^+_k\) and the parenthesized factor (\(\equiv2p^2\pmod\varpi\)) are
-\(\varpi\)-adic units, while \(v_\varpi((m^+_k)^2-p^2)\geq1\).  Hence either
-\(v_\varpi(X_k)\neq0\) or
-\[
- v_\varpi(X_k-1)=v_\varpi(k)+E-v_\varpi\bigl((m^+_k)^2-p^2\bigr)\leq v_\varpi(k)+E-1.
-\]
-Let \(T_0=-p'/p\) and \(Y^\pm=p'((m^\pm_k)^2-(p'-p)^2)/(4p^3)\).  Then
-\(v_\varpi(T_0)=E\) and \(v_\varpi(Y^\pm)\geq E+1\), since
-\((m^\pm_k)^2\equiv p^2\pmod\varpi\); moreover
-\(v_\varpi(M^+-M^-)\geq v_\varpi(k)\), and
-\(Y^+-Y^-=p'(2kpp')(m^+_k-m^-_k)/(4p^3)\) has
-\(v_\varpi(Y^+-Y^-)\geq v_\varpi(k)+2E\).  By
-Proposition~\ref{prop:h13-nonvanishing}(iii),
-\(H_{M^\pm}(c_\star,\mu^\pm_k,d)\) is regular and nonzero for \(d=d_1,d_2\).
-Put
-\[
- H_{\mathrm{rat}}:=\frac{H_{M^+}(d_1)/H_{M^+}(d_2)}{H_{M^-}(d_1)/H_{M^-}(d_2)};
-\]
-the common denominators \(\prod_u(2\mu^\pm_k-2h_{u,1})\) cancel in this ratio.
-Proposition~\ref{prop:h13-nonvanishing}(iii) gives
-\(v_\varpi(H_{\mathrm{rat}})=0\), and
-Proposition~\ref{prop:h13-nonvanishing}(iv) with \(e=v_\varpi(k)\) gives
-\(v_\varpi(H_{\mathrm{rat}}-1)\geq v_\varpi(k)+E\).  If \(v_\varpi(X_k)\neq0\), then
-\(v_\varpi(X_kH_{\mathrm{rat}})\neq0\); otherwise
-\(X_kH_{\mathrm{rat}}-1=(X_k-1)H_{\mathrm{rat}}+(H_{\mathrm{rat}}-1)\) has
-valuation \(v_\varpi(X_k-1)\leq v_\varpi(k)+E-1\).  So \(X_kH_{\mathrm{rat}}\neq1\).
-If \([(d-d_1)^k]P_N(d)\) and \([(d-d_2)^k]P_N(d)\) both vanished, then the
-leading coefficients \([(d-d_1)^k]\mathcal N^\pm_k\,H_{M^\pm}(d_1)/\gamma^\pm_k\)
-of the two summands of \(P_N\) at \(d_1\) would be opposite, and likewise at \(d_2\), and dividing their ratio at \(d_1\) by
-their ratio at \(d_2\) removes \(\gamma^\pm_k\) and gives
-\(X_kH_{\mathrm{rat}}=1\).  Hence \(P_N\not\equiv0\).
+Appendix~\ref{app:case3} carries out these steps, so \(P_N\not\equiv0\) in
+Case~3 as well.
 \end{proof}
 
 \begin{corollary}[Sharp pole order for \(H_N\)]
@@ -3315,10 +3240,10 @@ and, in a longer run, at \(N=10\) (see the code availability section).
 Part~II uses the Verma module \(M(c,\Delta)\), its PBW basis and the
 Shapovalov Gram matrices \(G_N(c,\Delta)\) of Section~\ref{sec:blocks}, and
 writes \(v_\Delta=\lvert\Delta\rangle\) for the highest-weight vector and
-\(\langle u,v\rangle\) for the Shapovalov form.  In Part~II, \(H_N\) denotes
-Zamolodchikov's elliptic coefficient of the sphere block
-(Definition~\ref{def:H-series}), not the eta-reduced torus coefficient of
-Part~I.
+\(\langle u,v\rangle\) for the Shapovalov form.  Zamolodchikov's elliptic
+coefficients of the sphere block are written \(\Hsph_N\)
+(Definition~\ref{def:H-series}); the superscript keeps them apart from the
+eta-reduced torus coefficients \(H_N\) of Part~I.
 
 \begin{definition}[Three-point pairing and sphere block]\label{def:sphere-block}
 For indeterminate weights \(\Delta,\Delta_a,\Delta_b\) and a partition
@@ -3357,7 +3282,7 @@ with \(\mathcal B_0=1\) and, for \(N\geq1\),
 The order in~\eqref{eq:B-def} places the external primaries of weights
 \((\Delta_4,\Delta_3,\Delta_2,\Delta_1)\) at \((\infty,1,z,0)\), so \(\mathcal B_1=(\Delta+\Delta_3-\Delta_4)(\Delta+\Delta_2-\Delta_1)/(2\Delta)\).
 
-\begin{definition}[Elliptic nome and Zamolodchikov \(H\)-series]\label{def:H-series}
+\begin{definition}[Elliptic nome and Zamolodchikov's elliptic series]\label{def:H-series}
 Define the Jacobi theta series
 \[
  \theta_3(q)=\sum_{n\in\mathbb Z}q^{n^2},\qquad
@@ -3376,11 +3301,11 @@ The cross-ratio \(z(q):=\theta_2(q)^4/\theta_3(q)^4\) lies in
    \bigl(1-z(q)\bigr)^{\frac{c-1}{24}-\Delta_2-\Delta_3}\\
    \times\theta_3(q)^{\frac{c-1}{2}-4(\Delta_1+\Delta_2+\Delta_3+\Delta_4)},
 \end{multline}
-and the elliptic \(H\)-series
-\(H(c,\Delta,\Delta_i;q)=\sum_{N=0}^\infty H_N(c,\Delta,\Delta_i)(16q)^N\)
-(\(H_0=1\)) by
+and the elliptic series
+\(\Hsph(c,\Delta,\Delta_i;q)=\sum_{N=0}^\infty \Hsph_N(c,\Delta,\Delta_i)(16q)^N\)
+(\(\Hsph_0=1\)) by
 \begin{equation}\label{eq:H-def}
- H(c,\Delta,\Delta_i;q)
+ \Hsph(c,\Delta,\Delta_i;q)
  :=\widetilde\Phi(c,\Delta,\Delta_i;q)^{-1}
    \sum_{m=0}^\infty\mathcal B_m(c,\Delta,\Delta_i)\,z(q)^m,
 \end{equation}
@@ -3393,8 +3318,8 @@ where
   \theta_3(q)^{\frac{c-1}{2}-4\sum_{j=1}^4\Delta_j}
 \end{align*}
 lies in \(1+q\mathbb Q[c,\Delta,\Delta_1,\dots,\Delta_4][[q]]\).  Thus
-\(\mathcal B=\widetilde\Phi H\) and \(\mathcal F=\Phi H\): the prefactor
-\(\Phi\) relates \(H\) to the block, and \(\widetilde\Phi\) relates it to the
+\(\mathcal B=\widetilde\Phi \Hsph\) and \(\mathcal F=\Phi \Hsph\): the prefactor
+\(\Phi\) relates \(\Hsph\) to the block, and \(\widetilde\Phi\) relates it to the
 cross-ratio series.
 \end{definition}
 
@@ -3403,13 +3328,13 @@ Let \(\widetilde\Phi_r(c,\Delta,\Delta_i)\) be the coefficient of \(z^r\) in
 \((16q(z))^m=z^m(16q(z)/z)^m\),
 \begin{equation}\label{eq:B-from-H}
  \mathcal B_N(c,\Delta,\Delta_i)
- =\sum_{m=0}^N\widetilde\Phi_{N-m}(c,\Delta+m,\Delta_i)\,H_m(c,\Delta,\Delta_i),
+ =\sum_{m=0}^N\widetilde\Phi_{N-m}(c,\Delta+m,\Delta_i)\,\Hsph_m(c,\Delta,\Delta_i),
 \end{equation}
 where \(\widetilde\Phi_r(c,\Delta,\Delta_i)\in\mathbb Q[c,\Delta,\Delta_1,\dots,\Delta_4]\).
 Since \(16q(z)/z=1+\tfrac12 z+O(z^2)\), the coefficient \(\widetilde\Phi_r\) has degree
 \(r\) in \(\Delta\) with leading term \(\frac{1}{2^r r!}\Delta^r\).
 The large-weight limit
-\(\lim_{\Delta\to\infty}H_m(c,\Delta,\Delta_i)=\delta_{m,0}\), for every
+\(\lim_{\Delta\to\infty}\Hsph_m(c,\Delta,\Delta_i)=\delta_{m,0}\), for every
 \(m\geq0\) and every \((c,\Delta_1,\dots,\Delta_4)\in\mathbb
 C^5\)~\cite[Theorem~3.1]{PolzerLargeWeight2026}, then gives
 \(\mathcal B_N\sim\frac{1}{2^N N!}\Delta^N\), so the polynomial part of
@@ -3417,15 +3342,16 @@ C^5\)~\cite[Theorem~3.1]{PolzerLargeWeight2026}, then gives
 coefficients polynomial in \((c,\Delta,\Delta_i)\) and \(\det G_m\) divides
 \(\det G_N\) for \(m\leq N\) (Kac determinant formula~\cite[Theorem~4.2,
 (4.16) and (4.21)]{IoharaKoga2011}), \(\det G_N(c,\Delta)\) is a common
-denominator of \(H_N\) that does not depend on the external weights.
+denominator of \(\Hsph_N\) that does not depend on the external weights.
 Proposition~\ref{prop:generic-recursion-sph} and Theorem~\ref{thm:confluence}
-give the recursion for \(H_N\) at generic \(b\) and at fixed \(b_\star\).
+give the recursion for \(\Hsph_N\) at generic \(b\) and at fixed \(b_\star\).
 
 \section{Generic recursion and confluence for the sphere block}\label{sec:confluence}
 
-Throughout, write \(c(b)=1+6Q(b)^2\) with \(Q(b)=b+b^{-1}\),
-\(h_{r,s}(b)=\frac14(Q(b)^2-(rb+sb^{-1})^2)\) for \(r,s\in\mathbb Z_{>0}\),
-and parameterize external weights by \(\Lambda_j^2=Q(b)^2-4\Delta_j\).  The
+We keep \(c(b)\) and \(h_{r,s}(b)\) of
+Definition~\ref{def:fixed-specialization}, write \(Q(b)=b+b^{-1}\), so that
+\(c(b)=1+6Q(b)^2\), and parameterize external weights by
+\(\Lambda_j^2=Q(b)^2-4\Delta_j\).  The
 sign of \(\Lambda_j\) does not matter: the fusion polynomial below is even in
 each of \(\Lambda_a\) and \(\Lambda_b\).
 
@@ -3502,10 +3428,10 @@ because the leading coefficient in \(\Delta_b-\Delta_a\) of both sides is
 Fix \(N\geq1\).  For every \(b\in\mathbb C^\times\) outside a finite set of
 algebraic values,
 \begin{equation}\label{eq:generic-rec}
- H_N(c(b),\Delta,\Delta_i)
+ \Hsph_N(c(b),\Delta,\Delta_i)
  =\sum_{\substack{a=(r,s)\in\mathbb Z_{>0}^2\\\ell_a=rs\leq N}}
   \frac{\mathcal R^{\mathrm{sph}}_{r,s}(b,\Delta_i)}{\Delta-h_{r,s}(b)}\,
-  H_{N-\ell_a}\bigl(c(b),h_{r,s}(b)+rs,\Delta_i\bigr)
+  \Hsph_{N-\ell_a}\bigl(c(b),h_{r,s}(b)+rs,\Delta_i\bigr)
 \end{equation}
 as an identity of rational functions of \(\Delta\), polynomial in
 \((\Delta_1,\Delta_2,\Delta_3,\Delta_4)\).
@@ -3538,22 +3464,22 @@ satisfies
 \]
 The factor \(z(q)^{\ell_a}\) turns the right side into \((16q)^{\ell_a}\). Thus
 \[
- \Res_{\Delta=h_a}H_N
- =\mathcal R^{\mathrm{sph}}_a(b,\Delta_i)H_{N-\ell_a}(c,h_a+\ell_a,\Delta_i).
+ \Res_{\Delta=h_a}\Hsph_N
+ =\mathcal R^{\mathrm{sph}}_a(b,\Delta_i)\Hsph_{N-\ell_a}(c,h_a+\ell_a,\Delta_i).
 \]
-These residues exhaust the poles of \(H_N\), which are simple and lie at
+These residues exhaust the poles of \(\Hsph_N\), which are simple and lie at
 \(\{h_a(b):\ell_a\leq N\}\).  The large-weight limit~\cite[Theorem~3.1]{PolzerLargeWeight2026} gives zero
 polynomial part, so their partial fractions sum to~\eqref{eq:generic-rec}.
 \end{proof}
 
-Fix \(b_\star\in\mathbb C^\times\) and put
-\(c_\star=c(b_\star)\) and \(t=b-b_\star\).  We work in \(K_\star((t))\), where
-\(K_\star=\mathbb Q(b_\star,\Delta_1,\Delta_2,\Delta_3,\Delta_4)\).  For a label
-\(a=(r,s)\) with \(\ell_a=rs\), write \(h_a(t)=h_{r,s}(b_\star+t)\),
-\(z_a(t)=h_a(t)+\ell_a\) and
-\(R_a(t)=\mathcal R^{\mathrm{sph}}_{r,s}(b_\star+t,\Delta_i)\).  Let
-\(\operatorname{Kac}_N(b_\star):=\{h_a(0):\ell_a\leq N\}\) and
-\(\mathcal C^\star_{\lambda,N}:=\{a:\ell_a\leq N,\ h_a(0)=\lambda\}\).
+Fix \(b_\star\in\mathbb C^\times\) and keep \(c_\star\), \(t=b-b_\star\),
+\(\operatorname{Kac}_N(b_\star)\), the collision classes
+\(\mathcal C^\star_{\lambda,N}\), \(h_a(t)\) and \(z_a(t)\) of
+Definitions~\ref{def:fixed-specialization} and~\ref{def:shifted-laurent}, now
+with \(K_\star=\mathbb Q(b_\star,\Delta_1,\Delta_2,\Delta_3,\Delta_4)\) and the
+sphere residues
+\(R_a(t)=\mathcal R^{\mathrm{sph}}_{r,s}(b_\star+t,\Delta_i)\) for
+\(a=(r,s)\).
 
 \begin{definition}[Shifted Laurent recursion and collision moments]
 \label{def:confluence}
@@ -3586,7 +3512,7 @@ Fix \(b_\star\in\mathbb C^\times\) and \(N\geq1\).
 \item[(ii)] As a rational function of \(\Delta\) with coefficients in
   \(\mathbb Q(b_\star)[\Delta_1,\dots,\Delta_4]\),
   \begin{equation}\label{eq:confluence-H}
-   H_N(c_\star,\Delta,\Delta_i)
+   \Hsph_N(c_\star,\Delta,\Delta_i)
    =\sum_{\lambda\in\operatorname{Kac}_N(b_\star)}
     \sum_{k\geq1}
     \frac{\widetilde A^\star_{\lambda,k,N}(\Delta_1,\dots,\Delta_4)}{(\Delta-\lambda)^k}.
@@ -3602,21 +3528,21 @@ Fix \(b_\star\in\mathbb C^\times\) and \(N\geq1\).
 We follow the proof of Theorem~\ref{thm:general-confluence}, with
 Proposition~\ref{prop:generic-recursion-sph} in place of
 Proposition~\ref{prop:generic-recursion}.  As there,
-\(S_{a,M}(t)=H_M(c(b_\star+t),z_a(t),\Delta_i)\) by induction on \(M\).  The
+\(S_{a,M}(t)=\Hsph_M(c(b_\star+t),z_a(t),\Delta_i)\) by induction on \(M\).  The
 Gram denominator \(\det G_N(c(b_\star+t),\Delta)\) is nonzero at \(t=0\), so
-\(H_N(c(b_\star+t),\Delta,\Delta_i)\) lies in \(K_\star(\Delta)[[t]]\) with
-constant term \(H_N(c_\star,\Delta,\Delta_i)\).  Grouping the recursion by
+\(\Hsph_N(c(b_\star+t),\Delta,\Delta_i)\) lies in \(K_\star(\Delta)[[t]]\) with
+constant term \(\Hsph_N(c_\star,\Delta,\Delta_i)\).  Grouping the recursion by
 limiting weights, Lemma~\ref{lem:collision-pole-support} and uniqueness of
 partial fractions at the distinct \(\lambda\in\operatorname{Kac}_N(b_\star)\)
 show that every full moment
 \(C_{\lambda,k}(t)=\sum_{a\in\mathcal C^\star_{\lambda,N}}B_{a,N}(t)\delta_a(t)^{k-1}\)
 lies in \(K_\star[[t]]\).  Setting \(t=0\) gives~\eqref{eq:confluence-H}, a
 finite sum, with \(\widetilde A^\star_{\lambda,k,N}=C_{\lambda,k}(0)\); this is
-part~(ii).  The denominator \(\det G_N(c_\star,\Delta)\) of \(H_N\) does not
+part~(ii).  The denominator \(\det G_N(c_\star,\Delta)\) of \(\Hsph_N\) does not
 depend on the external weights (Section~\ref{sec:setup-sph}), so the
 coefficients are polynomials in them over \(\mathbb Q(b_\star)\), which is
-part~(i).  Applying this expansion to each \(H_m\) in~\eqref{eq:B-from-H}, with
-\(H_0=1\), gives part~(iii).
+part~(i).  Applying this expansion to each \(\Hsph_m\) in~\eqref{eq:B-from-H}, with
+\(\Hsph_0=1\), gives part~(iii).
 \end{proof}
 
 \begin{remark}[Truncation orders]\label{rem:sph-truncation}
@@ -3625,7 +3551,7 @@ Lemma~\ref{lem:precision-budget} hold for the shifted Laurent
 recursion~\eqref{eq:shifted-rec}, with the same proofs, when \(R_g\) is the
 sphere residue and \(K_\star=\mathbb Q(b_\star,\Delta_1,\dots,\Delta_4)\).
 So each collision moment is computed in finitely many algebraic operations,
-and the pole order of \(H_N\) at \(\lambda\) is at most
+and the pole order of \(\Hsph_N\) at \(\lambda\) is at most
 \(\widehat M^\star_{\lambda,N}\).
 \end{remark}
 
@@ -3649,16 +3575,16 @@ The example after Theorem~\ref{thm:general-confluence} carries over to the
 sphere block with the same labels and derivatives.  At \(b_\star^2=-3/2\)
 (\(c_\star=0\)), \(N=5\) and \(\lambda=0\), with indeterminate external
 weights, the labels \((1,1)\) and \((1,2)\) collide, every \(\mathcal A_{r,s}\)
-with \(rs\leq5\) is regular at \(b_\star\), and the shifted coefficients \(H_4\)
-and \(H_3\) have the colliding simple poles at \(h_{1,4}(b)\) and \(h_{3,1}(b)\)
+with \(rs\leq5\) is regular at \(b_\star\), and the shifted coefficients \(\Hsph_4\)
+and \(\Hsph_3\) have the colliding simple poles at \(h_{1,4}(b)\) and \(h_{3,1}(b)\)
 (Proposition~\ref{prop:generic-recursion-sph}); the residues \(R_a(t)\) are
 those defined before Definition~\ref{def:confluence}.  With
 \(\mathcal R_{r,s}=\mathcal R^{\mathrm{sph}}_{r,s}(b_\star,\Delta_i)\), the two
 poles in \(t\) cancel in the first moment as in the torus case, and since the
-pole of \(H_5\) at \(\Delta=0\) has order at most \(j_5(0)=2\)
+pole of \(\Hsph_5\) at \(\Delta=0\) has order at most \(j_5(0)=2\)
 (Theorem~\ref{thm:jantzen-bound}),
 \[
- \lim_{\Delta\to0}\Delta^2H_5(0,\Delta,\Delta_i)
+ \lim_{\Delta\to0}\Delta^2\Hsph_5(0,\Delta,\Delta_i)
  =\frac{\mathcal R_{1,2}\mathcal R_{3,1}}{7}
  =\frac{\mathcal R_{1,1}\mathcal R_{1,4}}{5}
  =-\frac{3}{11200}\,\mathcal V(\Delta_4,\Delta_3)\,\mathcal V(\Delta_1,\Delta_2)
@@ -3673,7 +3599,7 @@ the external weights (see Code availability).
 
 \begin{remark}[Recursion at the fixed charge for the sphere block]
 \label{rem:fixed-charge-sph}
-Section~\ref{sec:fixed-charge} holds for the elliptic coefficients \(H_N\) of
+Section~\ref{sec:fixed-charge} holds for the elliptic coefficients \(\Hsph_N\) of
 the sphere block, with the same proofs: replace \(R_g\) by
 \(\mathcal R^{\mathrm{sph}}_g\), \(K_\star\) by
 \(\mathbb Q(b_\star,\Delta_1,\dots,\Delta_4)\),
@@ -3682,45 +3608,34 @@ Proposition~\ref{prop:generic-recursion-sph}, and
 Theorems~\ref{thm:general-partial-fractions} and~\ref{thm:general-confluence}
 by Theorem~\ref{thm:confluence}: its proof gives
 Lemma~\ref{lem:full-moments}, and its part~(ii) gives the finite expansion of
-\(H_N(c_\star,\cdot)\) into principal parts that the proofs of
+\(\Hsph_N(c_\star,\cdot)\) into principal parts that the proofs of
 Lemma~\ref{lem:regular-remainder} and Theorem~\ref{thm:fixed-charge} use.  Theorem~\ref{thm:fixed-charge}
-then computes the principal parts of \(H_N(c_\star,\Delta,\Delta_i)\) from
-\(H_0,\dots,H_{N-1}\) at \(c_\star\); the cross-ratio coefficients
+then computes the principal parts of \(\Hsph_N(c_\star,\Delta,\Delta_i)\) from
+\(\Hsph_0,\dots,\Hsph_{N-1}\) at \(c_\star\); the cross-ratio coefficients
 \(\mathcal B_N\), which have a polynomial part in \(\Delta\), follow
 by~\eqref{eq:B-from-H}.
 \end{remark}
 
 \section{Minimal-model pole orders for the sphere block}\label{sec:jantzen}
 
-Let \(p,p'\geq2\) be coprime integers.  Exchanging \(p\) with \(p'\) and \(r\)
-with \(s\) leaves the charge and the Kac weight unchanged, so we take
-\(p'>p\) and set
+Keep the setting of Section~\ref{sec:mm-layers}: coprime \(p,p'\geq2\), an
+interior Kac weight \(\lambda=h_{r,s}(b_\star)\) with the label chosen so that
+\(n_1=p'r+ps<pp'\), \(n_0=p'r-ps\neq0\), the layer levels \(\ell^\pm_k\) and
+\(\ell_k\), the Jantzen depth \(j_N(\lambda)\), the weights
+\(\mu^\pm_k=\lambda+\ell^\pm_k\) and their Coulomb momenta \(n^\pm_k\), with
+\(n^+_k+n^-_k=2kpp'\) and \(n^+_k\neq n^-_k\) (as \(\ell^+_k\neq\ell^-_k\)).
+Exchanging \(p\) with \(p'\) and \(r\) with \(s\) leaves the charge and the
+Kac weight unchanged, so we take \(p'>p\) and fix the square root
 \[
  b_\star=i\sqrt{\frac{p'}{p}},\qquad
  c_\star=1-\frac{6(p'-p)^2}{pp'},\qquad
  Q_\star=i\frac{p'-p}{\sqrt{pp'}}.
 \]
-Let \(\lambda=h_{r,s}(b_\star)=\frac{(p'r-ps)^2-(p'-p)^2}{4pp'}\) be an
-interior Kac weight, so \(1\leq r\leq p-1\) and \(1\leq s\leq p'-1\).  Of the
-two labels \((r,s)\) and \((p-r,p'-s)\) of \(\lambda\), choose the one with
-\(p'r+ps<pp'\); equality is impossible since \(\gcd(p,p')=1\).  Put
-\[
- n_1:=p'r+ps<pp',\qquad n_0:=p'r-ps\neq0.
-\]
-
-We use the layer levels \(\ell^\pm_k\), \(\ell_k=\min(\ell^+_k,\ell^-_k)\)
-and the Jantzen depth \(j_N(\lambda)\) of Section~\ref{sec:mm-layers}, and put
-\(\mu^\pm_k:=\lambda+\ell^\pm_k\).
-The shifted weights \(\mu^\pm_k=((m^\pm_k)^2-(p'-p)^2)/(4pp')\) have
-positive integer Coulomb momenta
-\(m^+_{2j+1}=2jpp'+n_1<2(j+1)pp'-n_1=m^-_{2j+1}\) and
-\(m^\pm_{2j}=2jpp'\pm n_0\).  In both parities \(m^+_k\neq m^-_k\) and
-\(m^+_k+m^-_k=2kpp'\).  Write \(m^{\mathrm{small}}_k<m^{\mathrm{big}}_k\) for
-the two momenta, and use the same labels for the corresponding levels
+Write \(n^{\mathrm{small}}_k<n^{\mathrm{big}}_k\) for the two momenta \(n^\pm_k\), and use the same labels for the corresponding levels
 \(\ell^{\mathrm{small}}_k<\ell^{\mathrm{big}}_k\), shifted weights
 \(\mu^{\mathrm{small}}_k<\mu^{\mathrm{big}}_k\) and singular vectors
 \(w^{\mathrm{small}}_k,w^{\mathrm{big}}_k\).  Since \(n_1<pp'\) and
-\(n_0\neq0\), \(m^{\mathrm{big}}_k\geq kpp'+1\).
+\(n_0\neq0\), \(n^{\mathrm{big}}_k\geq kpp'+1\).
 
 This section uses the results of Part~I on the Verma module
 \(M(c_\star,\lambda)\), which concern the Shapovalov matrix alone:
@@ -3742,7 +3657,7 @@ appears at level five (Proposition~\ref{prop:c0-example}).
 For every coprime pair \(p,p'\geq2\), every interior Kac weight
 \(\lambda=h_{r,s}(b_\star)\), and every \(N\geq0\), both
 \(\mathcal B_N(c_\star,\Delta,\Delta_i)\) and
-\(H_N(c_\star,\Delta,\Delta_i)\) have poles of order at most \(j_N(\lambda)\)
+\(\Hsph_N(c_\star,\Delta,\Delta_i)\) have poles of order at most \(j_N(\lambda)\)
 at \(\Delta=\lambda\); order zero means that they are regular there.
 \end{theorem}
 
@@ -3753,7 +3668,7 @@ By Theorem~\ref{thm:jantzen-smith}, \(G_N(c_\star,\Delta)^{-1}\) has a pole of o
 \(\mathcal B_N\) has pole order at most \(j_N(\lambda)\).  Since
 \(\widetilde\Phi^{-1}\) in~\eqref{eq:H-def} has coefficients polynomial in
 \(\Delta\) and \(j_m(\lambda)\leq j_N(\lambda)\) for \(m\leq N\), so does
-\(H_N\).
+\(\Hsph_N\).
 \end{proof}
 
 \begin{lemma}[Explicit singular three-point polynomials \(\mathcal V^\pm_k\)]
@@ -3773,9 +3688,9 @@ set \(\mathcal V^\pm_k(\Delta_a,\Delta_b):=\langle w^\pm_k\mid V_{\Delta_b}(1)\m
   \(\Lambda_b=ix_b/\sqrt{pp'}\), so that
   \(\Delta_a=(x_a^2-(p'-p)^2)/(4pp')\), and likewise for \(\Delta_b\).  In
   the \((x_a,x_b)\)-plane the zero locus of \(\mathcal V^\pm_k(\Delta_a,\Delta_b)\) is
-  a union of lines \(x_a\pm x_b=e\) with \(|e|\leq m^\pm_k-p'-p\), and it
-  contains both lines \(x_a-x_b=\pm(m^\pm_k-p'-p)\).  In particular, if
-  \(|x_a+x_b|\) and \(|x_a-x_b|\) both exceed \(m^\pm_k-p'-p\), then
+  a union of lines \(x_a\pm x_b=e\) with \(|e|\leq n^\pm_k-p'-p\), and it
+  contains both lines \(x_a-x_b=\pm(n^\pm_k-p'-p)\).  In particular, if
+  \(|x_a+x_b|\) and \(|x_a-x_b|\) both exceed \(n^\pm_k-p'-p\), then
   \(\mathcal V^\pm_k(\Delta_a,\Delta_b)\neq0\).  These statements are unchanged
   under \((x_a,x_b)\mapsto(-x_a,-x_b)\).
 \end{enumerate}
@@ -3806,9 +3721,9 @@ the roots of \(P_{R,S}(b_\star,\Delta_a,\Delta_b)\) are
 \(x_a\pm x_b=-(jp'-lp)\), with \(j\) and \(l\) in the ranges
 of~\eqref{eq:Prs-def}.  Their maximal magnitude is
 \((R-1)p'+(S-1)p=Rp'+Sp-p'-p\), attained at \((j,l)=(-(R-1),S-1)\).  For both
-parities \(R^\pm_kp'+S^\pm_kp=m^\pm_k\).  For even \(k\), the roots of the
+parities \(R^\pm_kp'+S^\pm_kp=n^\pm_k\).  For even \(k\), the roots of the
 factor \(P_{r,s}\) have magnitude at most \(n_1-p'-p\), and
-\(n_1-p'-p<pp'-p'-p<m^\pm_k-p'-p\).
+\(n_1-p'-p<pp'-p'-p<n^\pm_k-p'-p\).
 \end{proof}
 
 For even \(k\), the proof of Proposition~\ref{prop:two-term-criteria} factors
@@ -3818,7 +3733,7 @@ Lemma~\ref{lem:pi-factorization}(ii) factors \(w^\pm_k\) through
 \(\chi_{r,s}(b_\star)\).  Both describe the same vector, since a singular
 vector of \(M(c_\star,\lambda)\) of a given level is unique up to a scalar.
 
-\begin{theorem}[Top Jantzen layer for \(\mathcal B_N\) and \(H_N\)]
+\begin{theorem}[Top Jantzen layer for \(\mathcal B_N\) and \(\Hsph_N\)]
 \label{thm:top-layer-sph}
 Let \(k\geq1\) and \(\ell_k\leq N<\ell_{k+1}\).  Let \(B^k\) be the \(k\)-th
 Jantzen form of \(M(c_\star,\lambda)\) (Lemma~\ref{lem:top-coefficient}), and let
@@ -3834,10 +3749,10 @@ Then \(j_N(\lambda)=k\).  For each sign with \(\ell^\pm_k\leq N\) one has
    \frac{\mathcal V^\pm_k(\Delta_4,\Delta_3)\,\mathcal V^\pm_k(\Delta_1,\Delta_2)}{\gamma^\pm_k}\,
    \mathcal B_{N-\ell^\pm_k}(c_\star,\mu^\pm_k,\Delta_i),
  \label{eq:top-B}\\
- \lim_{\Delta\to\lambda}(\Delta-\lambda)^k H_N(c_\star,\Delta,\Delta_i)
+ \lim_{\Delta\to\lambda}(\Delta-\lambda)^k \Hsph_N(c_\star,\Delta,\Delta_i)
  &=\sum_{\pm:\ \ell^\pm_k\leq N}
    \frac{\mathcal V^\pm_k(\Delta_4,\Delta_3)\,\mathcal V^\pm_k(\Delta_1,\Delta_2)}{\gamma^\pm_k}\,
-   H_{N-\ell^\pm_k}(c_\star,\mu^\pm_k,\Delta_i).
+   \Hsph_{N-\ell^\pm_k}(c_\star,\mu^\pm_k,\Delta_i).
  \label{eq:top-H}
 \end{align}
 \end{theorem}
@@ -3867,9 +3782,9 @@ The prefactors at \(\lambda\) and at \(\mu^\pm_k\) are related by
 Extracting \([x^{-k}]\) and using~\eqref{eq:top-B} at each level of the layer
 gives
 \begin{multline*}
- \sum_{N'=\ell_k}^{\ell_{k+1}-1}[x^{-k}]H_{N'}(16q)^{N'}\\
+ \sum_{N'=\ell_k}^{\ell_{k+1}-1}[x^{-k}]\Hsph_{N'}(16q)^{N'}\\
  \equiv\sum_{\pm}\frac{\mathcal V^\pm_k(\Delta_4,\Delta_3)\mathcal V^\pm_k(\Delta_1,\Delta_2)}{\gamma^\pm_k}
-   (16q)^{\ell^\pm_k}\sum_{r=0}^{\ell_{k+1}-1-\ell^\pm_k}H_r(c_\star,\mu^\pm_k,\Delta_i)(16q)^r
+   (16q)^{\ell^\pm_k}\sum_{r=0}^{\ell_{k+1}-1-\ell^\pm_k}\Hsph_r(c_\star,\mu^\pm_k,\Delta_i)(16q)^r
 \end{multline*}
 modulo \(q^{\ell_{k+1}}\).  Extracting \([(16q)^N]\) gives~\eqref{eq:top-H}.
 \end{proof}
@@ -3898,15 +3813,15 @@ can be evaluated.
 Fix \(k=j_N(\lambda)\).  For \(k=0\), Theorem~\ref{thm:jantzen-bound} gives
 regularity.  For \(k\geq1\), so that \(\ell_k\leq N<\ell_{k+1}\), set
 \(M:=N-\ell^{\mathrm{small}}_k\geq0\), \(\mu:=\mu^{\mathrm{small}}_k\) and
-\(\Lambda_\mu:=im^{\mathrm{small}}_k/\sqrt{pp'}\).
+\(\Lambda_\mu:=in^{\mathrm{small}}_k/\sqrt{pp'}\).
 By Theorem~\ref{thm:top-layer-sph}, \(\det G_m(c_\star,\mu)\neq0\) for
 \(0\leq m\leq M\).  Specialize the external weights to
 \(\Delta_j=(x_j^2-(p'-p)^2)/(4pp')\), where
 \[
- x_1=m^{\mathrm{small}}_k+p',\quad
+ x_1=n^{\mathrm{small}}_k+p',\quad
  x_2=2p'-p,\quad
  x_3=kpp'-p,\quad
- x_4=\frac{m^{\mathrm{small}}_k-m^{\mathrm{big}}_k+2p'}{2},
+ x_4=\frac{n^{\mathrm{small}}_k-n^{\mathrm{big}}_k+2p'}{2},
 \]
 and choose \(\Lambda_j=ix_j/\sqrt{pp'}\) for \(j=1,2\) and
 \(\Lambda_j=-ix_j/\sqrt{pp'}\) for \(j=3,4\).  Since \(\Delta_j\) depends only
@@ -3914,18 +3829,18 @@ on \(\Lambda_j^2\), Lemma~\ref{lem:pi-factorization}(iii) applies to these
 values (its statements are unchanged under a common sign change).
 
 \emph{(a) Vanishing of the higher branch.}  Since
-\(x_4-x_3=-(m^{\mathrm{big}}_k-p'-p)\), Lemma~\ref{lem:pi-factorization}(iii)
+\(x_4-x_3=-(n^{\mathrm{big}}_k-p'-p)\), Lemma~\ref{lem:pi-factorization}(iii)
 gives \(\mathcal V^{\mathrm{big}}_k(\Delta_4,\Delta_3)=0\).
 
 \emph{(b) Nonvanishing of the lower-branch factors.}  The threshold
-\(m^{\mathrm{small}}_k-p'-p\) is nonnegative: for \(k=1\),
-\(m^{\mathrm{small}}_1=p'r+ps\geq p'+p\), and for \(k\geq2\),
-\(m^{\mathrm{small}}_k>pp'>p'+p\).  Each of the four quantities
+\(n^{\mathrm{small}}_k-p'-p\) is nonnegative: for \(k=1\),
+\(n^{\mathrm{small}}_1=p'r+ps\geq p'+p\), and for \(k\geq2\),
+\(n^{\mathrm{small}}_k>pp'>p'+p\).  Each of the four quantities
 \begin{align*}
- x_1+x_2&=m^{\mathrm{small}}_k+3p'-p,&
- x_1-x_2&=m^{\mathrm{small}}_k-p'+p,\\
- x_3-x_4&=m^{\mathrm{big}}_k-p'-p,&
- x_3+x_4&=m^{\mathrm{small}}_k+p'-p
+ x_1+x_2&=n^{\mathrm{small}}_k+3p'-p,&
+ x_1-x_2&=n^{\mathrm{small}}_k-p'+p,\\
+ x_3-x_4&=n^{\mathrm{big}}_k-p'-p,&
+ x_3+x_4&=n^{\mathrm{small}}_k+p'-p
 \end{align*}
 is larger than this threshold.  By Lemma~\ref{lem:pi-factorization}(iii),
 \(\mathcal V^{\mathrm{small}}_k(\Delta_1,\Delta_2)\neq0\) and
@@ -3955,21 +3870,21 @@ At our specialization \(\Delta_2=h_{2,1}(b_\star)\),
 \(\Lambda_1=\Lambda_\mu+b_\star\) and
 \[
  b_\star^2=-\frac{p'}{p},\qquad
- b_\star\Lambda_\mu=-\frac{m^{\mathrm{small}}_k}{p},\qquad
+ b_\star\Lambda_\mu=-\frac{n^{\mathrm{small}}_k}{p},\qquad
  b_\star\Lambda_3=\frac{x_3}{p},\qquad
  b_\star\Lambda_4=\frac{x_4}{p}.
 \]
 \begin{enumerate}\setlength{\itemsep}{1pt}
-\item \(C=1-(p'+m^{\mathrm{small}}_k)/p\notin\{0,-1,\dots,-(M-1)\}\): if
+\item \(C=1-(p'+n^{\mathrm{small}}_k)/p\notin\{0,-1,\dots,-(M-1)\}\): if
   \(C=1-u\) for an integer \(1\leq u\leq M\), then
-  \(m^{\mathrm{small}}_k=up-p'\), so
+  \(n^{\mathrm{small}}_k=up-p'\), so
   \(\Lambda_\mu=-(b_\star+ub_\star^{-1})\) and \(\mu=h_{1,u}(b_\star)\),
   forcing \(\det G_M(c_\star,\mu)=0\), contradicting
   Theorem~\ref{thm:top-layer-sph}.  Both sides of the identity for \(\mathcal B_m\)
   specialize through degree \(M\), since \(\det G_m(c_\star,\mu)\neq0\) and
   \((C)_m\neq0\) for \(m\leq M\).
 \item Substitution gives
-  \(B=\frac12(1-\frac{p'+m^{\mathrm{small}}_k}{p}+\frac{m^{\mathrm{small}}_k+p'-p}{p})=0\),
+  \(B=\frac12(1-\frac{p'+n^{\mathrm{small}}_k}{p}+\frac{n^{\mathrm{small}}_k+p'-p}{p})=0\),
   so the hypergeometric factor is \(1\) through degree \(M\).
 \item \(\Omega=\frac12(1-\frac{p'}{p}+\frac{kpp'-p}{p})=\frac{(kp-1)p'}{2p}\).
   Since \(\gcd(p,(kp-1)p')=1\) and \(p\geq2\), \(\Omega\notin\mathbb Z\).
@@ -3978,11 +3893,11 @@ Therefore \(\mathcal B_M=(-1)^M\binom{\Omega}{M}\neq0\), so the
 right-hand side of~\eqref{eq:top-B} is nonzero.
 \end{proof}
 
-\begin{theorem}[Sharp pole order for \(H_N\)]
+\begin{theorem}[Sharp pole order for \(\Hsph_N\)]
 \label{thm:sharp-H}
 For every coprime pair \(p,p'\geq2\), every interior Kac weight
 \(\lambda=h_{r,s}(b_\star)\), and every level \(N\geq1\), the elliptic
-coefficient \(H_N(c_\star,\Delta,\Delta_1,\Delta_2,\Delta_3,\Delta_4)\),
+coefficient \(\Hsph_N(c_\star,\Delta,\Delta_1,\Delta_2,\Delta_3,\Delta_4)\),
 viewed as a rational function of \(\Delta\) over
 \(\mathbb Q(\Delta_1,\Delta_2,\Delta_3,\Delta_4)\), has pole order exactly
 \(j_N(\lambda)\) at \(\Delta=\lambda\).
@@ -3992,17 +3907,17 @@ viewed as a rational function of \(\Delta\) over
 The plan is the one of Theorem~\ref{thm:sharp-B}, with a different
 specialization.  Setting \((\Delta_1,\Delta_2)=(\mu,0)\) inserts the
 identity, so that \(\mathcal B_m=\delta_{m,0}\) through the level needed and
-\(H_M\) comes from the prefactor \(\widetilde\Phi\) alone.  On the line
+\(\Hsph_M\) comes from the prefactor \(\widetilde\Phi\) alone.  On the line
 \(\Lambda_3-\Lambda_4=i\alpha\), \(\Lambda_3+\Lambda_4=iv\) in the momenta,
-with \(\alpha\) fixed below, the top coefficient \([v^M]H_M\)
+with \(\alpha\) fixed below, the top coefficient \([v^M]\Hsph_M\)
 is then a value of a Hermite polynomial, and its nonvanishing is a question
 about the roots of Hermite polynomials.
 
 Use \(k\), \(M\) and \(\mu\) as in the proof of Theorem~\ref{thm:sharp-B}; the
 case \(k=0\) is the same.  For \(k\geq1\) specialize
 \((\Delta_1,\Delta_2):=(\mu,0)\); in the coordinates of
-Lemma~\ref{lem:pi-factorization}(iii) this is \(x_1=m^{\mathrm{small}}_k\) and
-\(x_2=p'-p\).  Put \(e_k:=m^{\mathrm{big}}_k-p'-p\) and
+Lemma~\ref{lem:pi-factorization}(iii) this is \(x_1=n^{\mathrm{small}}_k\) and
+\(x_2=p'-p\).  Put \(e_k:=n^{\mathrm{big}}_k-p'-p\) and
 \(\alpha:=e_k/\sqrt{pp'}\), and restrict the momenta \((\Lambda_3,\Lambda_4)\) to the affine
 line
 \[
@@ -4014,12 +3929,12 @@ with \(v\) an indeterminate.
   Lemma~\ref{lem:pi-factorization}(iii), \(\mathcal V^{\mathrm{big}}_k(\Delta_4,\Delta_3)=0\)
   identically in \(v\).
 \item \emph{Nonvanishing of the lower-branch factors.}  Both
-  \(x_1\pm x_2=m^{\mathrm{small}}_k\pm(p'-p)\) exceed the nonnegative
-  threshold \(m^{\mathrm{small}}_k-p'-p\), so
+  \(x_1\pm x_2=n^{\mathrm{small}}_k\pm(p'-p)\) exceed the nonnegative
+  threshold \(n^{\mathrm{small}}_k-p'-p\), so
   \(\mathcal V^{\mathrm{small}}_k(\mu,0)\neq0\).  On the affine line, every linear
   factor of \(\mathcal V^{\mathrm{small}}_k(\Delta_4,\Delta_3)\) is either nonconstant
   in \(v\) or a constant \(\alpha\pm c\) with
-  \(|c|\leq(m^{\mathrm{small}}_k-p'-p)/\sqrt{pp'}<\alpha\), so
+  \(|c|\leq(n^{\mathrm{small}}_k-p'-p)/\sqrt{pp'}<\alpha\), so
   \(\mathcal V^{\mathrm{small}}_k(\Delta_4,\Delta_3)\) is a nonzero polynomial in \(v\).
 \item \emph{Identity insertion and the Hermite coefficient.}
   At \((\Delta_1,\Delta_2)=(\mu,0)\), the three-point polynomial
@@ -4030,7 +3945,7 @@ with \(v\) an indeterminate.
   \(\mathcal B_m(c_\star,\mu,\mu,0,\Delta_3(v),\Delta_4(v))=\delta_{m,0}\)
   for \(0\leq m\leq M\).  By~\eqref{eq:H-def}, modulo \(q^{M+1}\),
   \begin{multline*}
-   H(c_\star,\mu,\mu,0,\Delta_3(v),\Delta_4(v);q)\\
+   \Hsph(c_\star,\mu,\mu,0,\Delta_3(v),\Delta_4(v);q)\\
    \equiv\left(\frac{16q}{z}\right)^{\frac{c_\star-1}{24}-\mu}
          (1-z)^{\Delta_3(v)-\frac{c_\star-1}{24}}
          \theta_3^{4(\mu+\Delta_3(v)+\Delta_4(v))-\frac{c_\star-1}{2}}.
@@ -4047,7 +3962,7 @@ with \(v\) an indeterminate.
   \(-v^2q^2\) have equal degree in \(v\) and in \(q\).  The remaining
   \(v\)-independent factor is \(1+O(q)\).  Every other monomial \(v^aq^b\) has
   \(a<b\).  Thus
-  \(f(v):=H_M(c_\star,\mu,\mu,0,\Delta_3(v),\Delta_4(v))\) is a polynomial in
+  \(f(v):=\Hsph_M(c_\star,\mu,\mu,0,\Delta_3(v),\Delta_4(v))\) is a polynomial in
   \(v\) of degree at most \(M\).  Let \(\mathrm{Herm}_M(x)\) denote the \(M\)-th
   physicist's Hermite polynomial, so that
   \(\exp(2x\xi-\xi^2)=\sum_{n\geq0}\mathrm{Herm}_n(x)\xi^n/n!\).  The \([v^M]\) coefficient of \(f\)
@@ -4058,7 +3973,7 @@ with \(v\) an indeterminate.
    =\frac{(-1)^M}{16^M M!}\mathrm{Herm}_M(\alpha).
   \]
 \item \emph{Nonvanishing of \(\mathrm{Herm}_M(\alpha)\).}  Because
-  \(m^{\mathrm{big}}_k\geq pp'+1\), we have
+  \(n^{\mathrm{big}}_k\geq pp'+1\), we have
   \(e_k\geq(p-1)(p'-1)\geq2\) and
   \(\alpha^2=\frac{e_k^2}{pp'}\geq\frac{(p-1)^2}{p}\cdot\frac{(p'-1)^2}{p'}\).
   \begin{itemize}\setlength{\itemsep}{1pt}
@@ -4073,7 +3988,7 @@ with \(v\) an indeterminate.
     \(p'\geq4\), and then \(\alpha^2\geq\frac43\cdot\frac94=3\).  In both cases
     \(\alpha^2\geq\frac85>\frac32\).  At
     \((p,p')=(2,3)\) the only interior weight is \(\lambda=h_{1,1}=0\), with
-    \(r=s=1\).  For \(k=1\), \(m^{\mathrm{big}}_1=7\), so \(e_1=2\) and
+    \(r=s=1\).  For \(k=1\), \(n^{\mathrm{big}}_1=7\), so \(e_1=2\) and
     \(\alpha^2=\frac23\).  For \(k\geq2\), \(e_k\geq13-5=8\) and
     \(\alpha^2\geq\frac{32}{3}\).  In every case \(\alpha^2\neq\frac32\).
   \item \(M\geq4\): Write \(M=2m+\varepsilon\) with \(m\geq2\) and
@@ -4116,17 +4031,17 @@ computation, and at the three interior weights of the Ising model.
 Let \((p,p')=(2,3)\), so that \(c_\star=0\) and \(b_\star^2=-\tfrac32\), and
 let \(\lambda=h_{1,1}(b_\star)=0\).  The first two Jantzen layers have
 \(\ell^+_1=1\), \(\ell^-_1=2\), \(\ell^-_2=5\) and \(\ell^+_2=7\).  Hence, for
-indeterminate external weights, the first double pole of \(H_N(0,\Delta,\Delta_i)\) and
+indeterminate external weights, the first double pole of \(\Hsph_N(0,\Delta,\Delta_i)\) and
 \(\mathcal B_N(0,\Delta,\Delta_i)\) at \(\Delta=0\) occurs at \(N=5\),
 where Theorem~\ref{thm:top-layer-sph} gives
 \begin{align*}
- \lim_{\Delta\to0}\Delta^2 H_5(0,\Delta,\Delta_i)
+ \lim_{\Delta\to0}\Delta^2 \Hsph_5(0,\Delta,\Delta_i)
  &=\lim_{\Delta\to0}\Delta^2 \mathcal B_5(0,\Delta,\Delta_i)\\
  &=\frac{P_{1,1}(b_\star,\Delta_4,\Delta_3)\,P_{1,4}(b_\star,\Delta_4,\Delta_3)\,
          P_{1,1}(b_\star,\Delta_1,\Delta_2)\,P_{1,4}(b_\star,\Delta_1,\Delta_2)}{\gamma^-_2}
 \end{align*}
 with the second Jantzen norm \(\gamma^-_2=-11200/3\) of \(w^-_2\).  The
-\(H_5\) coefficient matches~\cite[\S3.2, (3.24)]{Ribault2019} after setting
+\(\Hsph_5\) coefficient matches~\cite[\S3.2, (3.24)]{Ribault2019} after setting
 \(b=i\beta\), writing Ribault's momenta as \(P^{\mathrm R}_j=i\Lambda_j/2\),
 and exchanging \(\Delta_3\) and \(\Delta_4\); the exchange
 multiplies \(P_{1,1}P_{1,4}\) by \((-1)^5=-1\).
@@ -4138,7 +4053,7 @@ Let \((p,p')=(3,4)\), so that \(c_\star=\tfrac12\) and
 \(b_\star^2=-\tfrac43\).  The table lists the three interior Kac weights: the
 energy weight \(\tfrac12\), the spin weight \(\tfrac1{16}\) and the identity
 weight \(0\).  For each of them and indeterminate external weights, both
-\(\mathcal B_N(\tfrac12,\Delta,\Delta_i)\) and \(H_N(\tfrac12,\Delta,\Delta_i)\)
+\(\mathcal B_N(\tfrac12,\Delta,\Delta_i)\) and \(\Hsph_N(\tfrac12,\Delta,\Delta_i)\)
 have their first double pole at \(\Delta=\lambda\) at the listed level \(N\),
 with coefficient \(\mathcal V(\Delta_4,\Delta_3)\,\mathcal V(\Delta_1,\Delta_2)/\gamma\) of
 \((\Delta-\lambda)^{-2}\):
@@ -4157,7 +4072,7 @@ The second Jantzen norms are those in~Proposition~\ref{prop:ising-double-poles}.
 \begin{proof}[Proof of Propositions~\ref{prop:c0-example} and~\ref{prop:ising-example}]
 In each case the level formulas give the listed \(N=\ell_2\).  At this level
 Theorem~\ref{thm:top-layer-sph} has the single term \(M=0\), where
-\(H_0=\mathcal B_0=1\); Lemma~\ref{lem:pi-factorization}(ii) at \(j=1\) gives
+\(\Hsph_0=\mathcal B_0=1\); Lemma~\ref{lem:pi-factorization}(ii) at \(j=1\) gives
 \(\mathcal V\), and the norm is
 \(\gamma=B^2(w^{\mathrm{small}}_2,w^{\mathrm{small}}_2)\).
 
@@ -4518,6 +4433,108 @@ all \(M\geq0\).  Since \(P_M/4^M\) is the product of the
 normalized product above and \((M!/2^M)Y^MH_M\), part~(ii) follows.
 \end{proof}
 
+\section{Proof of Proposition~\ref{prop:two-term-criteria}, Case~3}\label{app:case3}
+
+We keep the notation of the proof of Proposition~\ref{prop:two-term-criteria}:
+\(\varpi\mid p'\) is an odd prime with \(E=v_\varpi(p')\), \(M^\pm=N-\ell^\pm_k\),
+\(x_0,x_1,x_2\) are the momenta of \(0\), \(d_1=h_{1,3}(b_\star)\) and
+\(d_2=h_{1,-3}(b_\star)\), and \(2\leq s\leq p'-2\) with \(s\equiv\pm1\pmod\varpi\).
+The steps are those listed in Case~3 there.
+
+Solving
+\(|p'a'\pm pl|=p'+3p\) in odd positive \((a',l)\) yields \((1,3)\),
+\((1+2ip,2ip'-3)\) and \((2ip-1,2ip'+3)\) (\(i\geq1\)); counting on
+\(\mathcal N^\pm_k\) as in Case~1 of that proof gives
+\(\ord_{d=d_2}\mathcal N^+_k=\ord_{d=d_2}\mathcal N^-_k=k\).  Put
+\(x_1(\varepsilon)=p'-3p+\varepsilon\) and
+\(x_2(\varepsilon)=p'+3p-\varepsilon\).  As \(a'\) runs over odd
+\(1\leq a'<2R\), \(A\in\{1-a',1+a'\}\) runs once over
+\(\{0,\pm2,\ldots,\pm2(R-1),2R\}\), so
+\[
+ \frac{{\mathcal N}_{R,S}(b_\star,d_{x_1(\varepsilon)})}
+      {{\mathcal N}_{R,S}(b_\star,d_{x_2(\varepsilon)})}
+ =\prod_{A}\prod_{\text{odd }1\leq l<2S}
+ \frac{(p'A-p(3+l)+\varepsilon)(p'A-p(3-l)+\varepsilon)}
+      {(p'A+p(3+l)-\varepsilon)(p'A+p(3-l)-\varepsilon)}.
+\]
+Sending \(A\mapsto-A\) in the denominator cancels every
+\(A\in\{0,\pm2,\ldots,\pm2(R-1)\}\) (with \((-1)^{2S}=+1\)), leaving
+\(A=2R\).  For each factor \({\mathcal N}_{R,S}\) of \(\mathcal N^\pm_k\) that is not
+common to both signs, \(p\nmid R\), so no factor \(2Rp'\pm2ip\) vanishes at
+\(\varepsilon=0\).  The values \(3\pm l\) form \(\{4-2S,6-2S,\dots,2S+2\}\);
+cancelling \(\{4-2S,\dots,2S-4\}\) with its negation leaves
+\(\{2S-2,2S,2S+2\}\), so
+\[
+ \lim_{\varepsilon\to0}
+ \frac{{\mathcal N}_{R,S}(b_\star,d_{x_1(\varepsilon)})}
+      {{\mathcal N}_{R,S}(b_\star,d_{x_2(\varepsilon)})}
+ =\prod_{\epsilon\in\{-1,0,1\}}\frac{Rp'-Sp-\epsilon p}{Rp'+Sp+\epsilon p}.
+\]
+Since
+\[
+ d_{x_1(\varepsilon)}-d_1=\tfrac{p'-3p}{2pp'}\varepsilon+O(\varepsilon^2),\qquad
+ d_{x_2(\varepsilon)}-d_2=-\tfrac{p'+3p}{2pp'}\varepsilon+O(\varepsilon^2)
+\]
+(with \(p'\neq3p\) as \(\gcd(p,p')=1\) and \(p\geq2\)), and
+\(\ord_{d_1}\mathcal N^\pm_k=\ord_{d_2}\mathcal N^\pm_k=k\), the prefactors
+\((-(p'-3p)/(p'+3p))^k\) cancel in the ratio of the two branches.  For both
+parities of \(k\), the factors \((R^\pm,S^\pm)\) not common to both signs
+satisfy \(R^+p'-S^+p=-(R^-p'-S^-p)\notin\{0,\pm p\}\) (since \(p\nmid r\),
+hence \(p\nmid(R^+p'-S^+p)\)) and \(R^\pm p'+S^\pm p=n^\pm_k\).  With
+\(y=R^+p'-S^+p\), the limits above for these factors have the numerators and
+denominators
+\[
+ \begin{aligned}
+  \prod_{\epsilon\in\{-1,0,1\}}(R^-p'-S^-p-\epsilon p)
+  &=\prod_{\epsilon}(-y-\epsilon p)=-\prod_{\epsilon}(y-\epsilon p),\\
+  \prod_{\epsilon\in\{-1,0,1\}}(R^\pm p'+S^\pm p+\epsilon p)
+  &=n^\pm_k\bigl((n^\pm_k)^2-p^2\bigr),
+ \end{aligned}
+\]
+so the numerators of the two signs have ratio \(-1\), and
+\[
+ X_k:=\frac{[(d-d_1)^k]\mathcal N^+_k\big/[(d-d_1)^k]\mathcal N^-_k}
+          {[(d-d_2)^k]\mathcal N^+_k\big/[(d-d_2)^k]\mathcal N^-_k}
+ =-\frac{n^-_k\bigl((n^-_k)^2-p^2\bigr)}{n^+_k\bigl((n^+_k)^2-p^2\bigr)}.
+\]
+Using \(n^+_k+n^-_k=2kpp'\) and factoring \((n^+_k)^3+(n^-_k)^3\) gives
+\[
+ X_k-1=\frac{-2kpp'\bigl(3(n^+_k)^2-p^2-6kpp'n^+_k+4k^2p^2p'^2\bigr)}
+            {n^+_k\bigl((n^+_k)^2-p^2\bigr)}.
+\]
+Because \(n^+_k\equiv\pm ps\equiv\pm p\pmod\varpi\) and \(\varpi\nmid2p\), both
+\(n^+_k\) and the parenthesized factor (\(\equiv2p^2\pmod\varpi\)) are
+\(\varpi\)-adic units, while \(v_\varpi((n^+_k)^2-p^2)\geq1\).  Hence either
+\(v_\varpi(X_k)\neq0\) or
+\[
+ v_\varpi(X_k-1)=v_\varpi(k)+E-v_\varpi\bigl((n^+_k)^2-p^2\bigr)\leq v_\varpi(k)+E-1.
+\]
+Let \(T_0=-p'/p\) and \(Y^\pm=p'((n^\pm_k)^2-(p'-p)^2)/(4p^3)\).  Then
+\(v_\varpi(T_0)=E\) and \(v_\varpi(Y^\pm)\geq E+1\), since
+\((n^\pm_k)^2\equiv p^2\pmod\varpi\); moreover
+\(v_\varpi(M^+-M^-)\geq v_\varpi(k)\), and
+\(Y^+-Y^-=p'(2kpp')(n^+_k-n^-_k)/(4p^3)\) has
+\(v_\varpi(Y^+-Y^-)\geq v_\varpi(k)+2E\).  By
+Proposition~\ref{prop:h13-nonvanishing}(iii),
+\(H_{M^\pm}(c_\star,\mu^\pm_k,d)\) is regular and nonzero for \(d=d_1,d_2\).
+Put
+\[
+ H_{\mathrm{rat}}:=\frac{H_{M^+}(d_1)/H_{M^+}(d_2)}{H_{M^-}(d_1)/H_{M^-}(d_2)};
+\]
+the common denominators \(\prod_u(2\mu^\pm_k-2h_{u,1})\) cancel in this ratio.
+Proposition~\ref{prop:h13-nonvanishing}(iii) gives
+\(v_\varpi(H_{\mathrm{rat}})=0\), and
+Proposition~\ref{prop:h13-nonvanishing}(iv) with \(e=v_\varpi(k)\) gives
+\(v_\varpi(H_{\mathrm{rat}}-1)\geq v_\varpi(k)+E\).  If \(v_\varpi(X_k)\neq0\), then
+\(v_\varpi(X_kH_{\mathrm{rat}})\neq0\); otherwise
+\(X_kH_{\mathrm{rat}}-1=(X_k-1)H_{\mathrm{rat}}+(H_{\mathrm{rat}}-1)\) has
+valuation \(v_\varpi(X_k-1)\leq v_\varpi(k)+E-1\).  So \(X_kH_{\mathrm{rat}}\neq1\).
+If \([(d-d_1)^k]P_N(d)\) and \([(d-d_2)^k]P_N(d)\) both vanished, then the
+leading coefficients \([(d-d_1)^k]\mathcal N^\pm_k\,H_{M^\pm}(d_1)/\gamma^\pm_k\)
+of the two summands of \(P_N\) at \(d_1\) would be opposite, and likewise at \(d_2\), and dividing their ratio at \(d_1\) by
+their ratio at \(d_2\) removes \(\gamma^\pm_k\) and gives
+\(X_kH_{\mathrm{rat}}=1\).  Hence \(P_N\not\equiv0\).
+
 \section*{AI-use disclosure}
 
 AI systems contributed substantially to developing and checking the
@@ -4629,6 +4646,13 @@ Verma modules over the Virasoro algebra},
 Funct.\ Anal.\ Appl. \textbf{16} (1982) 114--126,
 \href{https://doi.org/10.1007/BF01081626}{doi:\allowbreak 10.1007/BF01081626}.
 
+\bibitem[FF84]{FeiginFuchs1984}
+B.~L.~Feigin and D.~B.~Fuchs,
+\emph{Verma modules over the Virasoro algebra},
+in \emph{Topology (Leningrad, 1982)}, Lecture Notes in Mathematics, Springer,
+Berlin (1984) 230--245,
+\href{https://doi.org/10.1007/BFb0099939}{doi:\allowbreak 10.1007/BFb0099939}.
+
 \bibitem[HJS10]{HadaszJaskolskiSuchanek2010}
 L.~Hadasz, Z.~Jask\'olski and P.~Suchanek,
 \emph{Recursive representation of the torus 1-point conformal block},
@@ -4670,6 +4694,15 @@ Lecture Notes in Physics \textbf{94}, Springer (1979) 441--445,
 \href{https://doi.org/10.1007/3-540-09238-2_102}%
 {doi:\allowbreak 10.1007/3-540-09238-2\_102}.
 
+\bibitem[KM17]{KrausMaloney2017}
+P.~Kraus and A.~Maloney,
+\emph{A Cardy formula for three-point coefficients: how the black hole got
+its spots},
+JHEP \textbf{05} (2017) 160,
+\href{https://doi.org/10.1007/JHEP05(2017)160}%
+{doi:\allowbreak 10.1007/JHEP05(2017)160},
+\href{https://arxiv.org/abs/1608.03284}{arXiv:1608.03284}.
+
 \bibitem[NR21a]{NemkovRibault2021}
 N.~Nemkov and S.~Ribault,
 \emph{Analytic conformal bootstrap and Virasoro primary fields in the
@@ -4687,6 +4720,14 @@ SciPost Phys.\ \textbf{10} (2021) 021,
 \href{https://doi.org/10.21468/SciPostPhys.10.1.021}%
 {doi:\allowbreak 10.21468/SciPostPhys.10.1.021},
 \href{https://arxiv.org/abs/2007.04190v6}{arXiv:2007.04190v6}.
+
+\bibitem[Per15]{Perlmutter2015}
+E.~Perlmutter,
+\emph{Virasoro conformal blocks in closed form},
+JHEP \textbf{08} (2015) 088,
+\href{https://doi.org/10.1007/JHEP08(2015)088}%
+{doi:\allowbreak 10.1007/JHEP08(2015)088},
+\href{https://arxiv.org/abs/1502.07742}{arXiv:1502.07742}.
 
 \bibitem[Pog09]{Poghossian2009}
 R.~Poghossian,
@@ -4706,13 +4747,13 @@ conformal block and its light limit},
 L.~P.~Polzer,
 \emph{Zamolodchikov's large-weight limit for sphere four-point Virasoro
 blocks},
-companion manuscript, version of November 25, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
+companion manuscript, version of November 29, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
 
 \bibitem[Pol26b]{PolzerTraces2026}
 L.~P.~Polzer,
 \emph{A generalized Rocha--Caridi formula for torus one-point traces in
 minimal models},
-companion manuscript, version of November 25, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
+companion manuscript, version of November 29, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
 
 \bibitem[Rib19]{Ribault2019}
 S.~Ribault,

@@ -44,6 +44,13 @@ Lemma 7.11 are `W`, `U_g`.  `irreducible/paper.tex` renamed
 terms only: `BGG weight` is `the ratio Ω`, `BGG orbit` and `BGG arrow` are `orbit` and `arrow`,
 `Jantzen vertex form/ratio` are `Jantzen torus form` and `ratio of the torus and Jantzen forms`, and the
 titles of Theorem 4.2, Corollary 4.4, Proposition 5.3 and Lemma 7.1 changed; labels are unchanged.
+Evening of 2026-11-29: `paper.tex` writes the layer momenta `m^±_k`, `m^{small}_k`, `m^{big}_k` as
+`n^±_k`, `n^{small}_k`, `n^{big}_k` (Sections 1, 8, 9, 13, Corollary 8.9, Proposition 9.1), and Part II
+writes Zamolodchikov's elliptic coefficients `H_N` and series `H` as `H^{sph}_N` and `H^{sph}`
+(Sections 11 to 14); the Case 3 computation of the proof of Proposition 9.3 is now Appendix B
+(statement unchanged).  `irreducible/paper.tex` writes `t = b²` as `T` (and `t⋆`, `t₀` as `T⋆`,
+`T₀`) and the momenta `2ϖ_{R,±S}` as `Λ_{R,±S}` (Theorem 4.2, Proposition 6.1 and their proofs).
+No statement, definition or number changed; the Lean docstrings keep the old names.
 Theorems A, B and C of the introduction of `paper.tex` restate Theorems 7.3 and 12.6, Theorem 7.14
 with Corollary 7.15, and Theorems 8.1, 8.2, 13.1, 13.3 to 13.5 with Corollary 9.4; their Lean
 statements are those of the restated results, listed below.
