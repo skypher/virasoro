@@ -28,6 +28,10 @@ Section 10); in Proposition 9.2 the coefficients `c^{(ν)}_{i,j}(M)` are `ξ^{(�
 degree `D` in the proof of (iv) is `n`; in the proof of Theorem 13.4 the exponent `κ` is `E`.
 On 2026-11-28: Section 8.1 writes the class centres `c_ν`, `c_1`, `c_2`, `c_A`, `c_B` as `𝔠_ν`, `𝔠_1`,
 `𝔠_2`, `𝔠_A`, `𝔠_B`, and the half-integer `ω = (l+k)/2` in the proof of Theorem 8.8 as `υ`.
+On 2026-11-29: Corollary 7.16 writes its start weight `a` as `λ`; Section 8 writes the slopes `h_i`,
+`h_{aθ}` as `h'_i`, `h'_{aθ}` and the constant `K` as `p'² - p²`; Proposition 9.1 writes `c_k` as `Θ_k`
+(also in the Section 7 example and Proposition 9.3); Propositions 9.2 and 9.3 write the valuation
+`a = v_ϖ(p')` as `E`.
 Theorems A, B and C of the introduction of `paper.tex` restate Theorems 7.3 and 12.6, Theorem 7.14
 with Corollary 7.15, and Theorems 8.1, 8.2, 13.1, 13.3 to 13.5 with Corollary 9.4; their Lean
 statements are those of the restated results, listed below.

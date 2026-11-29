@@ -1055,6 +1055,16 @@ unmodified truncated recursion, without expanding in \(b-b_\star\).
 
 \section{Fusion descent, the Jantzen vertex filtration, and regularity}\label{sec:descent}
 
+This section proves Theorem~\ref{thm:descent-regularity}.  The torus form
+descends to \(L(c_\star,\lambda)\) exactly when it pairs each of the two
+singular vectors of the first layer with the highest-weight vector to zero,
+and Lemma~\ref{lem:fusion-injective} identifies the fusion set and the
+reflected set as the common roots of the fusion polynomials and of the torus
+norms of these two vectors.  Proposition~\ref{prop:jantzen-vertex} follows the
+torus form through the Jantzen filtration, and
+Lemma~\ref{lem:joint-holomorphicity} gives the joint regularity in
+\((b,\Delta)\) of part~(iv).
+
 \begin{lemma}[Intersection of primitive fusion and residue roots]\label{lem:fusion-injective}
 Let \(p,p'\geq2\) be coprime and \(0<r<p\), \(0<s<p'\).
 \begin{enumerate}
@@ -1656,7 +1666,18 @@ since each node has arrows to both nodes of the next layer
 =\Omega_{2k+1,2m+1}(\lambda\to\xi)/\Omega_{2k+1,2m+1}(\lambda\to\mu)\in\mathbb Q^\times\).
 \end{proof}
 
-\section{Two-layer \texorpdfstring{\(\delta\)}{delta}-Jantzen telescoping and the Rocha--Caridi identity}\label{sec:telescoping}
+\section{The Rocha--Caridi identity by telescoping along the diagram}\label{sec:telescoping}
+
+This section proves Theorem~\ref{thm:gen-rocha-caridi} and
+Corollary~\ref{cor:collision-free}.  Lemma~\ref{lem:degenerate-quotient-t} is a
+two-term identity at one node \(\mu\) of the diagram with arrows to \(\nu_1\)
+and \(\nu_2\).  Its proof deforms the charge along the Kac curve of the arrow
+\(\mu\to\nu_1\), where the Verma module at \(\mu\) has a single proper
+submodule, and lets the deformation go to zero; the quotient
+\(M(c_\star,\mu)/M(c_\star,\nu_1)\) then has length two, which brings in the
+trace at \(\nu_2\).  The proof of Theorem~\ref{thm:gen-rocha-caridi} rescales
+these identities by the BGG weights and sums them with alternating signs along
+a chain of nodes, in which the traces at the intermediate nodes cancel.
 
 \begin{lemma}[Two-layer \(\delta\)-Jantzen identity on the generic degenerate quotient]\label{lem:degenerate-quotient-t}
 Let \(b_\star^2=-p'/p\) (\(p,p'\geq2\) coprime), let
