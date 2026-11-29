@@ -685,11 +685,10 @@ root list \eqref{eq:P-RS-roots}, set \(\Lambda_1=Rb+Sb^{-1}\).  Then
 \(u=R+j\in\{1,3,\ldots,2R-1\}\) and \(v=S+l\in\{1,3,\ldots,2S-1\}\).
 \end{proof}
 
-\subsection{The braided BGG orbit at minimal-model charges}
+\subsection{The braided orbit at minimal-model charges}
 
 The embedding diagram of Figure~\ref{fig:braided} is the braided form of the
-Bernstein--Gelfand--Gelfand (BGG) resolution; we use the abbreviation BGG for
-its nodes and arrows.
+Bernstein--Gelfand--Gelfand resolution.
 
 Fix coprime \(p,p'\geq2\), \(b_\star^2=-p'/p\), and an interior Kac weight
 \(\lambda=h_{r,s}(b_\star)\), labeled as in Section~\ref{sec:recall}, so that
@@ -703,7 +702,7 @@ integers
 \end{equation}
 (for \(k\geq1\) these are the Coulomb momenta written \(m^\pm_k\)
 in~\cite[Section~8]{PolzerColliding2026}; here \(m\) is a fusion index), and
-the associated BGG orbit weights
+the associated orbit weights
 \begin{equation}\label{eq:bgg-weights}
  \mu^\pm_k:=\frac{(n^\pm_k)^2-(p'-p)^2}{4pp'}, \qquad
  \mu^\pm_k-\lambda=\frac{(n^\pm_k)^2-n_0^2}{4pp'}=\ell^\pm_k \qquad (k\geq1),
@@ -711,13 +710,12 @@ the associated BGG orbit weights
 where \(\ell^\pm_k\) are the layer levels of Section~\ref{sec:recall}.  Put
 \(\mu_0:=\lambda\) and \(\mathcal{O}_{p,p'}(r,s):=\{\mu_0\}\cup
 \{\mu^\pm_k:k\geq1\}\), the \emph{braided orbit} of \(\lambda\); these are the
-nodes of Figure~\ref{fig:braided}, and we call that figure the braided BGG
-diagram.  The orbit consists of the highest weights of the Verma submodules of
+nodes of Figure~\ref{fig:braided}.  The orbit consists of the highest weights of the Verma submodules of
 \(M(c_\star,\lambda)\) (Lemma~\ref{lem:bgg-arrows}(i)), and
 Theorem~\ref{thm:gen-rocha-caridi} writes the irreducible trace as an
 alternating sum of Verma blocks at these weights.
 
-\begin{lemma}[Structure and arithmetic of primitive BGG arrows]\label{lem:bgg-arrows}
+\begin{lemma}[Structure and arithmetic of primitive arrows]\label{lem:bgg-arrows}
 Let \(\mu\in\mathcal{O}_{p,p'}(r,s)\) lie at layer \(k\geq0\).  Thus
 \(\mu=\mu_0\) if \(k=0\), and \(\mu=\mu^\epsilon_k\) with
 \(\epsilon\in\{+,-\}\) if \(k\geq1\).
@@ -736,7 +734,7 @@ Let \(\mu\in\mathcal{O}_{p,p'}(r,s)\) lie at layer \(k\geq0\).  Thus
    positive Kac label \((R,S)\in\mathbb{Z}_{\geq1}^2\) with
    \(h_{R,S}(b_\star)=\mu\) and \(h_{R,-S}(b_\star)=\nu\), determined by
    \(p'R+pS=n_\nu\) and \(p'R-pS=\pm n_\mu\) (with \(n_\mu:=n^\epsilon_k\)).
- \item[(iii)] Every primitive BGG arrow \((R,S)\) satisfies:
+ \item[(iii)] Every primitive arrow \((R,S)\) satisfies:
    \begin{align}
     &R\equiv r\text{ or }p-r\pmod p, \qquad S\equiv s\text{ or }p'-s\pmod{p'},
       \label{eq:RS-mod}\\
@@ -834,7 +832,7 @@ irreducible quotient \(L(c_\star,\lambda)=M(c_\star,\lambda)/J(c_\star,\lambda)\
 of Section~\ref{sec:setup}.  When the external operator is the identity (\(d=0\)),
 the torus trace is the minimal-model character, expressed by Rocha--Caridi
 \cite{RochaCaridi1985} as an alternating sum of Verma characters over the
-braided BGG diagram of \(M(c_\star,\lambda)\) (Figure~\ref{fig:braided}).  For a
+embedding diagram of \(M(c_\star,\lambda)\) (Figure~\ref{fig:braided}).  For a
 primary insertion \(V_d(1)\) whose pairing descends to \(L(c_\star,\lambda)\)
 (Theorem~\ref{thm:descent-regularity}), define
 \begin{equation}\label{eq:irr-trace-def}
@@ -916,7 +914,7 @@ Moreover:
 \end{enumerate}
 \end{theorem}
 
-\begin{theorem}[Generic first-layer Jantzen vertex ratio]\label{thm:first-layer-ratio}
+\begin{theorem}[First-layer ratio at generic charge]\label{thm:first-layer-ratio}
 Let \(b\in\mathbb{C}^\times\) be generic, put \(t=b^2\), fix integers
 \(R,S\geq1\), and let \(0\leq k\leq R-1\) and \(0\leq m\leq S-1\) with
 \(d=h_{2k+1,2m+1}(b)\).  Let \(\chi_{R,S}(b)\in M(c(b),h_{R,S}(b))_{RS}\) be
@@ -954,7 +952,7 @@ where
 \end{equation}
 \end{theorem}
 
-Let \(\{\mu^\pm_j\}_{j\geq1}\) be the BGG orbit weights of
+Let \(\{\mu^\pm_j\}_{j\geq1}\) be the orbit weights of
 \(\lambda=h_{r,s}(b_\star)\) at levels \(\ell^\pm_j=\mu^\pm_j-\lambda\)
 (Section~\ref{sec:setup}), and give each \(\mu\in\mathcal O_{p,p'}(r,s)\) its
 momentum \(n_\mu\) from~\eqref{eq:bgg-momenta}: \(n_\lambda=n_0\) and
@@ -973,7 +971,7 @@ the value of~\eqref{eq:gamma-potential} at \(b=b_\star\) and
 \(2\varpi/b_\star=n_\mu/p'\).  No Gamma argument in~\eqref{eq:psi-star} is a
 nonpositive integer, so \(\Psi^\star_{2k+1,2m+1}(\mu)\) is finite and nonzero
 (proof of Proposition~\ref{prop:bgg-cocycle}).  For
-\(\mu,\xi\in\mathcal O_{p,p'}(r,s)\) define the \emph{BGG weight}
+\(\mu,\xi\in\mathcal O_{p,p'}(r,s)\) define the ratio
 \[
  \Omega_{2k+1,2m+1}(\mu\to\xi)
  :=\frac{\Psi^\star_{2k+1,2m+1}(\xi)}{\Psi^\star_{2k+1,2m+1}(\mu)}.
@@ -982,7 +980,8 @@ By Proposition~\ref{prop:bgg-cocycle}, the ratio~\eqref{eq:box-formula} of a
 primitive arrow \(\alpha\to\beta\), specialized at \(b_\star\), is
 \(\Omega_{2k+1,2m+1}(\alpha\to\beta)\), so \(\Omega_{2k+1,2m+1}(\mu\to\xi)\) is
 the product of these ratios along any directed path from \(\mu\) to \(\xi\)
-when such a path exists, and every BGG weight is a nonzero rational number.  Up to the sign \((-1)^j\)
+when such a path exists, and every \(\Omega_{2k+1,2m+1}(\mu\to\xi)\) is a nonzero
+rational number.  Up to the sign \((-1)^j\)
 and the power \(q^{\ell^\pm_j}\), \(\Omega_{2k+1,2m+1}(\lambda\to\mu^\pm_j)\) is
 the coefficient of the Verma block at \(\mu^\pm_j\) in the irreducible trace
 (Theorem~\ref{thm:gen-rocha-caridi}).
@@ -1014,8 +1013,8 @@ Consequently:
    compute \(T^{\mathrm{irr}}_N(c_\star,\lambda,d)\in\mathbb{Q}\) by a finite
    algebraic calculation from the generic recursion
    (Proposition~\ref{prop:generic-recursion}).
- \item[(c)] For every layer \(j\geq1\), the \(j\)-th Jantzen vertex ratio on
-   \(M(c_\star,\lambda)\) satisfies
+ \item[(c)] For every layer \(j\geq1\), the ratio of the torus and Jantzen
+   forms on the \(j\)-th layer of \(M(c_\star,\lambda)\) satisfies
    \[
     \sigma^\pm_j(\lambda)/\gamma^\pm_j(\lambda)
     =\Omega_{u,v}(\lambda\to\mu^\pm_j),
@@ -1040,7 +1039,7 @@ the generic recursion of Proposition~\ref{prop:generic-recursion} for
 the \emph{truncated recursion}, and similarly with \(R\leq k\) for
 \(d(b)=h_{2k+1,1}(b)\).
 
-\begin{corollary}[Collision-free single-index recursion]\label{cor:collision-free}
+\begin{corollary}[The truncated recursion at \(b_\star\) for single-index weights]\label{cor:collision-free}
 In Theorem~\ref{thm:gen-rocha-caridi}, suppose \(d=h_{1,2m+1}(b_\star)\) with
 \(0\leq m<\min(s,p'-s)\) (or dually \(d=h_{2k+1,1}(b_\star)\) with
 \(0\leq k<\min(r,p-r)\)).  Then in the truncated recursion for
@@ -1053,7 +1052,7 @@ each \(\mathcal{F}^{\mathrm{Verma}}_{c_\star,\mu^\pm_j,d}(q)\) in
 unmodified truncated recursion, without expanding in \(b-b_\star\).
 \end{corollary}
 
-\section{Fusion descent, the Jantzen vertex filtration, and regularity}\label{sec:descent}
+\section{Fusion descent, the torus form on the Jantzen filtration, and regularity}\label{sec:descent}
 
 This section proves Theorem~\ref{thm:descent-regularity}.  The torus form
 descends to \(L(c_\star,\lambda)\) exactly when it pairs each of the two
@@ -1157,13 +1156,13 @@ gives one, as in the proof of~\cite[Lemma~5.3]{PolzerColliding2026}.  From
  \qquad (i\geq1).
 \end{equation}
 
-\begin{proposition}[Jantzen vertex filtration and all-order pole cancellation]\label{prop:jantzen-vertex}
+\begin{proposition}[The torus form on the Jantzen filtration and all-order pole cancellation]\label{prop:jantzen-vertex}
 Let \(\mu\in\mathcal{O}_{p,p'}(r,s)\) (at layer \(k_0\geq0\)) and let
 \(d=h_{2k+1,2m+1}(b_\star)\in\mathcal{F}_{p,p'}(r,s)\).
 \begin{enumerate}
  \item[(i)] For every \(i\geq0\),
    \(\rho_x(\mathcal{J}^{(i)},\mathcal{J}^{(i)})\subset x^i\mathbb{C}[[x]]\),
-   and the \(i\)-th Jantzen vertex form
+   and the \(i\)-th Jantzen torus form
    \(\rho^{(i)}(a(0),b(0)):=[x^i]\rho_x(a(x),b(x))\) is well-defined on
    \(J^i(c_\star,\mu)\times J^i(c_\star,\mu)\), satisfies the \(V_d(1)\)
    Ward identity \eqref{eq:two-weight-ward} (with \(\Delta_1=\Delta_2=\mu\)),
@@ -1405,7 +1404,7 @@ gives
 \]
 \end{proof}
 
-\section{First-layer vertex ratio and the BGG weights}\label{sec:cocycle}
+\section{The first-layer ratio and its values at minimal-model charges}\label{sec:cocycle}
 
 This section proves Theorem~\ref{thm:first-layer-ratio}, and then shows that
 the first-layer ratios specialize at \(b_\star\) to nonzero rationals, each
@@ -1567,11 +1566,11 @@ Multiplying over \(j=1,\ldots,m\) and \(i=1,\ldots,k\) gives
 \]
 \end{proof}
 
-\begin{proposition}[Finiteness, nonvanishing, and Gamma form of the BGG weights]\label{prop:bgg-cocycle}
+\begin{proposition}[Finiteness, nonvanishing, and Gamma form of the ratios \(\Omega\)]\label{prop:bgg-cocycle}
 Let \(b_\star^2=-p'/p\) (\(p,p'\geq2\) coprime), \(\lambda=h_{r,s}(b_\star)\)
 interior, and \(d=h_{2k+1,2m+1}(b_\star)\in\mathcal{F}_{p,p'}(r,s)\).
 \begin{enumerate}
- \item[(i)] For every primitive BGG arrow \(\mu\to\nu\) in
+ \item[(i)] For every primitive arrow \(\mu\to\nu\) in
    \(\mathcal{O}_{p,p'}(r,s)\) with Kac label \((R,S)\), setting
    \(Q_0:=[1-R,R]\times[1-S,S]\) and \(Q_1:=[1-R+k,R+k]\times[1-S+m,S+m]\),
    every factor \(pe-p'a\) with \((a,e)\in(Q_1\setminus Q_0)\cup(Q_0\setminus Q_1)\)
@@ -1585,14 +1584,14 @@ interior, and \(d=h_{2k+1,2m+1}(b_\star)\in\mathcal{F}_{p,p'}(r,s)\).
    is finite and nonzero.
  \item[(ii)] For every \(\mu\in\mathcal{O}_{p,p'}(r,s)\),
    \(\Psi^\star_{2k+1,2m+1}(\mu)\) is finite and nonzero, and for every
-   primitive BGG arrow \(\alpha\to\beta\) in \(\mathcal{O}_{p,p'}(r,s)\) with
+   primitive arrow \(\alpha\to\beta\) in \(\mathcal{O}_{p,p'}(r,s)\) with
    Kac label \((R,S)\),
    \begin{equation}\label{eq:diamond-cocycle}
     c_{R,S}\Bigl(-\frac{p'}{p};2k+1,2m+1\Bigr)
     =\frac{\Psi^\star_{2k+1,2m+1}(\beta)}{\Psi^\star_{2k+1,2m+1}(\alpha)}
     =\Omega_{2k+1,2m+1}(\alpha\to\beta).
    \end{equation}
-   Hence the product of these ratios along any directed BGG path from \(\mu\)
+   Hence the product of these ratios along any directed path in the diagram from \(\mu\)
    to \(\xi\) is \(\Omega_{2k+1,2m+1}(\mu\to\xi)\), and
    \(\Omega_{2k+1,2m+1}(\mu\to\xi)\in\mathbb{Q}^\times\) for all
    \(\mu,\xi\in\mathcal{O}_{p,p'}(r,s)\).
@@ -1618,7 +1617,7 @@ then \(a\equiv r+i\in\{r+1,\ldots,p-1\}\) (when \(R\equiv r\pmod p\)) or
 
 For~(ii), set \(z_\mu:=n_\mu/p'\) for each \(\mu\in\mathcal{O}_{p,p'}(r,s)\)
 (so \(2\varpi_\mu/b_\star=\pm z_\mu\) and \(2\varpi_\mu b_\star=\pm t_\star z_\mu=\mp n_\mu/p\)),
-and evaluate the Gamma potential \eqref{eq:gamma-potential} at
+and evaluate the Gamma product \eqref{eq:gamma-potential} at
 \(b=b_\star\):
 \[
  \begin{aligned}
@@ -1643,7 +1642,7 @@ zeros and has poles only at \(\mathbb{Z}_{\leq0}\), every factor in
 \eqref{eq:gamma-potential} is even in \(\varpi\), this value depends only on
 \(\mu\); it is \(\Psi^\star_{2k+1,2m+1}(\mu)\) of~\eqref{eq:psi-star}.
 
-For any primitive BGG arrow \(\alpha\to\beta\) of label \((R,S)\) with
+For any primitive arrow \(\alpha\to\beta\) of label \((R,S)\) with
 \(p'R-pS=\sigma n_\alpha\) (\(\sigma\in\{+1,-1\}\)) and \(p'R+pS=n_\beta\),
 we have \(R+S/t_\star=\sigma n_\alpha/p'\), \(R-S/t_\star=n_\beta/p'\),
 \(Rt_\star+S=-\sigma n_\alpha/p\), and \(Rt_\star-S=-n_\beta/p\).  Since
@@ -1676,15 +1675,15 @@ and \(\nu_2\).  Its proof deforms the charge along the Kac curve of the arrow
 submodule, and lets the deformation go to zero; the quotient
 \(M(c_\star,\mu)/M(c_\star,\nu_1)\) then has length two, which brings in the
 trace at \(\nu_2\).  The proof of Theorem~\ref{thm:gen-rocha-caridi} rescales
-these identities by the BGG weights and sums them with alternating signs along
+these identities by the ratios \(\Omega\) and sums them with alternating signs along
 a chain of nodes, in which the traces at the intermediate nodes cancel.
 
-\begin{lemma}[Two-layer \(\delta\)-Jantzen identity on the generic degenerate quotient]\label{lem:degenerate-quotient-t}
+\begin{lemma}[Two-term identity at a node]\label{lem:degenerate-quotient-t}
 Let \(b_\star^2=-p'/p\) (\(p,p'\geq2\) coprime), let
 \(\lambda=h_{r,s}(b_\star)\) be an interior Kac weight, and let
 \(d_\star=h_{u,v}(b_\star)\in\mathcal{F}_{p,p'}(r,s)\) with
 \((u,v)=(2k+1,2m+1)\).  Let \(\mu\in\mathcal{O}_{p,p'}(r,s)\) have primitive
-BGG arrows \(\mu\to\nu_1\) (label \((R_1,S_1)\)) and \(\mu\to\nu_2\) (label
+arrows \(\mu\to\nu_1\) (label \((R_1,S_1)\)) and \(\mu\to\nu_2\) (label
 \((R_2,S_2)\)).  Then as formal power series in \(q\),
 \begin{equation}\label{eq:two-term-id}
  \begin{aligned}
@@ -1908,7 +1907,7 @@ series
 \]
 so that \(\Omega_{u,v}(\lambda\to\lambda)=1\).  Since
 \(\Omega_{u,v}(\lambda\to\mu)\Omega_{u,v}(\mu\to\nu)=\Omega_{u,v}(\lambda\to\nu)\)
-by the definition of the BGG weights, multiplying \eqref{eq:two-term-id}
+by the definition of \(\Omega\), multiplying \eqref{eq:two-term-id}
 by \(\Omega_{u,v}(\lambda\to\mu)q^{\mu-\lambda}\) yields
 \begin{equation}\label{eq:scaled-two-term}
  \widetilde{\mathcal{T}}(\mu)+\widetilde{\mathcal{T}}(\nu_2)
@@ -2012,7 +2011,7 @@ the three obstructions for the active labels \((R,S)\) with \(1\leq S\leq m\):
    \(0<S_1+S_2\leq 2m<p'\).
 \end{enumerate}
 By Lemma~\ref{lem:joint-holomorphicity}, no active pole
-\(h_{R,S}(b_\star)\) coincides with any BGG weight
+\(h_{R,S}(b_\star)\) coincides with any orbit weight
 \(\mu\in\mathcal{O}_{p,p'}(r,s)\).  Therefore every denominator in the
 truncated recursion for \(H_N(c_\star,\mu,d_\star)\) is nonzero at
 \(b=b_\star\).
@@ -2024,7 +2023,7 @@ truncated recursion for \(H_N(c_\star,\mu,d_\star)\) is nonzero at
 
 Here \(c_\star=1/2\), \(t_\star=-4/3\), \((r,s)=(1,2)\), and
 \(\mathcal{F}_{3,4}(1,2)=\{h_{1,1},h_{1,3}\}=\{0,1/2\}\).  At \(d=h_{1,3}=1/2\)
-(\(k=0,m=1\)), the levels \(\ell\) and signed BGG weights
+(\(k=0,m=1\)), the levels \(\ell\) and signed ratios
 \((-1)^j\Omega_{1,3}(\lambda\to\mu^\pm_j)\) through level \(30\) (Jantzen
 layers \(0\) to \(3\)) are
 \[
@@ -2070,13 +2069,13 @@ also~\cite[\S4.2.4, (4.53)--(4.61)]{BrehmRunkel2022}
 and~\cite[\S3.2, (3.13)]{DiFrancescoSaleurZuber1987}, where it comes from the
 doubly periodic sector of the free fermion.  The
 identity~\eqref{eq:gen-rocha-caridi} writes \(\phi(q)\) as the alternating sum
-of Verma blocks weighted by the BGG weights in the table.
+of Verma blocks weighted by the ratios \(\Omega\) in the table.
 
 \subsection{Lee--Yang model \texorpdfstring{\((2,5)\), \(\lambda=-1/5\), \(d=-1/5\)}{(2,5), lambda=-1/5, d=-1/5}}
 
 Here \(c_\star=-22/5\), \(t_\star=-5/2\), \((r,s)=(1,2)\), and
 \(\mathcal{F}_{2,5}(1,2)=\{0,-1/5\}\) with \(d=-1/5=h_{1,3}(b_\star)\)
-(\(k=0,m=1\)).  The level shifts and signed BGG weights through
+(\(k=0,m=1\)).  The level shifts and signed ratios through
 level \(25\) (layers
 \(0,1,2,3\)) are
 \[
@@ -2109,13 +2108,13 @@ that is,
 The collision-free computation (Corollary~\ref{cor:collision-free}) agrees
 with the coefficients of \(\phi(q)^{-2/5}\) through \(N=25\).  This explains
 the powers of \(5\) in the denominators: the primes other than \(5\) in the
-\(14\)-digit denominator of \(F_9\) cancel in the BGG sum, and
+\(14\)-digit denominator of \(F_9\) cancel in the alternating sum, and
 \(T^{\mathrm{irr}}_9=27946402/5^{10}\).
 The reflected weight
 \(d=h_{1,-3}(b_\star)=14/5\in\mathcal{F}^\pm_{2,5}(1,2)\setminus\mathcal{F}_{2,5}(1,2)\)
 shows that the inclusion in Theorem~\ref{thm:descent-regularity} is strict:
 every \(F_N(-22/5,\Delta,14/5)\) is regular at \(\Delta=-1/5\), while the
-level-\(2\) vertex form
+level-\(2\) torus form
 \(\rho_2(-22/5,-1/5,14/5)\) does not descend to \(L_2(-22/5,-1/5)\).
 
 \subsection{Tricritical Ising model \texorpdfstring{\((4,5)\), \(\lambda=3/80\)}{(4,5), lambda=3/80}, two-index fusion}
@@ -2127,7 +2126,7 @@ Let \((p,p')=(4,5)\), so that \(c_\star=7/10\) and \(t_\star=-5/4\), and take
 For \(d=h_{3,3}=1/10\) (\(k=m=1\)), the active labels \((1,4)\) and \((3,1)\)
 collide at \(b=b_\star\), at the weight \(3/2\), which is not in the orbit
 \(\mathcal{O}_{4,5}(2,2)\); this is a two-index case of
-Theorem~\ref{thm:gen-rocha-caridi}.  The first-layer BGG weights
+Theorem~\ref{thm:gen-rocha-caridi}.  The first-layer ratios
 \(-\Omega_{u,v}(\lambda\to\mu^\pm_1)\) at levels \(4\) and \(6\) are
 \[
  \begin{array}{c|rr}
@@ -2202,7 +2201,7 @@ following two results.
    and \(P_{2,2}(d)\neq0\) gives \(\ord_xF_4=-1\).
  \item Theorem~\ref{thm:first-layer-ratio} at four choices of
    \((R,S;k,m)\), computed from the two-weight Ward identity at \(t=3/5\),
-   and its Gamma-potential form at five choices, as identities in
+   and its Gamma-product form at five choices, as identities in
    \(\mathbb{Q}(t)\).
 \end{enumerate}
 

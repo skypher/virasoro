@@ -32,6 +32,18 @@ On 2026-11-29: Corollary 7.16 writes its start weight `a` as `λ`; Section 8 wri
 `h_{aθ}` as `h'_i`, `h'_{aθ}` and the constant `K` as `p'² - p²`; Proposition 9.1 writes `c_k` as `Θ_k`
 (also in the Section 7 example and Proposition 9.3); Propositions 9.2 and 9.3 write the valuation
 `a = v_ϖ(p')` as `E`.
+Later on 2026-11-29: Section 9 and Appendix A write `t = b²` as `T` (and `t⋆`, `t₀` as `T⋆`, `T₀`),
+Remark 12.8 writes `ν = b²` as `T`, and Proposition 9.1 writes `T_N` as `𝒯_N`; Propositions 9.2, 9.3
+and Appendix A drop the index `ν ∈ {1,2}` and write `d₁`, `d₂`, `P^{(1)}_M`, `P^{(2)}_M` out; chains are
+`ψ` instead of `γ` (Sections 7.2, 8.1: `P^{(k)}_ψ`, `ρ_ψ`, `ρ̂_ψ`); Proposition 8.6 states its identity
+with `(m̃_θ/m̃_a)^{D(θ,μ)} κ`, where `κ` is the former `κ̂`; `φ(x,y)` is `Λ_{x,y}` (Lemma 6.5, Proposition
+9.1), `φ_{μ,j}` is `Reg_{μ,j}` (Lemma 7.12, Theorem 7.14), the three-point polynomials `φ^±_k` are
+`𝒱^±_k` (Section 13), the sphere coefficients `ψ_r` are `Φ̃_r` (Section 11), the exponent `E` in the
+proof of Theorem 13.4 is `Ω`, the projector `E` in Lemma 5.4 is `Π`, and `E`, `E_g` in the proof of
+Lemma 7.11 are `W`, `U_g`.  `irreducible/paper.tex` renamed
+terms only: `BGG weight` is `the ratio Ω`, `BGG orbit` and `BGG arrow` are `orbit` and `arrow`,
+`Jantzen vertex form/ratio` are `Jantzen torus form` and `ratio of the torus and Jantzen forms`, and the
+titles of Theorem 4.2, Corollary 4.4, Proposition 5.3 and Lemma 7.1 changed; labels are unchanged.
 Theorems A, B and C of the introduction of `paper.tex` restate Theorems 7.3 and 12.6, Theorem 7.14
 with Corollary 7.15, and Theorems 8.1, 8.2, 13.1, 13.3 to 13.5 with Corollary 9.4; their Lean
 statements are those of the restated results, listed below.
