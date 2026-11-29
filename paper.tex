@@ -149,13 +149,14 @@ at fixed central charge whose coefficients do not depend on the level.  At an
 interior Kac weight of a minimal model, the pole order of the level-\(N\)
 coefficient is at most the number of layers of the Verma module's embedding
 diagram that begin at level \(N\) or below, with equality for indeterminate
-external weights; the coefficient of the top pole is a sum of blocks at
+external weights; when this number is positive, the coefficient of the top
+pole is a sum of blocks at
 shifted weights, weighted by matrix elements of singular vectors divided by
-their Jantzen norms.  For the torus block we also give closed forms for the
-recursion coefficients of the highest derivative order allowed at each pole
-order, and the exact pole order and top coefficient at the boundary weights of
-Class \(R^+\) (single-chain embedding diagrams) for indeterminate external
-weight.
+their Jantzen norms.  For the torus block we also give, at interior weights,
+closed forms for the recursion coefficients of the highest derivative order
+allowed at each pole order, and, at the boundary weights of Class \(R^+\)
+(single-chain embedding diagrams), the exact pole order for indeterminate
+external weight and the top coefficient.
 
 \vskip5pt
 \noindent\textbf{Keywords.}\enspace Virasoro algebra; conformal blocks;
@@ -576,7 +577,7 @@ Symbol & Meaning (where defined)\\
 \(x_g\), \(y_g\), \(\varsigma\), \(h'_i\), \(h'_{a\theta}\) & momenta of a label; \(\varsigma=b_\star/(2p'^2)\); slopes \(h'_g(b_\star)\) of the labels of a chain and of the label from \(a\) to \(\theta\) (Section~\ref{sec:diagonal})\\
 \(\rho_g\), \(\rho_\psi\), \(\hat\rho_\psi\) & leading coefficients of a residue and of a chain, normalized chain coefficient (Lemmas~\ref{lem:node-poles}, \ref{lem:diagonal-values})\\
 \(\operatorname{Top}(a\to\mu)\), \(\mathrm{FS}(a\to\mu)\) & top chain value, possible first steps of a chain (Section~\ref{sec:diagonal})\\
-\(\kappa\), \(f_j\) & ratios of top coefficients and diagonal factors (Proposition~\ref{prop:top-ratios}, Lemma~\ref{lem:diagonal-values}, Theorem~\ref{thm:diagonal})\\
+\(\kappa\), \(f_j\) & normalized ratio of top coefficients and diagonal factors (Proposition~\ref{prop:top-ratios}, Lemma~\ref{lem:diagonal-values}, Theorem~\ref{thm:diagonal})\\
 \(x_0\), \(\epsilon\), \(\mu_k\), \(\pi_k\), \(\tilde m_k\), \(m_k\) & momentum of a boundary weight \(\lambda=d_{x_0}\); \(\epsilon=\pm1\) as \(p\) or \(p'\) divides \(x_0\); its nodes, their positions, signed and absolute momenta (Section~\ref{sec:boundary})\\
 \(\varpi\), \(E\) & odd prime dividing \(p'\) in Section~\ref{sec:sharpness} and Appendix~\ref{app:h13}; \(E=v_\varpi(p')\) in Section~\ref{sec:sharpness}\\
 \(t\), \(T\) & \(t=b-b_\star\) (Sections~\ref{sec:all-order}, \ref{sec:mm-layers} and~\ref{sec:confluence}); \(T=b^2\) (Remark~\ref{rem:nu-parameter}, Section~\ref{sec:sharpness} and Appendix~\ref{app:h13})\\
@@ -2047,8 +2048,8 @@ diagonal (Lemma~\ref{lem:node-leading}(i)) leaves only the terms of top
 degree in the positions (proof of Lemma~\ref{lem:diagonal-values}).
 
 The argument runs in four steps.  Lemma~\ref{lem:node-labels} shows that the
-chains between nodes are the sequences of nodes in which each step crosses an
-odd number of layers.  Lemma~\ref{lem:node-leading} keeps only the leading
+chains between nodes are the sequences of nodes in which each step advances
+by a positive odd number of layers.  Lemma~\ref{lem:node-leading} keeps only the leading
 coefficient of each chain; the vanishing below the diagonal becomes a
 Vandermonde system in the slopes of the first steps, whose solution gives the
 sum over the chains with a given first step as the top chain value divided by
@@ -4471,8 +4472,8 @@ By Lemma~\ref{lem:mode-count},
 \(H_M=\sum_s\eta_sF_{M-s}\) lie in \(\mathbb Q(Y)[[T]]\) with \(T=0\) value
 independent of \(\zeta\).  Since
 \(T^{2M}\prod_{u=1}^M(2\Delta-2h_{u,1})=\prod_{u=1}^M(2Y+(u-1)T^2+\tfrac{u^2-1}{2}T^3)\),
-\(P_M\) is regular at \(T=0\) with a value there that does not depend on
-\(d\), so \(P_M^{(2)}(0,Y)=P_M^{(1)}(0,Y)\), and
+\(P_M\) is regular at \(T=0\) with a value there that is independent of
+\(\zeta\), so \(P_M^{(2)}(0,Y)=P_M^{(1)}(0,Y)\), and
 \(P_M(0,Y)=M!(2Y)^M\sum_{s=0}^M\eta_s\sum_{Z\vdash M-s}
 (K_Z Y^{\ell(Z)})^{-1}\widetilde\rho^{(M-s)}(0,Y)_{Z,Z}\).
 Only \((s,Z)=(0,(1^M))\) has \(M-\ell(Z)=0\), where
