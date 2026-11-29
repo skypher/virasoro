@@ -953,9 +953,9 @@ normalizations used below and derives it from the lemmas of
 Section~\ref{sec:smith} and the normalizations of
 Proposition~\ref{prop:imported-normalizations}
 (Proposition~\ref{prop:generic-recursion}).  It also records two facts used
-at \(b_\star\): \(H_N\) vanishes at \(d=0\)
+at \(b_\star\): \(H_N\) vanishes at \(d=0\) for \(N\geq1\)
 (Lemma~\ref{lem:d-derivatives}), and the normalized singular vectors are
-regular at every \(b_\star\) (Lemma~\ref{lem:regular-everywhere}).
+regular at every nonzero \(b_\star\) (Lemma~\ref{lem:regular-everywhere}).
 
 \begin{definition}[Generic residue data]
 \label{def:generic-residue}
@@ -2299,17 +2299,18 @@ that is, $\sum_if_{2i}(l,D)x^i={}_2F_1(-n,-n-l;1-D-l;x)$.
 The proof turns the cutting identity of
 Lemma~\ref{lem:diagonal-values}(i) into a recursion for the numbers
 $f_j$~\eqref{eq:diagonal-rec}.  The numbers $f$ and $\hat\kappa$ in it are the
-same in every minimal model, and the model enters only through the two class
-centres $\alpha$ and $\beta$, on which the recursion depends affinely.  Since
-the recursion holds in every model, and three models already give affinely
-independent pairs $(\alpha,\beta)$, it holds identically in $\alpha$ and
-$\beta$.  Comparing coefficients splits it into three shorter recursions,
-solved by induction on the layer distance $D$.  Every quantity in the
-induction is a ratio of products of differences of positions, and the
-resulting $f_{2i}$ is a ratio of factorials in $l$, $n$ and $i$ with
-$f_{2i}/f_{2i-2}=-(n-i+1)(l+n-i+1)/(i(l+D-i))$, a rational function of $i$;
-such a sequence starting at $f_0=1$ is the coefficient sequence of a
-terminating ${}_2F_1$.
+same in every minimal model, and after division by $N_0$ the model enters only
+through the two class centres $\alpha$ and $\beta$, on which the recursion
+depends affinely.  Since the recursion holds in every model, and three models
+already give affinely independent pairs $(\alpha,\beta)$, it holds identically
+in $\alpha$ and $\beta$.  Comparing coefficients gives three identities; the
+proof takes the recursions that apply in each parity case and solves them by
+induction on the layer distance $D$.  The coefficients
+$\hat\kappa$ are ratios of products of differences of positions, and
+evaluating the two sums over them in the induction gives the binomial formula.
+Its ratio $f_{2i}/f_{2i-2}=-(n-i+1)(l+n-i+1)/(i(l+D-i))$, for $1\leq i\leq n$,
+is that of successive coefficients of the terminating
+${}_2F_1(-n,-n-l;1-D-l;x)$, and $f_0=1$.
 
 \begin{proof}
 \emph{The recursion.}  Divide Lemma~\ref{lem:diagonal-values}(i) by
