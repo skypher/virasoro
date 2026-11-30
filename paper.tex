@@ -145,15 +145,15 @@ can be singular in \(b\), so the recursions cannot in general be evaluated
 term by term.  For both blocks and every \(b_\star\ne0\) we compute each
 principal part from finite Laurent expansions in \(b-b_\star\), and obtain a
 recursion at fixed central charge with coefficients that do not depend on
-the level.  At an interior Kac weight of a minimal model we show that the pole
+the level.  At an interior Kac weight of a minimal model \(\mathcal M(p,p')\) we show that the pole
 order at level \(N\) is at most the number of layers of the embedding diagram
 that begin at level \(N\) or below, with equality for indeterminate external
 weights; when this number is positive, the top coefficient is a sum of blocks
 at shifted weights weighted by singular-vector matrix elements over Jantzen
 norms.  For the torus block we also find closed forms for a family of the
-recursion coefficients at interior weights, and we extend the results on the pole
-order and the top coefficient to the boundary weights of the Kac table other than
-the corners.
+recursion coefficients at interior weights and, at the Kac weights \(h_{r,s}\) with
+exactly one of \(p\mid r\) and \(p'\mid s\), the top coefficient and, for
+indeterminate external weight, the exact pole order.
 
 \vskip5pt
 \noindent\textbf{Keywords.}\enspace Virasoro algebra; conformal blocks;
@@ -454,8 +454,8 @@ terms in~\eqref{eq:intro-top}.  We still have to show that the two terms do not
 cancel.  For the sphere block we can choose the external weights so that one
 term vanishes, and we evaluate the other by a BPZ equation or a Hermite
 polynomial.  The torus block has only one external weight.  There we take
-\(d=h_{1,\pm3}(b_\star)\), where the recursion keeps only the labels
-\((u,1)\), and an odd prime that divides \(p'\) (after exchanging \(p\) and
+\(d=h_{1,\pm3}(b)\), for which the generic recursion keeps only the labels
+\((u,1)\), specialize to \(b=b_\star\), and choose an odd prime that divides \(p'\) (after exchanging \(p\) and
 \(p'\) if necessary); at such a prime we compare the two terms by their
 divisibility (Section~\ref{sec:sharpness}).
 
@@ -524,8 +524,9 @@ generic recursion of Section~\ref{sec:generic-recursion}.
 We prove Theorem~\ref{thm:intro-top} in Sections~\ref{sec:mm-layers}
 and~\ref{sec:sharpness}, which use the Smith exponents and Jantzen layers of
 Section~\ref{sec:smith}.  Of Section~\ref{sec:diagonal} this proof needs only the
-top chain values and their ratios; Theorem~\ref{thm:diagonal} and
-Section~\ref{sec:boundary} are not used later.  Appendices~\ref{app:h13} and~\ref{app:case3} contain
+top chain values and their ratios; no later proof uses the
+explicit formula of Theorem~\ref{thm:diagonal} or the results of
+Section~\ref{sec:boundary}.  Appendices~\ref{app:h13} and~\ref{app:case3} contain
 two longer parts of the proofs of Section~\ref{sec:sharpness}.  In
 Part~II we follow the same order for the sphere block and use the results of
 Part~I on the Verma module.  Table~\ref{tab:notation} lists
@@ -2716,8 +2717,8 @@ is braided.  We call a weight a \emph{boundary weight} if its momentum is
 divisible by exactly one of \(p\) and \(p'\).  Its embedding diagram is linear,
 with one submodule in each layer, and we determine there the top chain values, the chain
 values on the diagonal, and the exact pole order for indeterminate \(d\) with
-its top coefficient (Theorem~\ref{thm:boundary}).  The results of this
-subsection are not used later.
+its top coefficient (Theorem~\ref{thm:boundary}).  No later proof uses the results of this
+subsection.
 
 Let $\lambda=d_{m_0}$, where $m_0$ is a positive multiple of exactly one of
 $p,p'$ and $m_0<pp'$.  Put $\epsilon=1$ if $p\mid m_0$ and $\epsilon=-1$ if
@@ -2906,8 +2907,8 @@ term drops out, and the two terms have to be compared.
 
 In the proof below we use the external weights \(d_1=h_{1,3}(b_\star)\) and
 \(d_2=h_{1,-3}(b_\star)\) instead, where we know the size of each shifted block at
-an odd prime \(\varpi\) dividing \(p'\).  At these weights the generic
-recursion keeps only the labels \((u,1)\).  In this section and in
+an odd prime \(\varpi\) dividing \(p'\).  For \(d=h_{1,\pm3}(b)\), which specializes to \(d_1\) and \(d_2\) at
+\(b=b_\star\), the generic recursion keeps only the labels \((u,1)\).  In this section and in
 Appendices~\ref{app:h13} and~\ref{app:case3} we write \(T=b^2\).  After its denominators are
 cleared, \(H_M\) becomes a polynomial in \(T\) and \(Y=\Delta T^2\) with
 coefficients in \(\mathbb Z[\frac12]\) and constant term \(4^M\)
@@ -2967,8 +2968,9 @@ which enters through \(\gamma^+_1\), is the product of \(3^2-x^2\) over
 by \(5\), and only once: \(-120\), from \(l=3\), and \(-40\), from \(l=1\).
 For \(\mathcal N^-_1={\mathcal N}_{1,3}\) the index \(l=5\) adds \(x=15\) and
 \(x=5\), whose differences \(-224,-24\) and \(-216,-16\) are prime to \(5\).
-Case~2 below pairs the indices \(l\equiv\pm3\) with the indices
-\(l\equiv\pm1\) modulo \(\varpi\) in the same way in every model.
+In Case~2 below we compare the indices \(l\equiv\pm3\) with the indices
+\(l\equiv\pm1\) modulo \(\varpi\) in the same way when \(\varpi\geq5\); for
+\(\varpi=3\) we group the odd indices in triples.
 
 \begin{proposition}[Layer coefficients at \(d=0\)]
 \label{prop:layer-coefficients}
@@ -3984,8 +3986,8 @@ BPZ equation in~(c) we need \(\Delta_2=h_{2,1}(b_\star)\), so \(x_2=2p'-p\), and
 other momenta solve two linear equations:
 \(x_3-x_4=n^{\mathrm{big}}_k-p'-p\) makes the three-point factor of
 \(w^{\mathrm{big}}_k\) vanish in~(a), and
-\(x_3+x_4=n^{\mathrm{small}}_k+p'-p\) makes the hypergeometric function in~(c)
-equal to \(1\).  As \(n^{\mathrm{small}}_k+n^{\mathrm{big}}_k=2kpp'\), the result is
+\(x_3+x_4=n^{\mathrm{small}}_k+p'-p\) makes the hypergeometric series in~(c)
+equal to \(1\) through degree \(M\).  As \(n^{\mathrm{small}}_k+n^{\mathrm{big}}_k=2kpp'\), the result is
 \[
  x_1=n^{\mathrm{small}}_k+p',\quad
  x_2=2p'-p,\quad
