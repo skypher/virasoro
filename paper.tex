@@ -220,7 +220,7 @@ are finite at \(b_\star\) and do not depend on \(N\).  At minimal-model charges
 we bound the pole orders at the interior Kac weights and show that the bound is
 attained for indeterminate external weights.
 
-We recall the two generic recursions, beginning with the torus.  In the torus
+In the torus
 one-point function each structure constant multiplies a torus one-point block
 and its antiholomorphic
 counterpart~\cite[\S2]{HadaszJaskolskiSuchanek2010}.\footnote{Equations (3)--(4) of~\cite{HadaszJaskolskiSuchanek2010} and the display after (4).}
@@ -374,8 +374,7 @@ values and \(\Delta\)-derivatives, at shifted weights, of the coefficients
 \(H_M(c_\star,\cdot)\) with \(M<N\), each with its principal part at that
 weight removed.
 
-We can say more at the minimal-model charges.  At such a charge
-\(b_\star^2=-p'/p\), with \(p,p'\geq2\) coprime, and
+At a minimal-model charge \(b_\star^2=-p'/p\), with \(p,p'\geq2\) coprime, and
 an interior Kac weight \(\lambda=h_{r,s}(b_\star)\), with \(0<r<p\) and
 \(0<s<p'\), the embedding diagram of Feigin and
 Fuchs~\cite{FeiginFuchs1984} describes the Jantzen filtration \(J^\bullet\) of the
@@ -733,9 +732,8 @@ At a fixed charge each coefficient \(H_N\) is a rational function of
 its principal parts at the Kac weights.  In the rest of Part~I we compute these
 principal parts.
 
-We first look at large weights.  There the Gram matrix is dominated by its diagonal,
-and so is the torus matrix, so the block coefficient tends to a number that does not
-depend on \(d\).
+At large weight the Gram matrix and the torus matrix are both dominated by their
+diagonals, so the block coefficient tends to a number that does not depend on \(d\).
 
 \begin{lemma}[Large internal weight]\label{lem:large-weight}
 For fixed \(c,d,N\), \(F_N(c,\Delta,d)\to p(N)\), the number of partitions
@@ -841,7 +839,8 @@ Since \(\mathbb C[[x]]\) is a discrete valuation ring, there are
 reducing modulo \(x\), and inverting give the three assertions.
 \end{proof}
 
-The Smith exponents count dimensions of a filtration, which we now define.
+The Smith exponents count the dimensions of the layers of a filtration, which
+sorts the vectors of the Verma module by the order of vanishing of the Shapovalov form.
 
 \begin{definition}[Jantzen layers in the internal weight]
 \label{def:jantzen-layers}
@@ -1073,7 +1072,7 @@ use at \(b_\star\): \(H_N\) vanishes at \(d=0\) for \(N\geq1\)
 regular at every nonzero \(b_\star\) (Lemma~\ref{lem:regular-everywhere}).
 
 The recursion has three ingredients: the Kac weights, the derivative of the norm of a
-singular vector, and its torus norm.  We write down the last two as products.
+singular vector, and its torus norm.
 
 \begin{definition}[Generic residue data]
 \label{def:generic-residue}
@@ -1156,8 +1155,8 @@ forces \((r,s)=(u,v)\), and at a point with \((r,s)\neq(u,v)\) it forces
 if \(m\neq0\) and \(b_\star^2=-n/m\).
 \end{proof}
 
-We can now derive the recursion.  At generic \(b\) every pole is simple, and its
-residue is read off from the singular vector.
+At generic \(b\) every pole is simple, and its residue is read off from the singular
+vector.
 
 \begin{proposition}[Generic eta-reduced recursion]
 \label{prop:generic-recursion}
@@ -1493,8 +1492,7 @@ Theorem~\ref{thm:general-confluence}.  The theorem itself does not use these
 bounds.
 
 The iterated recursion loses powers of \(t\) at every multiplier with a pole and at
-every denominator that vanishes at \(t=0\).  We add up these losses along the
-recursion.
+every denominator that vanishes at \(t=0\).
 
 \begin{lemma}[A priori shifted valuation bound]
 \label{lem:shifted-valuation-bound}
@@ -1683,8 +1681,7 @@ Definition~\ref{def:chains} on $\psi'$ and $\psi''$ are those on $\psi$.
 Finally we multiply by $\delta_L^{j-1}/(j-1)!$ and sum over the chains.
 \end{proof}
 
-Next we separate the terms of $H_M$ whose poles tend to $\mu$ from the others.  For
-$M\geq1$ and $\mu\in\mathbb C$ split the coefficient $H_M$ at $\mu$ into
+For $M\geq1$ and $\mu\in\mathbb C$ we split the coefficient $H_M$ at $\mu$ into
 its colliding group and the rest:
 \begin{gather*}
  {\mathcal G}^{(M)}_\mu(b,\Delta)=\sum_{g\in{\mathcal C}^\star_{\mu,M}}
@@ -1727,8 +1724,8 @@ $H_M(c_\star,\Delta,d)-\PP_{\Delta=\mu}H_M(c_\star,\Delta,d)$.  Since all these
 functions are polynomials in $d$, both assertions hold identically in $d$.
 \end{proof}
 
-Now we unfold the recursion.  At each step we keep the regular remainder at the
-weight that has been reached, and pass the colliding group on to the next label of
+When the recursion is unfolded, each step keeps the regular remainder at the
+weight that has been reached and passes the colliding group on to the next label of
 the chain.
 
 \begin{lemma}[Chain expansion of the moments]\label{lem:chain-expansion}
@@ -2014,8 +2011,8 @@ Jantzen layer \(J^i(c_\star,\lambda)\) (Theorem~\ref{thm:jantzen-smith}), and
 \label{fig:braided}
 \end{figure}
 
-We first identify the Jantzen filtration with the layers of the diagram and so find
-the pole orders.
+At an interior weight the Jantzen filtration is the filtration by the layers of the
+diagram, so the pole orders are read off from the layer levels.
 
 \begin{theorem}[Smith layers at minimal-model charges]
 \label{thm:jantzen-smith}
@@ -2172,7 +2169,7 @@ Proposition~\ref{prop:top-ratios}) to find the order and the leading
 coefficient of $\mathcal N^\pm_k/\gamma^\pm_k$ at $d=0$
 (Proposition~\ref{prop:layer-coefficients}).
 
-The picture to keep in mind is that of Section~\ref{sec:intro-example}.  There
+The picture is that of Section~\ref{sec:intro-example}, where
 two simple poles at $0$ and $\delta$ combine to $X/(\Delta(\Delta-\delta))$, and
 the constant $X$ becomes the coefficient of a double pole.  Now let $\mu$ be a
 node that lies $D$ layers below a node $\nu$.  We shall see that the chains from
@@ -2590,14 +2587,13 @@ neighbouring values agree.  If it cuts at this parity, it expresses a value
 through two terms, one for each node of the layer, each a ratio $\kappa$ times a
 value at smaller distance.
 
-This also shows why a hypergeometric series appears.  The ratio $\kappa$ is a
-quotient of products of differences of positions, and the two nodes of a layer
+The ratio $\kappa$ is a quotient of products of differences of positions, and the two nodes of a layer
 $m$ sit at the positions $\pm m/2$.  So a pair contributes a difference of
 squares such as $\pi_\nu^2-m^2/4$, a product of two factors linear in the layer
 index, and a product of such factors over consecutive layers is a product of
 two Pochhammer symbols.  The two terms of a recursion add up to a single such
 product times a value at smaller distance, so successive values have the ratio of two
-linear factors to two linear factors.  The ratio $f_{2i}/f_{2i-2}=-(n-i+1)(l+n-i+1)/(i(l+D-i))$, for $1\leq i\leq n$,
+linear factors to two linear factors, which is what makes the series hypergeometric.  The ratio $f_{2i}/f_{2i-2}=-(n-i+1)(l+n-i+1)/(i(l+D-i))$, for $1\leq i\leq n$,
 is that of successive coefficients of the terminating
 ${}_2F_1(-n,-n-l;1-D-l;x)$, and $f_0=1$.
 
@@ -3135,9 +3131,9 @@ In Case~2 below we compare the indices \(l\equiv\pm3\) with the indices
 \(l\equiv\pm1\) modulo \(\varpi\) in the same way when \(\varpi\geq5\); for
 \(\varpi=3\) we group the odd indices in triples.
 
-We begin with the Jantzen norms.  Unlike the torus norms they are not given as
-products, but the ratio of the two has a simple leading coefficient at \(d=0\), and
-this gives us \(\gamma^\pm_k\) in terms of \(\mathcal N^\pm_k\).
+Unlike the torus norms, the Jantzen norms are not given as products, but the ratio of
+the two has a simple leading coefficient at \(d=0\), and this gives us
+\(\gamma^\pm_k\) in terms of \(\mathcal N^\pm_k\).
 
 \begin{proposition}[Layer coefficients at \(d=0\)]
 \label{prop:layer-coefficients}
@@ -3233,8 +3229,9 @@ Since \(\vartheta\neq0\), \(\mathcal N^\pm_k\) vanishes to order exactly \(k\) a
 \(d=0\) in both cases.
 \end{proof}
 
-Next we need the shifted blocks at the two degenerate external weights: their
-\(\varpi\)-adic valuations, and how a ratio of two of them varies with the level.
+The comparison needs two things about the shifted blocks at the two degenerate external
+weights: their \(\varpi\)-adic valuations, and how a ratio of two of them varies with
+the level.
 
 \begin{proposition}[Integrality, valuation, and level polynomiality at \(d=h_{1,\pm3}(b)\)]
 \label{prop:h13-nonvanishing}
@@ -3495,9 +3492,7 @@ Proposition~\ref{prop:two-term-criteria}.
 
 \section{The Ising model}\label{sec:ising}
 
-We close Part~I with the Ising model, the first nontrivial unitary minimal model.  In
-it we can see in numbers at which level the second layer first appears at each interior
-weight, and the double pole that it brings.  At \(c=1/2\) one has \(b_\star^2=-4/3\), \((p,p')=(3,4)\), and
+The Ising model is the first nontrivial unitary minimal model.  At \(c=1/2\) one has \(b_\star^2=-4/3\), \((p,p')=(3,4)\), and
 \(h_{r,s}(b_\star)=((4r-3s)^2-1)/48\).  The interior weights are the energy
 weight \(\tfrac12\), the spin weight \(\tfrac1{16}\) and the identity weight
 \(0\), with labels \((r,s)=(2,1),(1,2),(1,1)\) and \(n_0=5,-2,1\).  Their
@@ -3534,8 +3529,7 @@ vector that starts the second Jantzen layer.
 \end{proposition}
 
 \begin{proof}
-We first find the labels that share a weight.  For \(rs\leq6\), the values of
-\(|4r-3s|\) taken by more than one label are
+For \(rs\leq6\), the values of \(|4r-3s|\) taken by more than one label are
 \(1,2,5\), which give the three classes in the table; every other Kac weight
 with \(rs\leq6\) has a single label.  At a weight with a single label \(a\)
 of level \(\ell_a\leq N\), the homomorphism from \(M(c_\star,h_a+\ell_a)\) given
@@ -3544,7 +3538,7 @@ level \(N\) has dimension at least \(p(N-\ell_a)\).  This number is the order
 of vanishing of the Kac determinant there, so by Lemma~\ref{lem:smith} every
 positive Smith exponent is \(1\) and \(G_N^{-1}\) has at most a simple pole.
 The same holds at every level below \(N\), so the pole of \(H_N\) there is
-at most simple.  We turn to the three interior weights.  There
+at most simple.  At the three interior weights,
 Theorem~\ref{thm:jantzen-smith} bounds the pole order of \(H_N\) by the
 Jantzen depth \(j_N(\lambda)\), the number of \(k\geq1\) with
 \(\ell_k\leq N\), and by the table \(j_N(\lambda)\leq1\) below the
@@ -3608,8 +3602,8 @@ with \(\mathcal B_0=1\) and, for \(N\geq1\),
 The order in~\eqref{eq:B-def} places the external primaries of weights
 \((\Delta_4,\Delta_3,\Delta_2,\Delta_1)\) at \((\infty,1,z,0)\), so \(\mathcal B_1=(\Delta+\Delta_3-\Delta_4)(\Delta+\Delta_2-\Delta_1)/(2\Delta)\).
 
-We next split off Zamolodchikov's prefactor.  It is chosen so that the remaining
-coefficients tend to zero at large weight, for \(N\geq1\).
+Zamolodchikov's prefactor is chosen so that the remaining coefficients tend to zero
+at large weight, for \(N\geq1\).
 
 \begin{definition}[Elliptic nome and Zamolodchikov's elliptic series]\label{def:H-series}
 Define the Jacobi theta series
@@ -3684,8 +3678,8 @@ Definition~\ref{def:fixed-specialization}, write \(Q(b)=b+b^{-1}\), so that
 sign of \(\Lambda_j\) does not matter: the fusion polynomial below is even in
 each of \(\Lambda_a\) and \(\Lambda_b\).
 
-As for the torus block, we begin with the residue data.  The norm derivative is the
-same; the torus norm is replaced by a product of two three-point polynomials.
+The norm derivative is that of the torus block; the torus norm is replaced by a product
+of two three-point polynomials.
 
 \begin{definition}[Sphere generic residue data]\label{def:sphere-residues}
 For \(r,s\in\mathbb Z_{>0}\) and indeterminate \(\Delta_a,\Delta_b\), define
@@ -3709,7 +3703,7 @@ Pairing \((j,l)\) with \((-j,-l)\) shows that \(P_{r,s}\) is even in each of
 it has total degree \(rs\) in \((\Delta_a,\Delta_b)\).
 \end{definition}
 
-We follow the torus case.  On the descendants of a vector the three-point pairing is
+On the descendants of a vector the three-point pairing is
 the pairing of a Verma module up to a scalar, as for the torus form in
 Lemma~\ref{lem:singular-factorization}.
 
@@ -3760,8 +3754,8 @@ because the leading coefficient in \(\Delta_b-\Delta_a\) of both sides is
 \(+1\) by~\eqref{eq:gamma-Y} and~\eqref{eq:Prs-def}.
 \end{proof}
 
-We can now write down the recursion.  The residues come out as for the torus block,
-and the prefactor turns a power of \(z\) into a power of \(16q\).
+The residues come out as for the torus block, and the prefactor turns a power of \(z\)
+into a power of \(16q\).
 
 \begin{proposition}[Generic Zamolodchikov recursion]\label{prop:generic-recursion-sph}
 Fix \(N\geq1\).  For every \(b\in\mathbb C^\times\) outside a finite set of
@@ -4423,7 +4417,7 @@ The second Jantzen norms are those in~Proposition~\ref{prop:ising-double-poles}.
 \end{proposition}
 
 \begin{proof}[Proof of Propositions~\ref{prop:c0-example} and~\ref{prop:ising-example}]
-We treat the four weights together.  In each case the level formulas give the listed \(N=\ell_2\).  At this level
+In each case the level formulas give the listed \(N=\ell_2\).  At this level
 Theorem~\ref{thm:top-layer-sph} has the single term \(M=0\), where
 \(\Hsph_0=\mathcal B_0=1\); Lemma~\ref{lem:pi-factorization}(ii) at \(j=1\) gives
 \(\mathcal V\), and the norm is
