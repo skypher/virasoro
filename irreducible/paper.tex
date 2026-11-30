@@ -288,6 +288,23 @@ the numerator and the dark ones in the denominator.}
 \label{fig:rectangles}
 \end{figure}
 
+The smallest case can be computed by hand.  In the Ising model
+(\(T_\star=-\frac43\)) take \(\lambda=h_{1,2}=\frac1{16}\) and
+\(d=h_{1,3}=\frac12\), so that \((k,m)=(0,1)\), and the arrow of label
+\((R,S)=(1,2)\) to the node at level two.  The rectangle has \(a\in\{0,1\}\) and
+\(e\in\{-1,0,1,2\}\), and the shifted one has \(e\in\{0,1,2,3\}\).  The row
+\(a=0\) without the origin gives \(1\cdot2\cdot3\) over \((-1)\cdot1\cdot2\), and in
+the row \(a=1\) only the two ends survive:
+\[
+ \Omega=\frac{1\cdot2\cdot3}{(-1)\cdot1\cdot2}\cdot
+ \frac{T(T+1)(T+2)(T+3)}{(T-1)T(T+1)(T+2)}
+ =-3\,\frac{T+3}{T-1}=\frac{15}7\qquad\text{at }T=T_\star .
+\]
+This is the number by which the Verma coefficient exceeds the trace coefficient.
+Through level two the alternating sum has the terms of \(\lambda\) and of this
+node only, and at level two it gives \(F_2-\Omega=\frac87-\frac{15}7=-1\), the
+trace coefficient above.
+
 In the Ising model at \(\lambda=\tfrac1{16}\), \(d=\tfrac12\) and in the
 Lee--Yang model at \(\lambda=d=-\tfrac15\), the inserted field has a singular
 vector at level two, and \(q^{\lambda-c_\star/24}\) times the normalized
@@ -692,7 +709,7 @@ the associated orbit weights
  \mu^\pm_k:=\frac{(n^\pm_k)^2-(p'-p)^2}{4pp'}, \qquad
  \mu^\pm_k-\lambda=\frac{(n^\pm_k)^2-n_0^2}{4pp'}=\ell^\pm_k \qquad (k\geq1),
 \end{equation}
-where \(\ell^\pm_k\) are the layer levels of Section~\ref{sec:recall}.  Put
+where \(\ell^\pm_k\) are the layer levels of Section~\ref{sec:recall}.  We put
 \(\mu_0:=\lambda\) and \(\mathcal{O}_{p,p'}(r,s):=\{\mu_0\}\cup
 \{\mu^\pm_k:k\geq1\}\), the \emph{braided orbit} of \(\lambda\); these are the
 nodes of Figure~\ref{fig:braided}.  The orbit consists of the highest weights of the Verma submodules of
@@ -1093,6 +1110,8 @@ since \(0<v_1+v_2\leq 2p'-2<2p'\)) or \(p'(u_1+u_2)=p(v_1-v_2)\) (requiring
 \(2p\mid(u_1+u_2)\), impossible since \(0<u_1+u_2\leq 2p-2<2p\)).
 \end{proof}
 
+By the Ward identity it is enough to test the descent on singular vectors.
+
 \begin{lemma}[Ward induction]\label{lem:ward-induction}
 Let \(\psi\) be a symmetric bilinear form on \(M(c_\star,\nu)\) satisfying
 the \(V_d(1)\) Ward identity~\eqref{eq:two-weight-ward} with
@@ -1256,6 +1275,10 @@ forms gives \(\bar B^i=\gamma^\pm_i(\mu)\bar B_{L(\mu^\pm_{k_0+i})}\) and
 yields \eqref{eq:jantzen-trace-decomp}.
 \end{proof}
 
+For part~(iv) of Theorem~\ref{thm:descent-regularity} we let the charge move as well.
+Every label whose Kac weight tends to a weight of the orbit has a multiplier that
+vanishes identically for the moving insertion weight, so the blocks stay regular.
+
 \begin{lemma}[Joint regularity in \((b,\Delta)\)]\label{lem:joint-holomorphicity}
 Let \(\lambda=h_{r,s}(b_\star)\) be an interior Kac weight, let
 \(d_\star=h_{2k+1,\epsilon(2m+1)}(b_\star)\in\mathcal{F}^\pm_{p,p'}(r,s)\)
@@ -1414,7 +1437,7 @@ consider the two-variable polynomial
 \]
 By Lemma~\ref{lem:two-weight-ward}, \(f_d(x_1,x_2)=f_d(x_2,x_1)\).
 
-Set \(x_2=0\).  The singular vector
+We set \(x_2=0\).  The singular vector
 \(\chi_{R,S}(b)=\mathcal{X}_{R,S}v_{h_{R,S}(b)}\) generates the Verma submodule of
 \(M(c(b),h_{R,S}(b))\) of highest weight \(h_{R,-S}(b)=h_{R,S}(b)+RS\).
 Restricting the second slot of \(\rho_{h_{R,S}(b)+x_1,\,h_{R,S}(b);\,d}\) to it
@@ -1474,9 +1497,9 @@ Dividing \eqref{eq:f-diag-deriv} for \(d=h_{2k+1,2m+1}(b)\) by
 To evaluate \eqref{eq:ratio-from-P}, we rescale the momenta in
 \eqref{eq:P-RS-def} by \(L_i:=b\Lambda_i\).  Then
 \(\Delta_1=(Q^2-L_1^2/T)/4\), and the chain rule gives
-\(\partial_{\Delta_1}=(-2T/L_1)\partial_{L_1}\).  Put \(L_{\mathrm{in}}:=RT+S\).
+\(\partial_{\Delta_1}=(-2T/L_1)\partial_{L_1}\).  We put \(L_{\mathrm{in}}:=RT+S\).
 The prefactor \(-2T/L_{\mathrm{in}}\) cancels between the numerator and the
-denominator of \eqref{eq:ratio-from-P}.  Put
+denominator of \eqref{eq:ratio-from-P}.  We put
 \(L_{\mathrm{out}}:=RT-S\) and \(L_d:=(2k+1)T+(2m+1)\).  At generic \(T\), the
 factorized product \(P_{R,S}(b;\Delta_1,d)\) in \eqref{eq:P-RS-def} has a
 unique vanishing linear factor at \(L_1=L_{\mathrm{in}}\), namely
@@ -1548,6 +1571,10 @@ Multiplying over \(j=1,\ldots,m\) and \(i=1,\ldots,k\) gives
  =\frac{\Psi_{2k+1,2m+1}(\Lambda_{R,-S};b)}{\Psi_{2k+1,2m+1}(\Lambda_{R,S};b)}.
 \]
 \end{proof}
+
+We now specialize to \(b_\star\), where single factors of the two products can vanish.
+We first cancel the common part of the two rectangles (Figure~\ref{fig:rectangles}) and
+then check that no factor of the border strips vanishes.
 
 \begin{proposition}[Finiteness, nonvanishing, and Gamma form of the ratios \(\Omega\)]\label{prop:bgg-cocycle}
 Let \(b_\star^2=-p'/p\) (\(p,p'\geq2\) coprime), \(\lambda=h_{r,s}(b_\star)\)
@@ -1698,7 +1725,7 @@ step (Step~3), so the trace over the quotient tends to the irreducible trace at
 
 We set \(T_0:=b_\star^2=-p'/p\).  Let \(\delta\) be a formal deformation
 parameter, with \(T(\delta):=T_0+\delta\) and \(b(\delta):=\sqrt{T(\delta)}\) near
-\(b_\star\).  Put \(\Delta_1(\delta):=h_{R_1,S_1}(b(\delta))\),
+\(b_\star\).  We put \(\Delta_1(\delta):=h_{R_1,S_1}(b(\delta))\),
 \(\Delta_2(\delta):=h_{R_2,S_2}(b(\delta))\), and
 \(d(\delta):=h_{2k+1,2m+1}(b(\delta))\).  By Lemma~\ref{lem:bgg-arrows}(iii),
 \(0\leq k<R_i\) and \(0\leq m<S_i\) for \(i=1,2\).
@@ -1707,7 +1734,7 @@ parameter, with \(T(\delta):=T_0+\delta\) and \(b(\delta):=\sqrt{T(\delta)}\) ne
 We fix generic \(\delta\neq0\), so that \(T(\delta)\) is irrational.  Then the module
 \(M\bigl(c(b(\delta)),\Delta_1(\delta)\bigr)\) has a unique proper nonzero
 submodule, generated by the singular vector \(\chi_{R_1,S_1}(b(\delta))\), which
-has weight \(h_{R_1,-S_1}(b(\delta))=\Delta_1(\delta)+R_1S_1\).  Denote its
+has weight \(h_{R_1,-S_1}(b(\delta))=\Delta_1(\delta)+R_1S_1\).  We denote its
 irreducible quotient by
 \[
  V_{R_1,S_1}(b(\delta))
@@ -1737,7 +1764,8 @@ generic \(\delta\neq0\),
 \emph{Step 2: Free \(\mathbb{C}[[\delta]]\)-lattice and length-two specialization.}
 By Proposition~\ref{prop:fusion-poly}(i), \(\chi_{R_1,S_1}(b(\delta))\) specializes
 regularly to the nonzero singular vector \(\chi_{R_1,S_1}(b_\star)\), whose
-embedding is injective~\cite[the paragraph preceding Corollary~5.2]{IoharaKoga2011}.
+embedding is injective, because a Verma module is free of rank one over
+\(U(\Vir_-)\) and \(U(\Vir_-)\) has no zero divisors.
 We complete its specialized descendants at level \(N\) to a basis of
 \(M(c_\star,\mu)_N\) and lift the complement as constant PBW families.  The
 full matrix is invertible modulo \(\delta\), hence over \(\mathbb{C}[[\delta]]\).
@@ -1778,7 +1806,7 @@ irreducible, \(J_\delta^2\) is either \(L(c_\star,\nu_2)\) or \(0\).
 Let \(w_2(\delta)\in\mathcal{V}_{R_2S_2}\) be the image of
 \(\chi_{R_2,S_2}(b(\delta))\in M(c(b(\delta)),\Delta_1(\delta))_{R_2S_2}\)
 (written with PBW coefficients polynomial in \(T(\delta),T(\delta)^{-1}\)).
-Consider the two-variable regular functions
+We consider the two-variable regular functions
 \[
  \begin{aligned}
  g_B(T,\Delta)&:=B_{c(b),\Delta}\bigl(\chi_{R_2,S_2}(b),\chi_{R_2,S_2}(b)\bigr),\\
@@ -1832,7 +1860,7 @@ be homogeneous of levels \(N_a,N_b\).  Since
 \(\bar\rho_{V,\delta}(a(\delta),b(\delta))=O(\delta)\), and shifting either lift by
 \(\delta u(\delta)\) changes this value by \(O(\delta^2)\).  Hence
 \(\bar\rho^{(1)}_\delta(a(0),b(0)):=[\delta^1]\bar\rho_{V,\delta}(a(\delta),b(\delta))\)
-is well-defined on \(L(c_\star,\nu_2)\times L(c_\star,\nu_2)\).  Extract the
+is well-defined on \(L(c_\star,\nu_2)\times L(c_\star,\nu_2)\).  We extract the
 coefficient of \(\delta\) in the Ward identity
 \[
  \bar\rho_{V,\delta}(L_{-n}a(\delta),b(\delta))-\bar\rho_{V,\delta}(a(\delta),L_nb(\delta))
@@ -1927,7 +1955,7 @@ For part~(a), \(k=m=0\) gives \(d=0\), \(\Omega_{1,1}\equiv1\) and
 For part~(b), \cite[Theorem~7.3]{PolzerColliding2026} gives \(H_M(c_\star,\Delta,d)\)
 in partial fractions from the generic recursion.  By
 Theorem~\ref{thm:descent-regularity} the principal part vanishes at each orbit
-weight \(\mu\in\mathcal{O}_{p,p'}(r,s)\).  Evaluate the remaining terms at \(\mu\),
+weight \(\mu\in\mathcal{O}_{p,p'}(r,s)\).  We evaluate the remaining terms at \(\mu\),
 recover \(F_M(c_\star,\mu,d)=\sum_{i=0}^Mp(i)H_{M-i}(c_\star,\mu,d)\), and keep the
 terms of~\eqref{eq:gen-rocha-caridi} with \(\ell^\pm_j\leq N\).
 
@@ -1958,7 +1986,7 @@ i.e.
 The orbit levels \(\ell^\pm_j\) (\(j\geq1\)) are pairwise distinct.  Each
 layer-\((j+1)\) weight exceeds both layer-\(j\) weights by positive primitive
 arrow levels, and within each layer \(\ell^+_j\neq\ell^-_j\) by
-Lemma~\ref{lem:bgg-arrows}(iv).  Compare this expansion with
+Lemma~\ref{lem:bgg-arrows}(iv).  We compare this expansion with
 \eqref{eq:jantzen-trace-decomp} in increasing order of \(\ell^\pm_j\).  Since
 \(T^{\mathrm{irr}}_0=1\), each step gives
 \(\sigma^\pm_j(\lambda)/\gamma^\pm_j(\lambda)=\Omega_{u,v}(\lambda\to\mu^\pm_j)\)

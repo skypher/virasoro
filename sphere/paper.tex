@@ -643,7 +643,7 @@ where \(z^\bullet u:=(z^mu_m)_{m\geq1}\) and
 Absorbing the quadratic part of \(S^{(0)}+\widetilde S^{(0)}\) into the
 Gaussian weight produces the perturbed negative Hessian
 \(Q(z)=\bigl(\begin{smallmatrix}-2B^{(z)}&2D\\2D&-2B\end{smallmatrix}\bigr)\)
-with \(B^{(z)}_{m,n}=z^{m+n}B_{m,n}=O(z^{m+n})\).  Write
+with \(B^{(z)}_{m,n}=z^{m+n}B_{m,n}=O(z^{m+n})\).  We write
 \(M_1:=D^{-1}B^{(z)}\) and \(M_2:=D^{-1}B\).  Then
 \(Q_0^{-1}(Q(z)-Q_0)=\bigl(\begin{smallmatrix}0&-M_2\\-M_1&0\end{smallmatrix}\bigr)\),
 so the Gaussian determinant is
@@ -683,7 +683,7 @@ graded \(z\)-filtration as
  +\partial_{\bar\sigma_m}\widetilde S^{(1)}_c(\bar\sigma_*)V_m\bigr)
  +S^{(2)}(\sigma_*)+\widetilde S^{(2)}(\bar\sigma_*)\Bigr)\bigl(1+O(\omega^{-1})\bigr),
 \]
-with \(O(\omega^{-1})\) coefficientwise in \(z\).  Put
+with \(O(\omega^{-1})\) coefficientwise in \(z\).  We put
 \(a_m:=\partial_{\sigma_m}S^{(1)}_c(\sigma_*)\),
 \(\bar a_m:=\partial_{\bar\sigma_m}\widetilde S^{(1)}_c(\bar\sigma_*)\) and
 \(X:=\sum_m(a_mU_m+\bar a_mV_m)\), and let
@@ -710,10 +710,27 @@ from~\eqref{eq:universal-limit} and the Gaussian evaluations above.  Since
 The substitution \(p=p(w)=4w/(1+w)^2\) maps the unit disc \(|w|<1\) onto the
 plane cut along \([1,\infty)\) and satisfies \(p(w)=p(1/w)\).  In the
 coefficients \(t_n\) it introduces, the quadratic part of \(S^{(0)}\) becomes
-diagonal (Lemma~\ref{lem:saddle}(ii)).  We then obtain the saddle point by comparing the positive and
-negative powers of \(w\) in a function that is symmetric under
-\(w\leftrightarrow1/w\); this splitting is the Wiener--Hopf
-step~\eqref{eq:wh-identity}.  In Lemma~\ref{lem:bergman-det} we compute the Gaussian
+diagonal (Lemma~\ref{lem:saddle}(ii)).  In this variable the kernel \(B\) is twice an
+image charge: \(B(p,y)\frac{dp}{p}\frac{dy}{y}=-2\,dw\,dv/(1-wv)^2\) with
+\(y=p(v)\), and \(-dw\,dv/(1-wv)^2\) is the double pole \(dw\,dv/(w-v)^2\) with
+\(w\) replaced by \(1/w\).
+
+The saddle point can then be found rather than guessed.  We collect the unknown
+numbers \(\sigma_{*,m}\) in a Laurent series \(\Omega(x;z)\) that is invariant
+under \(x\mapsto z/x\).  The saddle-point equations say that
+\(\sqrt{1-x}\,\Omega(x;z)\), written in the variable \(w\), is symmetric under
+\(w\leftrightarrow1/w\), and this forces \(\Omega(x;z)\) to be a constant times
+\((1-x)^{-1/2}(1-z/x)^{-1/2}\).  So
+\[
+ \Omega(x;z)\,\frac{dx}x=\mathrm{const}\cdot\frac{dx}{\sqrt{x(1-x)(x-z)}}
+\]
+is the holomorphic differential of the torus \(Y^2=x(x-1)(x-z)\), that is, the
+differential \(du\) of the pillow coordinate of Section~\ref{sec:intro}, and the
+constant makes its integral around the annulus \(|z|<|x|<1\) equal to \(2\pi i\).
+The splitting of the symmetric function into positive and negative powers of \(w\)
+is a Wiener--Hopf step~\eqref{eq:wh-identity}.
+
+In Lemma~\ref{lem:bergman-det} we compute the Gaussian
 determinant from a kernel \(W(x_1,x_2)\) built from the Gaussian
 covariance.  After multiplication by \(Y(x_1)Y(x_2)\), where
 \(Y(x)^2=x(x-z)(x-1)\), this kernel becomes a rational function with a double
@@ -821,44 +838,76 @@ and in the double contour integral
 \(\sum B_{m,n}\sigma_m\sigma_n=\oint\oint\frac{dp}{2\pi i p}\frac{dy}{2\pi i y}B(p,y)\sum\sigma_m p^{-m}\sum\sigma_n y^{-n}\)
 gives (ii).
 
-(iii) Put \(\Omega_+(x)=1+\sum_{m\geq1}a_m(z)x^m\),
-\(\Omega_-(x)=1+\sum_{m\geq1}a_m(z)(z/x)^m\),
-\(\sigma_{*,m}=i\frac{a_m(z)}{m}z^m\), and
-\(f_*(x)=\sum_{m\geq1}\sigma_{*,m}x^{-m}\).
-Then \(p\partial_p f_*(p)=-i(\Omega_-(p)-1)\), hence
+(iii) By Proposition~\ref{prop:gaussian-limit} the saddle point exists and is
+unique, with \(\bar\sigma_{*,m}=-\sigma_{*,m}\).  We write its components as
+\(\sigma_{*,m}=i\frac{a_m}{m}z^m\) with unknown series \(a_m\in\mathbb Q[[z]]\), and put
 \[
- w\partial_w f_*\bigl(p(w)\bigr)
- =-i\frac{1-w}{1+w}\bigl(\Omega_-(p(w))-1\bigr).
+ \Omega_+(x)=1+\sum_{m\geq1}a_mx^m,\qquad
+ \Omega_-(x)=1+\sum_{m\geq1}a_m(z/x)^m,\qquad \Omega=\Omega_++\Omega_--1 .
 \]
-Since \(p(w)=p(w^{-1})\), the function \(f_*(p(w))\) is invariant under
-\(w\leftrightarrow w^{-1}\); its \(w^{-n}\) coefficient is \(t_{*,n}\), so
-\(\frac{1-w}{1+w}(\Omega_-(p(w))-1)=i\sum_{n=1}^\infty n t_{*,n}(w^n-w^{-n})\).
-The function
-\[
- \Xi(w):=\frac{1-w}{1+w}\Omega(p(w);z)
- =\Bigl({}_2F_1\!\left(\tfrac12,\tfrac12;1;z\right)\sqrt{1-z/p(w)}\Bigr)^{-1}
-\]
-is invariant under \(w\leftrightarrow w^{-1}\) for the same reason.  Write
-\(\frac{1-w}{1+w}\Omega_+(p(w))=1+\sum_{n=1}^\infty c_n w^n\).  Equating
-\([w^{-n}]\Xi(w)=[w^n]\Xi(w)\) for \(n\geq1\) gives \(-int_{*,n}=c_n+int_{*,n}\), so \(c_n=-2int_{*,n}\) and
+
+\emph{The saddle-point equations in the variable \(w\).}  They read
+\(\partial_{\sigma_m}S^{(0)}(\sigma_*)=2mz^{-m}\bar\sigma_{*,m}=-2ia_m\).  By (ii),
+\(\partial_{t_n}S^{(0)}=-4i(-1)^{n-1}-4nt_n\), so
+\begin{align*}
+ \partial_{\sigma_m}S^{(0)}(\sigma_*)
+ &=\oint\frac{dw}{2\pi i w}\,p(w)^{-m}\Bigl(-\frac{4iw}{1+w}+2ig_*(w)\Bigr)\\
+ &=\oint\frac{dp}{2\pi i p}\,p^{-m}\,\frac{1+w}{1-w}
+  \Bigl(-\frac{4iw}{1+w}+2ig_*(w)\Bigr),
+\end{align*}
+where in the last integral \(w\) is the function of \(p\) with \(p(w)=p\).  The
+integrand is \(p^{-m}\) times a power series in \(p\) without constant term, and the
+equations for all \(m\geq1\) say that this series is \(-2i(\Omega_+(p)-1)\).  We solve
+for \(g_*\):
 \begin{equation}\label{eq:wh-identity}
  \frac{1-w}{1+w}\Omega_+(p(w))=1-g_*(w).
 \end{equation}
-From (ii),
-\(\partial_{\sigma_m}S^{(0)}(\sigma_*)=\oint\frac{dw}{2\pi i w}p(w)^{-m}(-\frac{4iw}{1+w}+2ig_*(w))\).
-Substituting \(g_*(w)=1-\frac{1-w}{1+w}\Omega_+(p(w))\) simplifies the
-parenthesis to \(2i\frac{1-w}{1+w}(1-\Omega_+(p(w)))\), so changing back to
-\(p=p(w)\) gives
+The negative powers are determined by the definition of \(g_*\).  Let
+\(f_*(x)=\sum_{m\geq1}\sigma_{*,m}x^{-m}\), so that
+\(p\partial_pf_*(p)=-i(\Omega_-(p)-1)\).  Since \(p(w)=p(w^{-1})\), the function
+\(f_*(p(w))\) is invariant under \(w\leftrightarrow w^{-1}\), and its
+\(w^{-n}\) coefficient is \(t_{*,n}\).  Hence
+\begin{equation}\label{eq:wh-minus}
+ \frac{1-w}{1+w}\bigl(\Omega_-(p(w))-1\bigr)=i\,w\partial_wf_*(p(w))
+ =i\sum_{n=1}^\infty nt_{*,n}(w^n-w^{-n})=\tfrac12\bigl(g_*(w)-g_*(w^{-1})\bigr).
+\end{equation}
+Adding~\eqref{eq:wh-identity} and~\eqref{eq:wh-minus}, we see that the saddle-point
+equations hold if and only if the function
 \[
- \partial_{\sigma_m}S^{(0)}(\sigma_*)
- =2i\oint\frac{dp}{2\pi i p}p^{-m}\bigl(1-\Omega_+(p)\bigr)
- =-2ia_m(z)
- =-2mz^{-m}\sigma_{*,m}
- =2mz^{-m}\bar\sigma_{*,m},
+ \Xi(w):=\frac{1-w}{1+w}\,\Omega(p(w))
+ =1-\tfrac12\bigl(g_*(w)+g_*(w^{-1})\bigr)
 \]
-verifying the saddle-point equations.
+is invariant under \(w\leftrightarrow w^{-1}\): if \(\Xi\) is invariant, then its
+positive part is determined by its negative part, which is that
+of~\eqref{eq:wh-minus}, and~\eqref{eq:wh-identity} follows.  Here and below the
+identities hold coefficientwise in \(z\), where \(\Omega_-(p(w))-1\) is a Laurent
+polynomial in \(w\) and \(\Omega_+(p(w))\) a power series.
 
-By stationarity at \((\sigma_*,\bar\sigma_*)\) and~\eqref{eq:jacobi-2},
+\emph{Solving them.}  Suppose that the series converge, for small fixed \(z\).
+The coefficients of \(\Xi\) at negative powers of \(w\) decay exponentially, since
+\(\Omega_-(p(w))\) is holomorphic near \(|w|=1\), and by invariance so do those at
+positive powers.  So \(\Xi\) is holomorphic near \(|w|=1\).  Since
+\(\frac{1-w}{1+w}=\sqrt{1-p(w)}\), this and the invariance mean that
+\(\sqrt{1-x}\,\Omega(x)\) continues from the annulus \(|z|<|x|<1\) across the cut
+\([1,\infty]\) to a function that is holomorphic for \(|x|>|z|\), the points \(1\)
+and \(\infty\) included.  By construction \(\Omega(x)=\Omega(z/x)\), so
+\(\sqrt{1-z/x}\,\Omega(x)\) continues in the same way to \(|x|<1\).  Then
+\(\sqrt{1-x}\sqrt{1-z/x}\,\Omega(x)\) is holomorphic on the whole sphere and
+therefore constant.  The constant term \(1\) of \(\Omega\) fixes the constant,
+\([x^0](1-x)^{-1/2}(1-z/x)^{-1/2}={}_2F_1(\frac12,\frac12;1;z)\), and we find
+\(\Omega(x)=\Omega(x;z)\), the function in the statement.
+
+Conversely, let \(a_m=a_m(z)\) be the coefficients of \(\Omega(x;z)\).  Then
+\[
+ \Xi(w)=\frac{1-w}{1+w}\Omega(p(w);z)
+ =\Bigl({}_2F_1\!\left(\tfrac12,\tfrac12;1;z\right)\sqrt{1-z/p(w)}\Bigr)^{-1}
+\]
+depends on \(w\) only through \(p(w)\) and is invariant under
+\(w\leftrightarrow w^{-1}\), with no assumption on convergence.  So the
+saddle-point equations hold, and by uniqueness
+\(\sigma_{*,m}=i\frac{a_m(z)}mz^m\).
+
+\emph{The values.}  By stationarity at \((\sigma_*,\bar\sigma_*)\) and~\eqref{eq:jacobi-2},
 \begin{align*}
  z\frac{d}{dz}\mathcal I_0(z)
  &=2\sum_{m=1}^\infty m^2 z^{-m}\sigma_{*,m}\bar\sigma_{*,m}
@@ -921,7 +970,7 @@ well defined coefficientwise, because the cyclic product
 \(m_1+\dots+m_{2k}\), so that each coefficient involves only finitely many of
 them.
 
-Fix \(x_2\) with \(0<|x_2|<1\), and define the formal power series in \(z\),
+We fix \(x_2\) with \(0<|x_2|<1\), and define the formal power series in \(z\),
 \(W(x_1,x_2):=\frac{1}{(x_1-x_2)^2}+W_{\mathrm{no}}(x_1,x_2)\), where
 \begin{multline*}
  W_{\mathrm{no}}(x_1,x_2)
@@ -1051,6 +1100,10 @@ By~\eqref{eq:jacobi-1}, \(E_0(z)^{1/2}=\theta_3(q(z))\).
 
 \subsection{External-weight and central-charge exponents}
 
+The two corrections that are linear in the external weights solve first-order
+equations.  We solve them by logarithms of affine functions, and at the saddle point
+these are the values of \(\Xi(w)\) at \(w=1\) and \(w=-1\) found above.
+
 \begin{lemma}[External-weight exponents]\label{lem:ext-exponents}
 One has \(S^{(2)}_2(\sigma)=2\log(1-g(1))\) and
 \(S^{(2)}_1(\sigma)=2\log(1-g(-1))\), and hence
@@ -1173,7 +1226,7 @@ Rescaling \(v_m=i\omega W_m\) gives
  l_k^{(1)}=D_k+\frac{1}{4\omega^2}\sum_{r=1}^{k-1}\partial_{W_r}\partial_{W_{k-r}},
 \]
 where \(D_k:=\partial_{W_k}+\sum_{m\geq1}mW_m\partial_{W_{m+k}}\) is \(D_k(\infty)\) of
-Lemma~\ref{lem:lambda-expansion} after \(\sigma_m=iW_m\).  Fix a
+Lemma~\ref{lem:lambda-expansion} after \(\sigma_m=iW_m\).  We fix a
 level \(n\geq0\).  On the finite-dimensional space \((\mathcal H_\omega)_n\),
 consider the joint map given by the primary conditions
 \(L_k^{\mathrm{tot}}P\) (\(1\leq k\leq n\)) and the evaluation
@@ -1371,7 +1424,7 @@ shifts and \(\omega^{-1}\)-extractions therefore take place in
 \section{Generating-function identities}\label{app:gf}
 
 We verify the identities left to this appendix in the proofs of
-Lemmas~\ref{lem:saddle}(i) and~\ref{lem:ext-exponents}.  Put
+Lemmas~\ref{lem:saddle}(i) and~\ref{lem:ext-exponents}.  We put
 \(s_1=\sqrt{1-p}\), \(s_2=\sqrt{1-y}\) and \(s_3=\sqrt{1-x}\), so that
 \(A(p)=-2i(s_1^{-1}-1)\), \(B(p,y)=-py/(2s_1s_2(s_1+s_2)^2)\) and
 \(y\partial_y=-\frac{y}{2s_2}\partial_{s_2}\).

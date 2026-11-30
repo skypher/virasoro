@@ -27,6 +27,11 @@ version; the others are in the repository only.
   `tools/check_prop91.py` checks the formula for one label and the two cases of
   the proof in Section 9 (2689 labels and 1004 top values in the minimal models
   with 2 <= p <= 6 and 2 <= p' <= 8).
+- **Case 3 example in Appendix B** (`tools/check_case3_example.py`): the 3-adic
+  valuations of the norm ratios and of H_6 and H_2 at d_1 and d_2 for
+  (p, p') = (7, 9), the blocks both by the truncated recursion and by Shapovalov
+  inversion, X_1 and H_rat; with `--search`, the levels with equal valuations at
+  d_1 for p <= 13, p' <= 33, k <= 2 and max(M^+, M^-) <= 14.
 - **Example in Appendix A** (the coefficient [T^0 Y^1]) and the 5-adic count in
   the Lee-Yang example: `tools/check_worked_levels.py`.
 - **Recursion of Theorem 7.14** (`tools/fixed_charge/fixed_charge_recursion.py`),
@@ -35,6 +40,10 @@ version; the others are in the repository only.
   principal part at every Kac weight with Theorem 7.3 (torus) or Theorem 12.6
   (sphere), and with the option `--check-cut` it checks the identity of
   Lemma 7.10 exactly.
+- **Cutting identities of Sections 8.1 and 8.2** (`tools/check_chain_cuts.py`):
+  (8.2) to (8.5) and the recursions in the proofs of Theorems 8.8 and 8.11(ii),
+  from the leading residues at d = 3/7, for 800 node pairs at interior weights of
+  five minimal models and 285 at boundary weights of four (8600 chain cuts).
 - **Sections 8.1 and 8.2** (`tools/fixed_charge/`): the formula of Theorem 8.8
   against the recursion of Lemma 8.7(i) for bases of layer at most 7 and
   D <= 9; Theorem 8.8 and Theorem 8.11(i),(ii) against the chain functions of
