@@ -244,8 +244,8 @@ blocks to high order~\cite[\S4.3]{Ribault2026}.
 
 \subsection{An example: two poles that merge}\label{sec:intro-example}
 
-Let \(c_\star=0\), that is \(b_\star^2=-3/2\), and look at the pole of
-\(H_5\) at \(\Delta=0\).  For \(b\) near \(b_\star\), exactly two terms of the
+Let \(b_\star^2=-3/2\), so that \(c_\star=0\), keep \(d\) indeterminate, and look
+at the pole of \(H_5\) at \(\Delta=0\).  For \(b\) near \(b_\star\), exactly two terms of the
 recursion have poles near \(0\).  One has the label \((1,1)\) and the weight
 \(h_{1,1}(b)=0\).  The other has the label \((1,2)\) and the weight
 \(\delta:=h_{1,2}(b)\), which tends to \(0\) as \(b\to b_\star\).  Their
@@ -1366,9 +1366,9 @@ sole moment is \(R_a(0)H_{N-\ell_a}(c_\star,z_a(0),d)\).
 \begin{remark}[Constant terms and values]\label{rem:constant-terms}
 The collision moments are computed with formal Laurent series; the contour
 enters only the proof.  The constant term of a single summand
-\(B_{a,N}\delta_a^{k-1}\) has no meaning of its own, because it changes when
-\(t\) is replaced by another coordinate at \(b_\star\), such as
-\(b^2-b_\star^2=2b_\star t+t^2\).  The sum over the collision class is regular
+\(B_{a,N}\delta_a^{k-1}\) has in general no meaning of its own: when the summand
+has a pole, it can change if \(t\) is replaced by another coordinate at
+\(b_\star\), such as \(b^2-b_\star^2=2b_\star t+t^2\).  The sum over the collision class is regular
 at \(b_\star\), and its constant term is its value there, in every coordinate
 (see also Remark~\ref{rem:nu-parameter}).
 \end{remark}
@@ -4479,16 +4479,17 @@ polynomial in \(M\) (Step~4).
 \[
  \widehat F_M=(M!/2^M)Y^M\sum_{r\geq0}(-T)^r\Tr\bigl(D_0^{-1}(G_1D_0^{-1})^r\widetilde\rho\bigr);
 \]
-only \(0\leq r\leq i\) contribute to \([T^iY^j]\).  A term of the trace is
-given by partitions \(Z_0,\dots,Z_r\) of \(M\); it is the product of
+only \(0\leq r\leq i\) contribute to \([T^iY^j]\).  Put one factor \(T\) into each \(G_1D_0^{-1}\).  A
+summand of \(\widehat F_M\) is then given by partitions \(Z_0,\dots,Z_r\) of
+\(M\); it is the product of \((-1)^r(M!/2^M)Y^M\), of
 \(D_0(Z_0)^{-1}\), of \(r\) Gram factors \((TG_1D_0^{-1})_{Z_m,Z_{m+1}}\),
 \(0\leq m<r\), and of the torus factor \(\widetilde\rho_{Z_r,Z_0}\).  Write
 \(Z_m=(1^{a_m},\bar Z_m)\)
 with all parts of \(\bar Z_m\) at least \(2\), \(w_m=|\bar Z_m|\geq2\ell(\bar Z_m)\),
 and \(a_m=M-w_m\), so
 \(D_0(Z_m)=a_m!\,2^{a_m}K_{\bar Z_m}Y^{a_m+\ell(\bar Z_m)}\).  For fixed
-\(\bar Z_0,\dots,\bar Z_r\) the level \(M\) enters only through the numbers
-\(a_m\) of parts equal to \(1\).  We now carry out the commutations that involve
+\(\bar Z_0,\dots,\bar Z_r\) the level \(M\) enters only through the normalization
+\((M!/2^M)Y^M\) and the numbers \(a_m=M-w_m\) of parts equal to \(1\).  We now carry out the commutations that involve
 the modes \(L_{\pm1}\) of these parts.
 
 (a) \emph{The Gram factors.}  In the \(m\)-th factor (\(0\leq m<r\))
@@ -4554,6 +4555,9 @@ and the local bracket
  \mathcal U=(-\operatorname{ad}(L_{-1}))^{\bar q_2}\operatorname{ad}(L_1)^{\bar p_1}(L_{\bar Z_r}),\qquad
  \mathcal U'=\operatorname{ad}(L_1)^{\bar p_2}(-\operatorname{ad}(L_{-1}))^{\bar q_1}(L_{-\bar Z_0}).
 \]
+Here \(M!/s_R!\) is the product of the \(a_0!/s_R!\) that the modes \(L_{-1}\) of
+the torus factor give and of the \(M!/a_0!\) that comes from the normalization
+\(M!\) and from \(D_0(Z_0)^{-1}\).
 For a monomial of the local bracket write \(d_d^{(r)}\), \(d_\Delta^{(r)}\),
 \(d_c^{(r)}\) for its degrees in \(d\), \(\Delta\) and \(c\).
 The coefficients \(c'_u,c''_u\) are affine-linear in \(M\) and \(u\), and
