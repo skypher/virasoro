@@ -260,7 +260,7 @@ def main():
     check("both terms have valuation -11 at d_1", val(res["d1"][0] * res["d1"][1]) == -11 == val(res["d1"][2] * res["d1"][3]))
     check("X_1 formula", X == -F(67 * (67 ** 2 - 49), 59 * (59 ** 2 - 49)) == F(-12395, 8437))
     check("v_3(X_1-1) = 1 = E - v_3(59^2-7^2)", val(X - 1) == 1 == 2 - val(59 ** 2 - 49))
-    check("v_3(H_rat-1) >= 2", val(Hr - 1) >= 2)
+    check("v_3(H_rat-1) = 3 >= v(k)+E = 2", val(Hr - 1) == 3)
     check("X_1 H_rat != 1, v_3(X_1 H_rat - 1) = 1", val(X * Hr - 1) == 1)
     if "--search" in sys.argv:
         search()

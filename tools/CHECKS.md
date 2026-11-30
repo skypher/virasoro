@@ -30,7 +30,7 @@ version; the others are in the repository only.
 - **Case 3 example in Appendix B** (`tools/check_case3_example.py`): the 3-adic
   valuations of the norm ratios and of H_6 and H_2 at d_1 and d_2 for
   (p, p') = (7, 9), the blocks both by the truncated recursion and by Shapovalov
-  inversion, X_1 and H_rat; with `--search`, the levels with equal valuations at
+  inversion, X_1 and v_3(H_rat - 1) = 3; with `--search`, the levels with equal valuations at
   d_1 for p <= 13, p' <= 33, k <= 2 and max(M^+, M^-) <= 14.
 - **Example in Appendix A** (the coefficient [T^0 Y^1]) and the 5-adic count in
   the Lee-Yang example: `tools/check_worked_levels.py`.
