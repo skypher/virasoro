@@ -145,16 +145,15 @@ can be singular in \(b\), so the recursions cannot in general be evaluated
 term by term.  For both blocks and every \(b_\star\ne0\) we compute each
 principal part from finite Laurent expansions in \(b-b_\star\), and obtain a
 recursion at fixed central charge with coefficients that do not depend on
-the level.  At an interior Kac weight of a minimal model \(\mathcal M(p,p')\),
-the pole order at level \(N\) is at most the number of embedding-diagram layers that begin at
-level \(N\) or below, with equality for indeterminate external weights; when
-this number is positive, the top coefficient is a sum of blocks at shifted
-weights weighted by singular-vector matrix elements over Jantzen norms.  For
-the torus block we also give closed forms, at interior weights, for the
-recursion coefficients of the highest derivative order allowed at each pole
-order, and, at the boundary weights (momentum divisible by exactly one of
-\(p\) and \(p'\)), the exact pole order for indeterminate external weight and
-the top coefficient.
+the level.  At an interior Kac weight of a minimal model we show that the pole
+order at level \(N\) is at most the number of layers of the embedding diagram
+that begin at level \(N\) or below, with equality for indeterminate external
+weights; when this number is positive, the top coefficient is a sum of blocks
+at shifted weights weighted by singular-vector matrix elements over Jantzen
+norms.  For the torus block we also find closed forms for a family of the
+recursion coefficients at interior weights, and we extend the results on the pole
+order and the top coefficient to the boundary weights of the Kac table other than
+the corners.
 
 \vskip5pt
 \noindent\textbf{Keywords.}\enspace Virasoro algebra; conformal blocks;
@@ -195,14 +194,12 @@ in general be evaluated term by term there.  The block coefficients still
 specialize to rational functions of \(\Delta\).  Ribault calls a recursion at
 rational \(b^2\) an open problem whose simplest case is the torus one-point
 block~\cite[\S4.3.3]{Ribault2026}.  For both blocks and every fixed
-\(b_\star\neq0\), this paper computes the principal parts of the block
-coefficients by a finite calculation in the Laurent expansions of the
-generic residue data at \(b_\star\), and then turns this calculation into
-such a recursion: the principal parts at level \(N\) are finite combinations
+\(b_\star\neq0\), we compute the principal parts of the block
+coefficients by a finite calculation in the Laurent expansions of the generic
+residue data at \(b_\star\).  We then turn this calculation into such a recursion: the principal parts at level \(N\) are finite combinations
 of the coefficients of lower level at \(c=c_\star\), with coefficients that
-are finite at \(b_\star\) and do not depend on \(N\).  At minimal-model
-charges the paper bounds the pole orders at the interior Kac weights and
-shows that the bound is attained for indeterminate external weights.
+are finite at \(b_\star\) and do not depend on \(N\).  At minimal-model charges we bound the pole orders at the interior Kac
+weights and show that the bound is attained for indeterminate external weights.
 
 The one-point function of a primary field on a torus with modular parameter
 \(\tau\) must transform covariantly under \(\tau\mapsto-1/\tau\).  Together
@@ -244,7 +241,8 @@ blocks to high order~\cite[\S4.3]{Ribault2026}.
 
 \subsection{An example: two poles that merge}\label{sec:intro-example}
 
-Let \(b_\star^2=-3/2\), so that \(c_\star=0\), keep \(d\) indeterminate, and look
+We begin with an example.  Let
+\(b_\star^2=-3/2\), so that \(c_\star=0\), keep \(d\) indeterminate, and look
 at the pole of \(H_5\) at \(\Delta=0\).  For \(b\) near \(b_\star\), exactly two terms of the
 recursion have poles near \(0\).  One has the label \((1,1)\) and the weight
 \(h_{1,1}(b)=0\).  The other has the label \((1,2)\) and the weight
@@ -274,7 +272,7 @@ a polynomial of degree ten in \(d\).  The singular parts therefore combine to
 and the two simple poles of the generic recursion become a double pole of
 \(H_5(0,\Delta,d)\).
 
-Why the two coefficients agree can be seen on a fixed small circle around
+To see why the two coefficients agree, we look at a fixed small circle around
 \(\Delta=0\).  On it \(H_5(c(b),\Delta,d)\) stays finite as \(b\to b_\star\),
 so the integrals
 \[
@@ -286,7 +284,7 @@ have limits, which are the coefficients of \(\Delta^{-1}\) and
 \(\Delta^{-2}\) in \(H_5(0,\Delta,d)\).  For \(b\neq b_\star\) the first integral
 is the sum of the two numerators, so their poles in \(b\) must cancel.  The
 second integral is \(0\) times the first numerator plus \(\delta\) times the
-second, which tends to \(X\).  The first main theorem says this for every
+second, which tends to \(X\).  Our first main theorem says this for every
 collision.
 
 \subsection{Main results}
@@ -378,10 +376,7 @@ Figure~\ref{fig:braided}).  Let
 reached level \(N\), that is, the number of \(k\geq1\) with
 \(\ell_k\leq N\).
 
-\begin{introtheorem}[Pole order and top coefficient;
-Theorems~\ref{thm:jantzen-smith}, \ref{thm:top-layer},
-\ref{thm:jantzen-bound}, \ref{thm:top-layer-sph}--\ref{thm:sharp-H} and
-Corollary~\ref{cor:top-layer-sharp}]\label{thm:intro-top}
+\begin{introtheorem}[Pole order and top coefficient]\label{thm:intro-top}
 Let \(b_\star^2=-p'/p\) and let \(\lambda\) be an interior Kac weight.
 \begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\topsep}{3pt}
 \item[(i)] For every \(N\geq1\), \(H_N(c_\star,\Delta,d)\) has a pole of
@@ -405,6 +400,10 @@ Let \(b_\star^2=-p'/p\) and let \(\lambda\) be an interior Kac weight.
 \end{enumerate}
 \end{introtheorem}
 
+For the torus block this is proved in Theorems~\ref{thm:jantzen-smith}
+and~\ref{thm:top-layer} and Corollary~\ref{cor:top-layer-sharp}, and for the
+sphere block in Theorems~\ref{thm:jantzen-bound}
+and~\ref{thm:top-layer-sph}--\ref{thm:sharp-H}.
 Part~(ii) is a fixed-\(c\) analogue of Zamolodchikov's residue formula for
 the coefficient at the Jantzen bound.  The equality in part~(i) is guaranteed
 for indeterminate external weights.  At specialized external weights the pole
@@ -413,7 +412,7 @@ the Ising model the first double poles at the energy, spin and identity
 weights occur at levels \(7\), \(10\) and \(11\), in both blocks
 (Propositions~\ref{prop:ising-double-poles} and~\ref{prop:ising-example}).
 
-For the torus block there are two further results.  At interior weights, the
+For the torus block we prove two further results.  At interior weights, the
 chain values that belong to the highest derivative order allowed at each pole
 order have a closed form: the top coefficient in~\eqref{eq:intro-top}, times a
 power of a ratio of momenta, times a rational number from a terminating
@@ -436,12 +435,12 @@ residues inside the circle, and this is the sum
 in~\eqref{eq:intro-main}.  The individual terms of the sum can have poles at
 \(b_\star\), the sum cannot, and its constant term is its value.
 
-\emph{Theorem~\ref{thm:intro-fixed-charge}.}  Remove from \(H_M(c(b),\Delta,d)\)
-the terms whose poles tend to a given weight \(\mu\).  By the same integral,
+\emph{Theorem~\ref{thm:intro-fixed-charge}.}  From \(H_M(c(b),\Delta,d)\) we
+remove the terms whose poles tend to a given weight \(\mu\).  By the same integral,
 now with the kernel \(1/(\Delta'-\Delta)\), what remains is holomorphic at
 \((b_\star,\mu)\), and at \(b=b_\star\) it is \(H_M(c_\star,\Delta,d)\)
-without its principal part at \(\mu\).  Inserting this decomposition
-repeatedly into the recursion gives a sum over chains.  That the chain
+without its principal part at \(\mu\).  We insert this decomposition repeatedly
+into the recursion and get a sum over chains.  That the chain
 functions are regular follows by induction on the level of the chains: an
 identity that cuts a chain at one link (Lemma~\ref{lem:cutting}) reduces
 everything to the sums of Theorem~\ref{thm:intro-confluence}.
@@ -451,13 +450,13 @@ weight counts the local Smith exponents \(e_j\) of the Shapovalov matrix,
 \(\dim J^i_N=\#\{j:e_j\geq i\}\), and the largest exponent is the pole order of the
 inverse matrix.  On the last layer present at level \(N\) the inverse matrix has one
 block for each of the (at most two) singular vectors, which gives the two
-terms in~\eqref{eq:intro-top}.  It remains to show that the two terms do not
-cancel.  For the sphere block the external weights can be chosen so that one
-term vanishes, and the other is evaluated by a BPZ equation or a Hermite
+terms in~\eqref{eq:intro-top}.  We still have to show that the two terms do not
+cancel.  For the sphere block we can choose the external weights so that one
+term vanishes, and we evaluate the other by a BPZ equation or a Hermite
 polynomial.  The torus block has only one external weight.  There we take
 \(d=h_{1,\pm3}(b_\star)\), where the recursion keeps only the labels
 \((u,1)\), and an odd prime that divides \(p'\) (after exchanging \(p\) and
-\(p'\) if necessary); at such a prime the two terms are compared by their
+\(p'\) if necessary); at such a prime we compare the two terms by their
 divisibility (Section~\ref{sec:sharpness}).
 
 \subsection{Related work}
@@ -500,7 +499,7 @@ and exhibits the higher-order poles~\cite[end of \S3.2]{Ribault2019}.  Nemkov
 and Ribault compute degenerate blocks at \(c=1\) as limits from generic
 central charge and obtain recursive representations for some of
 them~\cite[\S5.2]{NemkovRibault2021}.\footnote{Equation (5.24)
-of~\cite{NemkovRibault2021}.}  The confluence theorems compute the principal parts at each level by a finite
+of~\cite{NemkovRibault2021}.}  Our confluence theorems compute the principal parts at each level by a finite
 calculation in the generic residue data, higher-order poles included;
 Theorem~\ref{thm:fixed-charge} and Remark~\ref{rem:fixed-charge-sph} give such
 a recursion at every fixed charge, and the Jantzen theorems give the exact
@@ -516,19 +515,21 @@ separate paper~\cite{PolzerTraces2026}.
 
 \subsection{Organization}
 
-Part~I (Sections~\ref{sec:blocks}--\ref{sec:ising}) treats the torus block
-and Part~II (Sections~\ref{sec:setup-sph}--\ref{sec:examples-sph}) the sphere
-block.  Theorem~\ref{thm:intro-confluence} and
-Theorem~\ref{thm:intro-fixed-charge} are proved in Section~\ref{sec:all-order},
+In Part~I (Sections~\ref{sec:blocks}--\ref{sec:ising}) we treat the torus block
+and in Part~II (Sections~\ref{sec:setup-sph}--\ref{sec:examples-sph}) the sphere
+block.  We prove Theorems~\ref{thm:intro-confluence}
+and~\ref{thm:intro-fixed-charge} in Section~\ref{sec:all-order},
 which uses Sections~\ref{sec:blocks}--\ref{sec:partial-fractions} and the
 generic recursion of Section~\ref{sec:generic-recursion}.
-Theorem~\ref{thm:intro-top} is proved in Sections~\ref{sec:mm-layers}
+We prove Theorem~\ref{thm:intro-top} in Sections~\ref{sec:mm-layers}
 and~\ref{sec:sharpness}, which use the Smith exponents and Jantzen layers of
-Section~\ref{sec:smith}; Appendices~\ref{app:h13} and~\ref{app:case3} contain
-two longer parts of the proofs of Section~\ref{sec:sharpness}.  Part~II follows
-the same order for the sphere block and uses
-the results of Part~I on the Verma module.  Table~\ref{tab:notation} lists
-the main symbols, and Section~\ref{sec:scope} lists
+Section~\ref{sec:smith}.  Of Section~\ref{sec:diagonal} this proof needs only the
+top chain values and their ratios; Theorem~\ref{thm:diagonal} and
+Section~\ref{sec:boundary} are not used later.  Appendices~\ref{app:h13} and~\ref{app:case3} contain
+two longer parts of the proofs of Section~\ref{sec:sharpness}.  In
+Part~II we follow the same order for the sphere block and use the results of
+Part~I on the Verma module.  Table~\ref{tab:notation} lists
+the main symbols, Table~\ref{tab:nodes} those of Section~\ref{sec:mm-layers}, and Section~\ref{sec:scope} lists
 what the paper leaves open.
 
 \addtocontents{toc}{\protect\medskip\noindent\textbf{Part I.\protect\enspace Torus one-point blocks}\protect\par}
@@ -536,9 +537,9 @@ what the paper leaves open.
 
 \section{Blocks and the reduced series}\label{sec:blocks}
 
-This section defines the torus one-point block through the Shapovalov and
-torus matrices of the Verma module, and its eta-reduced coefficients \(H_N\),
-whose poles in \(\Delta\) are the subject of Part~I.
+We define the torus one-point block through the Shapovalov and torus matrices
+of the Verma module, and then its eta-reduced coefficients \(H_N\), whose poles
+in \(\Delta\) are the subject of Part~I.
 
 \begin{definition}[Virasoro Verma module]\label{def:verma-module-B}
 The Virasoro algebra has generators \(L_n\) (\(n\in\mathbb Z\)) and central
@@ -591,10 +592,10 @@ For fixed \(N\), every entry of \(G_N(c,\Delta)\) belongs to
 \end{lemma}
 
 \begin{proof}
-Commute positive modes to the ket, where they annihilate
+We commute the positive modes to the ket, where they annihilate
 \(|\Delta\rangle\). The surviving \(L_0\) and central terms act by
-\(\Delta\) and \(c\), giving polynomial Gram entries. For the torus entries,
-also commute through the insertion using
+\(\Delta\) and \(c\), giving polynomial Gram entries. For the torus entries we
+also commute through the insertion, using
 \([L_n,V_d(z)]=z^n(z\partial_z+(n+1)d)V_d(z)\), and move the remaining
 negative modes to the bra. Each Ward commutator removes a mode, and the
 remaining derivatives of \(z^{-d}\) at \(z=1\) are polynomial in \(d\).
@@ -640,29 +641,22 @@ Symbol & Meaning (where defined)\\
 \(J^i\), \(B^i\) & Jantzen filtration and Jantzen forms (Definition~\ref{def:jantzen-layers}, Lemma~\ref{lem:top-coefficient})\\
 \(n_0,n_1\), \(n^\pm_k\), \(\ell^\pm_k\), \(j_N(\lambda)\) & momenta of \(\lambda\) and of the layer nodes, layer levels and Jantzen depth at an interior weight (Section~\ref{sec:mm-layers})\\
 \(w^\pm_k\), \(\mathcal N^\pm_k\), \(\gamma^\pm_k\) & layer singular vectors, their torus norms and Jantzen norms (Theorems~\ref{thm:jantzen-smith}, \ref{thm:top-layer})\\
-\(N_0=2pp'\), \(L_\nu\), \(D(a,\mu)\) & layer of a node of the embedding diagram, layer distance (Section~\ref{sec:diagonal})\\
-\(\tilde m_\nu\), \(\pi_\nu\), \(\alpha\), \(\beta\), \(\mathfrak c_\nu\) & signed momentum and position of a node, centres of the even and odd layers, centre for \(\nu\) (Section~\ref{sec:diagonal})\\
-\(x_g\), \(y_g\), \(\varsigma\), \(h'_i\), \(h'_{a\theta}\) & momenta of a label; \(\varsigma=b_\star/(2p'^2)\); slopes \(h'_g(b_\star)\) of the labels of a chain and of the label from \(a\) to \(\theta\) (Section~\ref{sec:diagonal})\\
-\(\rho_g\), \(\rho_\psi\), \(\hat\rho_\psi\) & leading coefficients of a residue and of a chain, normalized chain coefficient (Lemmas~\ref{lem:node-poles}, \ref{lem:diagonal-values})\\
-\(\operatorname{Top}(a\to\mu)\), \(\mathrm{FS}(a\to\mu)\) & top chain value, possible first steps of a chain (Section~\ref{sec:diagonal})\\
-\(\kappa\), \(f_j\) & normalized ratio of top coefficients and diagonal factors (Proposition~\ref{prop:top-ratios}, Lemma~\ref{lem:diagonal-values}, Theorem~\ref{thm:diagonal})\\
-\(x_0\), \(\epsilon\), \(\mu_k\), \(\pi_k\), \(\tilde m_k\), \(m_k\) & momentum of a boundary weight \(\lambda=d_{x_0}\); \(\epsilon=\pm1\) as \(p\) or \(p'\) divides \(x_0\); its nodes, their positions, signed and absolute momenta (Section~\ref{sec:boundary})\\
 \(\varpi\), \(E\) & odd prime dividing \(p'\) in Section~\ref{sec:sharpness} and Appendices~\ref{app:h13} and~\ref{app:case3}; \(E=v_\varpi(p')\) in Section~\ref{sec:sharpness} and Appendix~\ref{app:case3}\\
 \(t\), \(T\) & \(t=b-b_\star\) (Sections~\ref{sec:all-order}, \ref{sec:mm-layers} and~\ref{sec:confluence}); \(T=b^2\) (Remark~\ref{rem:nu-parameter}, Section~\ref{sec:sharpness} and Appendices~\ref{app:h13} and~\ref{app:case3})\\
 \(\tau\) & modular parameter of the torus, \(q=e^{2\pi i\tau}\) (Section~\ref{sec:blocks})\\
 \(\mathcal B_N\), \(\Hsph_N\) & cross-ratio and elliptic coefficients of the sphere block (Definitions~\ref{def:sphere-block}, \ref{def:H-series})\\
 \hline
 \end{tabular}
-\caption{Main notation.}\label{tab:notation}
+\caption{Main notation.  Table~\ref{tab:nodes} lists the symbols of Section~\ref{sec:mm-layers}.}\label{tab:notation}
 \end{table}
 
 \section{Fixed specializations and collision classes}
 \label{sec:resonance}
 
 For \(b^2\notin\mathbb Q\) the Kac weights \(h_{r,s}(b)\) are pairwise
-distinct (Lemma~\ref{lem:no-generic-shifted-pole}).  This section fixes
-\(b=b_\star\), groups the labels by their weight there into collision classes,
-and describes the classes at minimal-model charges.
+distinct (Lemma~\ref{lem:no-generic-shifted-pole}).  We now fix
+\(b=b_\star\), group the labels by their weight there into collision classes,
+and describe the classes at minimal-model charges.
 
 \begin{definition}[Kac weights and fixed specializations]
 \label{def:fixed-specialization}
@@ -714,9 +708,9 @@ equivalent to \(p'r'-ps'=\pm(p'r-ps)\).  For the plus sign, coprimality gives
 \section{Coefficientwise partial fractions}\label{sec:partial-fractions}
 
 At a fixed charge each coefficient \(H_N\) is a rational function of
-\(\Delta\).  This section shows that for \(N\geq1\) it has no polynomial part,
-so that it is the sum of its principal parts at the Kac weights; these
-principal parts are what the rest of Part~I computes.
+\(\Delta\).  We show that for \(N\geq1\) it has no polynomial part, so that it is the sum of
+its principal parts at the Kac weights.  In the rest of Part~I we compute these
+principal parts.
 
 \begin{lemma}[Large internal weight]\label{lem:large-weight}
 For fixed \(c,d,N\), \(F_N(c,\Delta,d)\to p(N)\), the number of partitions
@@ -724,7 +718,7 @@ of \(N\), and \(H_N(c,\Delta,d)\to\delta_{N,0}\) as \(\Delta\to\infty\).
 \end{lemma}
 
 \begin{proof}
-Rescale \(L_{-Y}|\Delta\rangle\) by \(\Delta^{-\ell(Y)/2}\). Each factor \(\Delta\) in a Gram entry comes from a
+We rescale \(L_{-Y}|\Delta\rangle\) by \(\Delta^{-\ell(Y)/2}\). Each factor \(\Delta\) in a Gram entry comes from a
 commutator producing \(L_0\) and uses at least one original mode on each
 side, and each original mode is used once. The degree is at most \(\min(\ell(Y),\ell(Y'))\), so a rescaled entry
 vanishes in the limit if \(\ell(Y)\ne\ell(Y')\). At equal lengths, a term of top
@@ -790,18 +784,19 @@ Coefficientwise local finiteness follows because \(rs\leq N\) leaves
 only finitely many labels.
 \end{proof}
 
-Theorem~\ref{thm:general-confluence} in Section~\ref{sec:all-order}
-computes the coefficients \(A^\star_{\lambda,k,N}\) as finite constant-term
-expressions in the generic residue data.
+In Section~\ref{sec:all-order} we compute the coefficients
+\(A^\star_{\lambda,k,N}\) as finite constant-term expressions in the generic
+residue data (Theorem~\ref{thm:general-confluence}).
 
 
 \section{Smith exponents, Jantzen layers, and singular vectors}\label{sec:smith}
 
-This section holds at every central charge.  It relates the local Smith
-exponents of the Shapovalov matrix to the Jantzen filtration in the internal
-weight, and computes the torus form and the first Jantzen form on a singular
-submodule.  Section~\ref{sec:generic-recursion} uses it at generic charge
-and Section~\ref{sec:mm-layers} at minimal-model charges.
+This section holds at every central charge.  The order of a pole of the inverse
+Shapovalov matrix is a local Smith exponent, and we relate these exponents to the
+Jantzen filtration in the internal weight.  We then compute the torus form and
+the first Jantzen form on a singular submodule.  We use the results in
+Section~\ref{sec:generic-recursion} at generic charge and in
+Section~\ref{sec:mm-layers} at minimal-model charges.
 
 
 \begin{lemma}[Pole order from local invariant factors]\label{lem:smith}
@@ -932,6 +927,9 @@ The \(x^2\) coefficient is
 last term zero.
 \end{proof}
 
+We next look at the submodule generated by a singular vector.  On it the torus
+form is the torus form of a smaller Verma module, up to a scalar factor.
+
 \begin{lemma}[Torus form on a singular submodule]
 \label{lem:singular-factorization}
 Let \(\chi\in M(c,h)\) be a singular vector of level \(\ell\), normalized
@@ -948,6 +946,9 @@ recursion of \(\rho_m(c,h+\ell,d)\), which determines every entry from the
 highest-weight value: \(\mathcal N_\chi(d)\) for the pullback and \(1\) for \(\rho_m\).
 \end{proof}
 
+The Shapovalov form vanishes on this submodule, and we need its first derivative
+in the weight.
+
 \begin{lemma}[First crossing form on a singular submodule]
 \label{lem:singular-crossing}
 Fix \(c\) and let \(\chi=P|h_0\rangle\in M(c,h_0)\) be singular of level
@@ -962,8 +963,8 @@ where \(\omega(L_n)=L_{-n}\).  Then for all partitions \(Y,Y'\) of \(m\),
 The vectors \(u=L_{-Y'}P|h\rangle\) and \(v=L_{-Y}P|h\rangle\) have
 constant PBW coordinates and specialize at \(h_0\) into the submodule
 generated by \(\chi\), hence into the radical.
-Using them as constant families identifies the derivative with \(B^1(u,v)\)
-and gives \(\beta_\chi=B^1(\chi,\chi)\). By contravariance of \(B^1\) and
+Taking them as constant families, we identify the derivative with \(B^1(u,v)\)
+and get \(\beta_\chi=B^1(\chi,\chi)\). By contravariance of \(B^1\) and
 singularity of \(\chi\),
 \[
  B^1(L_{-Y'}\chi,L_{-Y}\chi)=B^1(\chi,L_YL_{-Y'}\chi)
@@ -971,6 +972,10 @@ singularity of \(\chi\),
 \]
 \end{proof}
 
+
+Finally, a singular vector always contains \(L_{-1}^\ell\lvert h\rangle\).  This
+lets us normalize all singular vectors in the same way, and it shows that their
+torus norms are not zero.
 
 \begin{lemma}[Torus norm of a singular vector]\label{lem:singular-degree}
 Let \(w\in M(c,h)\) be a nonzero singular vector of level \(\ell\geq1\).
@@ -980,7 +985,7 @@ degree exactly \(2\ell\) with leading coefficient \(a_w^2\).
 \end{lemma}
 
 \begin{proof}
-Call \(\ell(Y)\) the length of the PBW vector \(L_{-Y}\lvert h\rangle\).
+We call \(\ell(Y)\) the length of the PBW vector \(L_{-Y}\lvert h\rangle\).
 The commutator of two modes is a single mode or a scalar, so a product of
 \(K\) negative modes applied to \(\lvert h\rangle\) equals its ordered PBW
 monomial plus vectors of length less than \(K\), and a positive mode does
@@ -1001,7 +1006,7 @@ length.  Hence the length-\(K\) part of \(L_jw\) is encoded by
 a contradiction.  So \(\sigma\) is a multiple of \(x_1^K\), and comparing
 levels gives \(K=\ell\) and \(a_w\neq0\).
 
-For the second assertion, evaluate \(\rho_\ell(c,h,d)_{Y,Y'}\) by the Ward
+For the second assertion, we evaluate \(\rho_\ell(c,h,d)_{Y,Y'}\) by the Ward
 recursion in the proof of Lemma~\ref{lem:polynomial-entries}.  When a mode
 \(L_{\pm n}\), \(n>0\), is commuted through \(V_d(z)\) inside a matrix
 element between vectors of levels \(m_1\) and \(m_2\), the commutator
@@ -1021,12 +1026,11 @@ the only pair with \(\ell(Y)+\ell(Y')=2\ell\) is \(Y=Y'=(1^\ell)\).
 
 \section{Generic residue data and the generic recursion}\label{sec:generic-recursion}
 
-This section states Poghossian's recursion at generic \(b\) in the
-normalizations used below and derives it from the lemmas of
-Section~\ref{sec:smith} and the normalizations of
-Proposition~\ref{prop:imported-normalizations}
-(Proposition~\ref{prop:generic-recursion}).  It also records two facts used
-at \(b_\star\): \(H_N\) vanishes at \(d=0\) for \(N\geq1\)
+We state Poghossian's recursion at generic \(b\) in the normalizations used
+below and derive it from the lemmas of Section~\ref{sec:smith} and the
+normalizations of Proposition~\ref{prop:imported-normalizations}
+(Proposition~\ref{prop:generic-recursion}).  We also record two facts that we
+use at \(b_\star\): \(H_N\) vanishes at \(d=0\) for \(N\geq1\)
 (Lemma~\ref{lem:d-derivatives}), and the normalized singular vectors are
 regular at every nonzero \(b_\star\) (Lemma~\ref{lem:regular-everywhere}).
 
@@ -1042,8 +1046,8 @@ and \(\Lambda^2=(b+b^{-1})^2-4d\), define
  \frac{\Lambda^2-(kb-lb^{-1})^2}{4},
 \]
 and \({\mathcal R}_{r,s}(b,d)={\mathcal A}_{r,s}(b){\mathcal N}_{r,s}(b,d)\),
-where
-\({\mathcal A}_{r,s}(b)=\frac12\prod_{(a,e)\in[1-r,r]\times[1-s,s]\setminus\{(0,0),(r,s)\}}(ab+eb^{-1})^{-1}\).
+where \({\mathcal A}_{r,s}(b)=\frac12\prod(mb+nb^{-1})^{-1}\), the product
+over all \((m,n)\in[1-r,r]\times[1-s,s]\) except \((0,0)\) and \((r,s)\).
 \end{definition}
 
 \begin{proposition}[Crossing scalar and torus norm of singular vectors]
@@ -1080,6 +1084,10 @@ Both identities are rational in \(b\) since the normalized singular-vector
 coefficients solve a finite linear system over \(\mathbb Q(b)\).
 \end{proof}
 
+The recursion needs distinct Kac weights, shifted weights that meet no Kac
+weight, and finite multipliers.  The next lemma says that all of this holds
+unless \(b^2\) is rational.
+
 \begin{lemma}[Distinct weights and no shifted self-poles away from
 rational \(b^2\)]
 \label{lem:no-generic-shifted-pole}
@@ -1102,9 +1110,9 @@ here \(r\mp u\neq0\), because \(r=u\) would force \(s+v=0\) and
 \(r+u>0\).  Similarly
 \(h_{r,s}=h_{u,v}\) means \((r\mp u)b^2=\pm v-s\); as an identity this
 forces \((r,s)=(u,v)\), and at a point with \((r,s)\neq(u,v)\) it forces
-\(b^2\in\mathbb Q\).  Each factor \(ab+eb^{-1}\) of
+\(b^2\in\mathbb Q\).  Each factor \(mb+nb^{-1}\) of
 \({\mathcal A}_{r,s}\) is finite at \(b_\star\neq0\), and it vanishes only
-if \(a\neq0\) and \(b_\star^2=-e/a\).
+if \(m\neq0\) and \(b_\star^2=-n/m\).
 \end{proof}
 
 \begin{proposition}[Generic eta-reduced recursion]
@@ -1121,8 +1129,7 @@ as an identity of rational functions of \(\Delta\), polynomial in
 \end{proposition}
 
 \begin{proof}
-Exclude \(b=0\).  For all labels of level at most \(N\), exclude also the
-zeros and poles in \(\mathbb Q(b)\) of the nonzero differences \(h_a-h_g\)
+We exclude \(b=0\) and, for all labels of level at most \(N\), the zeros and poles in \(\mathbb Q(b)\) of the nonzero differences \(h_a-h_g\)
 and \(z_a-h_g\), where \(z_a=h_a+\ell_a\)
 (Lemma~\ref{lem:no-generic-shifted-pole}), of the nonzero
 coefficients of \({\mathcal R}_a\) and \({\mathcal A}_a\), and of the
@@ -1131,7 +1138,7 @@ algebraic values.  For the remaining \(b\) the weights \(h_{r,s}(b)\) with
 \(rs\leq N\) are pairwise distinct, and no shifted weight
 \(z_{r,s}=h_{r,s}(b)+rs\) is a degenerate weight of level at most \(N\).
 
-Fix such a \(b\), write \(c=c(b)\), and take \(a=(r,s)\) with \(rs\leq N\).
+We fix such a \(b\), write \(c=c(b)\), and take \(a=(r,s)\) with \(rs\leq N\).
 By distinctness, the Kac determinant has valuation \(p(N-rs)\) at \(\Delta=h_{r,s}(b)\).
 The level-\(N\) image of the singular embedding \(j_{\chi_{r,s}(b)}\) is a
 \(p(N-rs)\)-dimensional subspace of the specialized Gram kernel by
@@ -1156,6 +1163,9 @@ Convolving with \(\eta_j\) gives the stated recursion because
 \(\sum_j\eta_jp(N-j)=\delta_{N,0}\).
 \end{proof}
 
+At \(d=0\) the inserted field is the identity and the block is a character, so
+\(H_N\) vanishes there for \(N\geq1\).  We also need its first derivative.
+
 \begin{lemma}[Vanishing at \(d=0\) and the first \(d\)-derivative]
 \label{lem:d-derivatives}
 For \(N\geq1\), \(H_N(c(b),\Delta,d)\) vanishes at \(d=0\), and, as
@@ -1172,8 +1182,8 @@ Write \(\Lambda_{x,y}=xb+yb^{-1}\) and \(\mathrm{Box}=[1-r,r]\times[1-s,s]\).  S
 \({\mathcal N}_{r,s}\) in Definition~\ref{def:generic-residue} are
 \(\frac14(\Lambda_{1,1}^2-\Lambda_{k,\pm l}^2)
 =\frac14\Lambda_{1-k,1\mp l}\Lambda_{1+k,1\pm l}\), and over the odd \(k,l\) and
-both signs these products run once over \(\Lambda_{2a,2e}\),
-\((a,e)\in\mathrm{Box}\).  The factor with \((k,\pm l)=(1,1)\) equals \(-d\).  Hence
+both signs these products run once over \(\Lambda_{2m,2n}\),
+\((m,n)\in\mathrm{Box}\).  The factor with \((k,\pm l)=(1,1)\) equals \(-d\).  Hence
 every \({\mathcal R}_{r,s}\) vanishes at \(d=0\), and comparison with
 \({\mathcal A}_{r,s}\), whose product runs over
 \(\mathrm{Box}\setminus\{(0,0),(r,s)\}\), gives
@@ -1209,22 +1219,21 @@ Proposition~\ref{prop:imported-normalizations} then specialize as stated.
 
 \section{All-order confluent recursion}\label{sec:all-order}
 
-This section proves Theorem~\ref{thm:general-confluence}: at a fixed
-parameter \(b_\star\) (central charge \(c_\star\)), the principal parts of \(H_N\) are obtained by expanding the
-generic recursion in \(t=b-b_\star\), grouping the labels whose poles tend to
-the same weight \(\lambda\), and taking the coefficient of \(t^0\) in the
-moments of each group.  Definition~\ref{def:shifted-laurent} writes the
-shifted coefficients that enter the recursion as Laurent series in \(t\).
-Definition~\ref{def:collision-moments} defines the moments.  The proof of
-the theorem evaluates one contour integral in two ways: around a small circle
+We now prove Theorem~\ref{thm:general-confluence}.  At a fixed parameter
+\(b_\star\) (central charge \(c_\star\)), we obtain the principal parts of
+\(H_N\) by expanding the generic recursion in \(t=b-b_\star\), grouping the
+labels whose poles tend to the same weight \(\lambda\), and taking the
+coefficient of \(t^0\) in the moments of each group.  In
+Definition~\ref{def:shifted-laurent} we write the shifted coefficients that enter
+the recursion as Laurent series in \(t\), and in
+Definition~\ref{def:collision-moments} we define the moments.  To prove the
+theorem we evaluate one contour integral in two ways: around a small circle
 about \(\lambda\), the integral of \((\Delta-\lambda)^{k-1}H_N\) is regular in
-\(b\) at \(b_\star\), and for \(b\neq b_\star\) it is a sum of residues.  The
-example after the proof works out the case \(c=0\), \(N=5\).
-Section~\ref{sec:truncation} bounds the poles
-in \(t\), gives an a priori bound on the pole order in \(\Delta\), and gives
-the order in \(t\) to which each Laurent series has to be expanded.
-Section~\ref{sec:fixed-charge} at the end of the section turns the theorem
-into a recursion at the fixed charge.
+\(b\) at \(b_\star\), and for \(b\neq b_\star\) it is a sum of residues.  In the example after the proof we work out the case
+\(c=0\), \(N=5\).  In Section~\ref{sec:truncation} we bound the poles in \(t\) and
+the pole order in \(\Delta\), and say to which order in \(t\) each Laurent series
+has to be expanded.  In Section~\ref{sec:fixed-charge} we turn the theorem into a
+recursion at the fixed charge.
 
 \begin{definition}[Shifted Laurent recursion]\label{def:shifted-laurent}
 Fix \(b_\star\in\mathbb C^\times\), put \(c_\star=c(b_\star)\) and
@@ -1306,7 +1315,7 @@ that occurs and a bound on the \(k\) with
 \(\widetilde A^\star_{\lambda,k,N}\neq0\).
 
 \begin{proof}[Proof of Theorem~\ref{thm:general-confluence}]
-Fix \(N\geq1\), \(\lambda\in\operatorname{Kac}_N(b_\star)\) and \(k\geq1\).
+We fix \(N\geq1\), \(\lambda\in\operatorname{Kac}_N(b_\star)\) and \(k\geq1\).
 For generic \(b\), Proposition~\ref{prop:generic-recursion} and induction on
 \(M\) give \(S_{a,M}(t)=H_M(c(b),z_a(t),d)\) as rational functions of \(b\),
 so that the recursion reads
@@ -1316,8 +1325,9 @@ so that the recursion reads
  \sum_{a\in{\mathcal C}^{\star}_{\mu,N}}
  \frac{B_{a,N}(t)}{\Delta-h_a(t)},\qquad t=b-b_\star .
 \end{equation}
-Give \(d\) a complex value, choose a closed disc \(U\) with centre \(\lambda\)
-that contains no other element of \(\operatorname{Kac}_N(b_\star)\), and put
+We give \(d\) a complex value, choose a closed disc \(U\) with centre
+\(\lambda\) that contains no other element of
+\(\operatorname{Kac}_N(b_\star)\), and put
 \[
  I(b)=\frac1{2\pi i}\oint_{\partial U}(\Delta-\lambda)^{k-1}
  H_N(c(b),\Delta,d)\,\mathrm d\Delta .
@@ -1434,8 +1444,9 @@ two pairs of labels, \((1,1)\) with \((1,4)\) and \((1,2)\) with
 
 \subsection{Valuation bounds and truncation orders}\label{sec:truncation}
 
-The quantities in this subsection bound the computation of
-Theorem~\ref{thm:general-confluence}; the theorem itself does not use them.
+In this subsection we bound the computation of
+Theorem~\ref{thm:general-confluence}.  The theorem itself does not use these
+bounds.
 
 \begin{lemma}[A priori shifted valuation bound]
 \label{lem:shifted-valuation-bound}
@@ -1489,12 +1500,12 @@ and \(\delta_a^{\,k-1}\) through \(t^{\widehat v_{a,N}}\).
 \end{lemma}
 
 \begin{proof}
-For factors of valuations at least \(-\alpha\) and \(-\beta\), the product
-through \(t^U\) uses the first factor through \(t^{U+\beta}\) and the second
-through \(t^{U+\alpha}\).  With \(\alpha=e_g+\sigma_{a,g}\) and
-\(\beta=W_{g,M-\ell_g}\) this gives~\eqref{eq:precision-propagation}; applied to
-\(B_{a,N}=R_aS_{a,N-\ell_a}\) with \(U=0\), \(\alpha=e_a\) and
-\(\beta=W_{a,N-\ell_a}\), it gives the stated bounds.  Since
+For factors of valuations at least \(-i_1\) and \(-i_2\), the product
+through \(t^U\) uses the first factor through \(t^{U+i_2}\) and the second
+through \(t^{U+i_1}\).  With \(i_1=e_g+\sigma_{a,g}\) and
+\(i_2=W_{g,M-\ell_g}\) this gives~\eqref{eq:precision-propagation}; applied to
+\(B_{a,N}=R_aS_{a,N-\ell_a}\) with \(U=0\), \(i_1=e_a\) and
+\(i_2=W_{a,N-\ell_a}\), it gives the stated bounds.  Since
 \(\ord_tB_{a,N}\geq-\widehat v_{a,N}\), only terms of \(\delta_a^{k-1}\) through
 \(t^{\widehat v_{a,N}}\) can contribute to the constant term.
 \end{proof}
@@ -1503,7 +1514,7 @@ through \(t^{U+\alpha}\).  With \(\alpha=e_g+\sigma_{a,g}\) and
 
 Theorem~\ref{thm:general-confluence} still uses the coefficients of lower
 level at the moving charge $c(b_\star+t)$, through the Laurent series
-$S_{a,M}(t)$.  This subsection removes them.  We iterate the generic
+$S_{a,M}(t)$.  We now remove them.  We iterate the generic
 recursion along chains of labels whose poles collide at every step and sum
 over the chains with the same end point.  A single chain can have a pole in
 $t$, but each of these sums is a rational function of $b$ that is regular at
@@ -1612,7 +1623,7 @@ $(\psi,m)\mapsto(\psi',\psi'')$ is a bijection onto the pairs of chains
 from $\lambda$ to $\nu$ and from $\nu$ to $\mu$, over all $\nu$ with
 $\nu-\lambda$ and $\mu-\nu$ positive integers, since the conditions of
 Definition~\ref{def:chains} on $\psi'$ and $\psi''$ are those on $\psi$.
-Multiply by $\delta_L^{j-1}/(j-1)!$ and sum over the chains.
+Finally we multiply by $\delta_L^{j-1}/(j-1)!$ and sum over the chains.
 \end{proof}
 
 For $M\geq1$ and $\mu\in\mathbb C$ split the coefficient $H_M$ at $\mu$ into
@@ -1633,7 +1644,7 @@ the line $b=b_\star$ near $\Delta=\mu$, and
 \end{lemma}
 
 \begin{proof}
-Give $d$ a complex value and choose a closed disc $U$ with centre $\mu$ that
+We give $d$ a complex value and choose a closed disc $U$ with centre $\mu$ that
 contains no element of $\operatorname{Kac}_M(b_\star)$ except possibly $\mu$.
 As in the proof of Theorem~\ref{thm:general-confluence}, for $b\neq b_\star$
 close to $b_\star$ the poles of $H_M(c(b),\cdot,d)$ in $U$ are those of
@@ -1685,7 +1696,7 @@ Since $\mathrm{Reg}^{(M)}_{\mu_g}$ is regular at $(b_\star,\mu_g)$ and
 $\delta_g\in tK_\star[[t]]$, its Taylor expansion in the second variable gives
 $\mathrm{Reg}^{(M)}_{\mu_g}(b,\mu_g+\delta_g)
 =\sum_j\partial_\Delta^j\mathrm{Reg}^{(M)}_{\mu_g}(b,\mu_g)\,\delta_g^j/j!$ in
-$K_\star[[t]]$.  Substitute these expressions into
+$K_\star[[t]]$.  We substitute these expressions into
 $C_{\lambda,k,N}=\sum_aR_a\delta_a^{k-1}S_{a,N-\ell_a}$ and repeat; the level
 drops at each step.  Every term belongs to a chain from $\lambda$ to some
 $\mu$ and carries $P^{(k)}_\psi$.  It is $P^{(k)}_\psi$ if
@@ -1704,7 +1715,8 @@ Every chain function $c^{(k)}_{\lambda\to\mu,j}$ is regular at $b=b_\star$.
 \end{lemma}
 
 \begin{proof}
-Induction on the level $D=\mu-\lambda$.  Assume that all chain functions of
+We argue by induction on the level $D=\mu-\lambda$ and assume that all chain
+functions of
 level less than $D$ are regular, for all start weights, all $k$ and all $j$.
 
 For $j=0$: if no chain of level $D$ starts at $\lambda$, the chain function is
@@ -1743,7 +1755,7 @@ pole at $b=b_\star$.
 \end{theorem}
 
 \begin{proof}
-Evaluate~\eqref{eq:chain-expansion} at $t=0$.  The left side is
+We evaluate~\eqref{eq:chain-expansion} at $t=0$.  The left side is
 $A^\star_{\lambda,k,N}$ by Lemma~\ref{lem:full-moments}, every chain function
 is regular by Lemma~\ref{lem:chain-regular}, and $\mathrm{Reg}_{\mu,j}(b_\star)$ is
 the bracket in~\eqref{eq:fixed-charge} by~\eqref{eq:regvalue}.  The value
@@ -1793,8 +1805,8 @@ $1\leq m\leq\mu-\lambda$.
 level $M$, solved for its first term.  \eqref{eq:cut-value} is
 Lemma~\ref{lem:cutting} at $b=b_\star$: every chain function is regular there
 (Lemma~\ref{lem:chain-regular}), so the value of a product is the product of
-the values.  For the last assertion argue by induction on $(\mu-\lambda,j)$,
-lexicographically.  If $\lambda\notin\operatorname{Kac}_{\mu-\lambda}(b_\star)$ there is no
+the values.  For the last assertion we argue by induction on
+$(\mu-\lambda,j)$, lexicographically.  If $\lambda\notin\operatorname{Kac}_{\mu-\lambda}(b_\star)$ there is no
 chain from $\lambda$ to $\mu$, since the first label of a chain has weight $\lambda$ and
 level at most $\mu-\lambda$, and the value is $0$.  Otherwise, for $j=0$, the right
 side of~\eqref{eq:chain-values} involves a Laurent coefficient of
@@ -1856,6 +1868,10 @@ $\frac{11152201}{1263780}$ at $d=\frac15$.
 \end{remark*}
 
 \section{Jantzen layers at minimal-model charges and the top pole}\label{sec:mm-layers}
+
+We now specialize to minimal-model charges and look at the interior Kac
+weights, where the Jantzen filtration is known explicitly.  We use it to bound
+the pole order and to compute the top coefficient.
 
 Let \(p,p'\geq2\) be
 coprime, let \(b_\star^2=-p'/p\), and let \(\lambda=h_{r,s}(b_\star)\) with
@@ -1992,7 +2008,7 @@ Since \(\max(\ell^+_k,\ell^-_k)<\ell_{k+1}\) (see the table before
 Figure~\ref{fig:braided}), \(j_N(\lambda)=k\) and
 \(J^{k+1}_N(c_\star,\lambda)=0\); and \(\ell^+_k\neq\ell^-_k\).
 
-Fix \(N'\) with \(\ell_k\leq N'\leq N\).  By
+We fix \(N'\) with \(\ell_k\leq N'\leq N\).  By
 Theorem~\ref{thm:jantzen-smith}, \(k\) is the largest local Smith exponent
 of \(G_{N'}(c_\star,\lambda+x)\), and
 \(J^k_{N'}(c_\star,\lambda)=(W^+_k)_{N'}+(W^-_k)_{N'}\).  For each sign with
@@ -2061,15 +2077,15 @@ where, by Definition~\ref{def:generic-residue},
 \subsection{Coefficients on the diagonal}\label{sec:diagonal}
 
 Theorem~\ref{thm:top-layer} identifies the values
-$c^{(L)}_{\lambda\to\mu,0}(b_\star)$ for the nodes $\mu$ of layer $L$.  This
-subsection computes, for any two nodes $a,\mu$ of the diagram, all values
-$c^{(k)}_{a\to\mu,j}(b_\star)$ with $k+j$ equal to the layer distance
-(Theorem~\ref{thm:diagonal}); at $a=\lambda$ they are the top coefficient times
+$c^{(L)}_{\lambda\to\mu,0}(b_\star)$ for the nodes $\mu$ of layer $L$.  We now
+compute, for any two nodes $\nu,\mu$ of the diagram, all values
+$c^{(k)}_{\nu\to\mu,j}(b_\star)$ with $k+j$ equal to the layer distance
+(Theorem~\ref{thm:diagonal}); at $\nu=\lambda$ they are the top coefficient times
 a power of a momentum ratio times a universal rational number
 (Corollary~\ref{cor:diagonal-lambda}).  Beyond the diagonal the values vanish:
-for nodes $a,\mu$ at layer distance $D$, each chain term of
-$c^{(k)}_{a\to\mu,j}$ is of order $t^{k+j-D}$ (Lemma~\ref{lem:node-leading}(i)
-below), so $c^{(k)}_{a\to\mu,j}(b_\star)=0$ for $k+j>D$.  On the diagonal the
+for nodes $\nu,\mu$ at layer distance $D$, each chain term of
+$c^{(k)}_{\nu\to\mu,j}$ is of order $t^{k+j-D}$ (Lemma~\ref{lem:node-leading}(i)
+below), so $c^{(k)}_{\nu\to\mu,j}(b_\star)=0$ for $k+j>D$.  On the diagonal the
 values come from the leading coefficients in $t$ of the residues $R_g$ and of
 the shifts $\delta_g$ alone; below it, for $k+j<D$, they can also depend on
 higher Taylor coefficients.  In~\eqref{eq:fixed-charge}, for the coefficient of
@@ -2078,14 +2094,18 @@ derivative order allowed by the layer bound, $j=L_\mu-k$, at the nodes $\mu$
 with $L_\mu\geq k$; their coefficients can still vanish (for instance
 $f_1(0,3)=0$ in Theorem~\ref{thm:diagonal}).
 Corollary~\ref{cor:chain-values} determines all values from data at $c_\star$;
-on the diagonal this subsection gives them in closed form.
+on the diagonal we give them in closed form.  Section~\ref{sec:sharpness}
+uses the top values and their ratios (Lemma~\ref{lem:node-leading} and
+Proposition~\ref{prop:top-ratios}) to find the order and the leading
+coefficient of $\mathcal N^\pm_k/\gamma^\pm_k$ at $d=0$
+(Proposition~\ref{prop:layer-coefficients}).
 
-Keep the setting of this section and put $N_0=2pp'$.  The \emph{nodes} are
+We keep the setting of this section and put $N_0=2pp'$.  The \emph{nodes} are
 $\lambda$, of layer $0$, and the weights $\mu^\pm_k=\lambda+\ell^\pm_k$ of
-Figure~\ref{fig:braided}, of layer $k\geq1$.  Write $L_\nu$ for the layer of a
-node $\nu$ and $D(a,\mu)=L_\mu-L_a$ for the \emph{layer distance} when
-$L_a<L_\mu$.  Chain functions from a node $a$ are those of
-Definition~\ref{def:chains} with $a$ in place of $\lambda$.  The computations
+Figure~\ref{fig:braided}, of layer $k\geq1$.  We write $L_\nu$ for the layer of a
+node $\nu$ and $D(\nu,\mu)=L_\mu-L_\nu$ for the \emph{layer distance} when
+$L_\nu<L_\mu$.  Chain functions from a node $\nu$ are those of
+Definition~\ref{def:chains} with $\nu$ in place of $\lambda$.  The computations
 of this subsection use the following data.
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item The \emph{signed momentum} $\tilde m_\nu$ of a node $\nu$:
@@ -2098,22 +2118,43 @@ of this subsection use the following data.
   so that $|\tilde m(\mu^\pm_k)|=n^\pm_k$ and $\nu=d_{\tilde m_\nu}$.
 \item The \emph{position} of a node: $\pi_\lambda=0$ and $\pi(\mu^\pm_k)=\pm k/2$.
 \item The \emph{parity} of a node, which is that of its layer, and the
-  \emph{centres} $\alpha=n_0/N_0$ (even layers) and
-  $\beta=(n_1-pp')/N_0$ (odd layers).  Then
-  $\tilde m_\nu=N_0(\alpha+\pi_\nu)$ for $L_\nu$ even and
-  $\tilde m_\nu=N_0(\beta+\pi_\nu)$ for $L_\nu$ odd.
+  \emph{centres} $\mathfrak c_{\mathrm e}=n_0/N_0$ (even layers) and
+  $\mathfrak c_{\mathrm o}=(n_1-pp')/N_0$ (odd layers).  Then
+  $\tilde m_\nu=N_0(\mathfrak c_{\mathrm e}+\pi_\nu)$ for $L_\nu$ even and
+  $\tilde m_\nu=N_0(\mathfrak c_{\mathrm o}+\pi_\nu)$ for $L_\nu$ odd.
 \item For a positive label $g=(u,v)$, the integers $x_g=p'u-pv$ and
   $y_g=p'u+pv$, so that $h_g(b_\star)=d_{x_g}$ and $h_g(b_\star)+\ell_g=d_{y_g}$;
   we say that $g$ \emph{leads to} $d_{y_g}$.
 \end{itemize}
+\begin{table}[t]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{0.30\textwidth}p{0.66\textwidth}@{}}
+\hline
+Symbol & Meaning\\
+\hline
+\(N_0=2pp'\); \(L_\nu\), \(D(\nu,\mu)\) & modulus of the momenta; layer of a node, layer distance\\
+\(\tilde m_\nu\), \(\pi_\nu\) & signed momentum and position of a node\\
+\(\mathfrak c_{\mathrm e}\), \(\mathfrak c_{\mathrm o}\), \(\mathfrak c_\nu\) & centres of the even and odd layers, centre for the parity of \(\nu\)\\
+\(x_g\), \(y_g\) & momenta of a label and of the weight it leads to\\
+\(\varsigma=b_\star/(2p'^2)\); \(h'_i\), \(h'_{\nu\theta}\) & slopes \(h'_g(b_\star)\) of the labels of a chain and of the label from \(\nu\) to \(\theta\)\\
+\(\mathfrak r_g\), \(\mathfrak r_\psi\), \(\hat{\mathfrak r}_\psi\) & leading coefficients of a residue and of a chain, normalized chain coefficient (Lemmas~\ref{lem:node-poles}, \ref{lem:diagonal-values})\\
+\(\operatorname{Top}(\nu\to\mu)\), \(\mathrm{FS}(\nu\to\mu)\) & top chain value, possible first steps of a chain\\
+\(\kappa\), \(f_j\) & normalized ratio of top coefficients and diagonal factors (Proposition~\ref{prop:top-ratios}, Lemma~\ref{lem:diagonal-values}, Theorem~\ref{thm:diagonal})\\
+\(m_0\), \(\epsilon\); \(\mu_k\), \(\pi_k\), \(\tilde m_k\), \(m_k\) & momentum of a boundary weight \(\lambda=d_{m_0}\), \(\epsilon=\pm1\) as \(p\) or \(p'\) divides \(m_0\); its nodes, their positions, signed and absolute momenta (Section~\ref{sec:boundary})\\
+\hline
+\end{tabular}
+\caption{Notation of Sections~\ref{sec:diagonal} and~\ref{sec:boundary}.}\label{tab:nodes}
+\end{table}
 The positions are the same in every minimal model, and $\tilde m_\nu/N_0$ is
 the position of $\nu$ plus a centre, which depends on the model.  The
 results below have the matching form: a top coefficient times a power of a
 ratio of signed momenta times a rational number that depends only on
-positions.  For nodes $x,y$ of the same
-parity, $\tilde m_x-\tilde m_y=N_0(\pi_x-\pi_y)$.  Since $|n_0|<n_1<pp'$, we have
-$|\alpha|,|\beta|<\frac12$, so $|\tilde m_\nu|=N_0\bigl(|\pi_\nu|+\operatorname{sgn}(\pi_\nu)\mathfrak c_\nu\bigr)$
-for $\nu\neq\lambda$, where $\mathfrak c_\nu\in\{\alpha,\beta\}$ is the centre for
+positions.  For nodes $\nu,\nu'$ of the same
+parity, $\tilde m_\nu-\tilde m_{\nu'}=N_0(\pi_\nu-\pi_{\nu'})$.  Since $|n_0|<n_1<pp'$, we have
+$|\mathfrak c_{\mathrm e}|,|\mathfrak c_{\mathrm o}|<\frac12$, so $|\tilde m_\nu|=N_0\bigl(|\pi_\nu|+\operatorname{sgn}(\pi_\nu)\mathfrak c_\nu\bigr)$
+for $\nu\neq\lambda$, where $\mathfrak c_\nu\in\{\mathfrak c_{\mathrm e},\mathfrak c_{\mathrm o}\}$ is the centre for
 the parity of $\nu$.
 
 The diagonal values take this form because only leading coefficients in $t$
@@ -2131,16 +2172,16 @@ factors are these differences, and the vanishing of the sums below the
 diagonal (Lemma~\ref{lem:node-leading}(i)) leaves only the terms of top
 degree in the positions (proof of Lemma~\ref{lem:diagonal-values}).
 
-The argument runs in four steps.  Lemma~\ref{lem:node-labels} shows that the
+We argue in four steps.  In Lemma~\ref{lem:node-labels} we show that the
 chains between nodes are the sequences of nodes in which each step advances
-by a positive odd number of layers.  Lemma~\ref{lem:node-leading} keeps only the leading
+by a positive odd number of layers.  In Lemma~\ref{lem:node-leading} we keep only the leading
 coefficient of each chain; the vanishing below the diagonal becomes a
 Vandermonde system in the slopes of the first steps, whose solution gives the
 sum over the chains with a given first step as the top chain value divided by
 a product of slope differences.  Proposition~\ref{prop:top-ratios} relates the
 top values along a chain.
-Finally Lemma~\ref{lem:diagonal-values} and Theorem~\ref{thm:diagonal} turn the
-cutting identity of Lemma~\ref{lem:cutting} into a recursion for the
+Finally, in Lemma~\ref{lem:diagonal-values} and Theorem~\ref{thm:diagonal}, we
+turn the cutting identity of Lemma~\ref{lem:cutting} into a recursion for the
 normalized diagonal values \(f_j\) and solve it.
 
 \begin{lemma}[Labels between nodes]\label{lem:node-labels}
@@ -2153,9 +2194,9 @@ $\nu'$, namely
 $g=\bigl(\epsilon(\tilde m_{\nu'}+\tilde m_\nu)/(2p'),\ \epsilon(\tilde m_{\nu'}-\tilde m_\nu)/(2p)\bigr)$
 with $\epsilon=\operatorname{sgn}\tilde m_{\nu'}$, and $x_gy_g=\tilde m_\nu \tilde m_{\nu'}$.
 \item[(iii)] Every positive label whose weight is a node leads to a node of
-larger layer and of the other parity.  So the chains from a node $a$ to a node
-$\mu$ are the sequences of nodes $a=x_0,x_1,\dots,x_{n+1}=\mu$ in which every
-step $L_{x_{i+1}}-L_{x_i}$ is odd and positive.
+larger layer and of the other parity.  So the chains from a node $\nu$ to a node
+$\mu$ are the sequences of nodes $\nu=\nu_0,\nu_1,\dots,\nu_{n+1}=\mu$ in which every
+step $L_{\nu_{i+1}}-L_{\nu_i}$ is odd and positive.
 \end{enumerate}
 \end{lemma}
 
@@ -2164,7 +2205,7 @@ step $L_{x_{i+1}}-L_{x_i}$ is odd and positive.
 $h'_{u,v}(b)=\frac12((1-u^2)b-(1-v^2)b^{-3})$, and
 $b_\star^{-3}=b_\star p^2/p'^2$; also $p'^2u^2-p^2v^2=x_gy_g$.
 
-The other two parts use the congruences
+In the other two parts we use the congruences
 \[
  \tilde m_\nu\equiv n_0\ (L_\nu\text{ even}),\qquad \tilde m_\nu\equiv n_1\ (L_\nu\text{ odd})
  \pmod{N_0},\qquad N_0=2pp',
@@ -2208,7 +2249,7 @@ distance are joined by a label.
 
 \begin{lemma}[Pole orders]\label{lem:node-poles}
 For the label $g$ of Lemma~\ref{lem:node-labels}(ii),
-$R_g=\rho_g\,t^{1-D(\nu,\nu')}+O(t^{2-D(\nu,\nu')})$ with $\rho_g\neq0$ in $K_\star$.
+$R_g=\mathfrak r_g\,t^{1-D(\nu,\nu')}+O(t^{2-D(\nu,\nu')})$ with $\mathfrak r_g\neq0$ in $K_\star$.
 \end{lemma}
 
 \begin{proof}
@@ -2216,13 +2257,13 @@ We have $R_g={\mathcal A}_g{\mathcal N}_g$ with $g=(u,v)$.  The factors of
 ${\mathcal N}_g(b_\star,d)$ are linear in $d$ with coefficient $-1$
 (Definition~\ref{def:generic-residue}), so ${\mathcal N}_g(b_\star,d)\neq0$, and
 the pole of $R_g$ is that of ${\mathcal A}_g$.  We count the factors
-$(ab+eb^{-1})^{-1}$ of ${\mathcal A}_g$ that are singular at $b_\star$.
+$(mb+nb^{-1})^{-1}$ of ${\mathcal A}_g$ that are singular at $b_\star$.
 
-\emph{Which factors.}  Since $b_\star^2=-p'/p$, $ab+eb^{-1}$ vanishes at
-$b_\star$ exactly when $(a,e)=i(p,p')$ with an integer $i\neq0$, and then it has
+\emph{Which factors.}  Since $b_\star^2=-p'/p$, $mb+nb^{-1}$ vanishes at
+$b_\star$ exactly when $(m,n)=i(p,p')$ with an integer $i\neq0$, and then it has
 a simple zero, its $b$-derivative being $2ip$.  So the order of the pole is the
 number of $i\neq0$ with $i(p,p')\in[1-u,u]\times[1-v,v]$.  The excluded factor
-$(a,e)=(u,v)$ is not among them, because $x_g=p'u-pv\neq0$.
+$(m,n)=(u,v)$ is not among them, because $x_g=p'u-pv\neq0$.
 
 \emph{How many.}  From $2p'u=y_g+x_g$ and $2pv=y_g-x_g$,
 \[
@@ -2234,201 +2275,201 @@ $i=-i'$ with $i'\geq1$ it is $i'p\leq u-1$ and $i'p'\leq v-1$, that is $i'<X$.
 
 \emph{The size of $X$.}  Put $D=D(\nu,\nu')$.  The formula
 $|\tilde m_\nu|=N_0(|\pi_\nu|\pm\mathfrak c_\nu)$ for $\nu\neq\lambda$, with
-$|\pi_\nu|=L_\nu/2$, and $|\tilde m_\lambda|=N_0|\alpha|$ give
-$X=\frac D2+e$ with $|e|\leq|\alpha|+|\beta|$.  Since $|n_0|<n_1<pp'$,
+$|\pi_\nu|=L_\nu/2$, and $|\tilde m_\lambda|=N_0|\mathfrak c_{\mathrm e}|$ give
+$|X-\frac D2|\leq|\mathfrak c_{\mathrm e}|+|\mathfrak c_{\mathrm o}|$.  Since $|n_0|<n_1<pp'$,
 \[
- |\alpha|+|\beta|=\frac{|n_0|+pp'-n_1}{N_0}<\frac{pp'}{N_0}=\frac12 .
+ |\mathfrak c_{\mathrm e}|+|\mathfrak c_{\mathrm o}|=\frac{|n_0|+pp'-n_1}{N_0}<\frac{pp'}{N_0}=\frac12 .
 \]
 As $D$ is odd, $X$ lies strictly between the integers $\frac{D-1}2$ and
 $\frac{D+1}2$.  Both counts equal $\frac{D-1}2$, and ${\mathcal A}_g$ has a pole of
 order exactly $D-1$.
 \end{proof}
 
-For a chain $\psi=(x_0,\dots,x_{n+1})$ from $a$ to $\mu$, with $g_i$ the label
-from $x_i$ to $x_{i+1}$, put $\varsigma=b_\star/(2p'^2)$ and
+For a chain $\psi=(\nu_0,\dots,\nu_{n+1})$ from $\nu$ to $\mu$, with $g_i$ the label
+from $\nu_i$ to $\nu_{i+1}$, put $\varsigma=b_\star/(2p'^2)$ and
 \[
- h'_i=h'_{g_i}(b_\star)=\varsigma(p'^2-p^2-\tilde m_{x_i}\tilde m_{x_{i+1}}),\qquad
- \rho_\psi=\frac{\prod_{i=0}^n\rho_{g_i}}{\prod_{i=1}^n(h'_{i-1}-h'_i)}
+ h'_i=h'_{g_i}(b_\star)=\varsigma(p'^2-p^2-\tilde m_{\nu_i}\tilde m_{\nu_{i+1}}),\qquad
+ \mathfrak r_\psi=\frac{\prod_{i=0}^n\mathfrak r_{g_i}}{\prod_{i=1}^n(h'_{i-1}-h'_i)}
 \]
-(Lemma~\ref{lem:node-labels}(i),(ii)); $\rho_\psi$ is the leading coefficient
+(Lemma~\ref{lem:node-labels}(i),(ii)); $\mathfrak r_\psi$ is the leading coefficient
 of $P^{(1)}_\psi$ in $t$ (Lemma~\ref{lem:node-leading}(i)), and
-$\rho_\psi=\rho_{g_0}$ for a one-label chain.  Here $h'_{i-1}-h'_i=\varsigma \tilde m_{x_i}(\tilde m_{x_{i+1}}-\tilde m_{x_{i-1}})\neq0$, since
-$x_{i-1},x_{i+1}$ have the same parity and different layers.  Put
-$\operatorname{Top}(a\to\mu)=c^{(D)}_{a\to\mu,0}(b_\star)$ with $D=D(a,\mu)$,
-and let $\mathrm{FS}(a\to\mu)$ be the set of nodes $\theta$ with $L_\theta-L_a$
-odd and either $L_\theta<L_\mu$ or $\theta=\mu$, the possible first steps.
+$\mathfrak r_\psi=\mathfrak r_{g_0}$ for a one-label chain.  Here $h'_{i-1}-h'_i=\varsigma \tilde m_{\nu_i}(\tilde m_{\nu_{i+1}}-\tilde m_{\nu_{i-1}})\neq0$, since
+$\nu_{i-1},\nu_{i+1}$ have the same parity and different layers.  Put
+$\operatorname{Top}(\nu\to\mu)=c^{(D)}_{\nu\to\mu,0}(b_\star)$ with $D=D(\nu,\mu)$,
+and let $\mathrm{FS}(\nu\to\mu)$ be the set of nodes $\theta$ with $L_\theta-L_\nu$
+odd and positive and either $L_\theta<L_\mu$ or $\theta=\mu$, the possible first steps.
 
 \begin{lemma}[Leading terms and first steps]\label{lem:node-leading}
 \begin{enumerate}
 \item[(i)]
 \[
- P^{(k)}_\psi\,\delta_{g_n}^j/j!=\rho_\psi\,(h'_0)^{k-1}(h'_n)^j\,t^{k+j-D}/j!
+ P^{(k)}_\psi\,\delta_{g_n}^j/j!=\mathfrak r_\psi\,(h'_0)^{k-1}(h'_n)^j\,t^{k+j-D}/j!
  +O(t^{k+j-D+1}).
 \]
-Hence $\sum_\psi \rho_\psi (h'_0)^{k-1}(h'_n)^j=0$ for
+Hence $\sum_\psi \mathfrak r_\psi (h'_0)^{k-1}(h'_n)^j=0$ for
 $k\geq1$, $j\geq0$, $k+j<D$, and
-$c^{(k)}_{a\to\mu,j}(b_\star)=\frac1{j!}\sum_\psi \rho_\psi (h'_0)^{k-1}(h'_n)^j$ for
-$k+j=D$, the sums over the chains from $a$ to $\mu$.
-\item[(ii)] $\mathrm{FS}(a\to\mu)$ has $D$ elements, the numbers
-$h'_{a\theta}=\varsigma(p'^2-p^2-\tilde m_a\tilde m_\theta)$ ($\theta\in\mathrm{FS}(a\to\mu)$) are distinct,
+$c^{(k)}_{\nu\to\mu,j}(b_\star)=\frac1{j!}\sum_\psi \mathfrak r_\psi (h'_0)^{k-1}(h'_n)^j$ for
+$k+j=D$, the sums over the chains from $\nu$ to $\mu$.
+\item[(ii)] $\mathrm{FS}(\nu\to\mu)$ has $D$ elements, the numbers
+$h'_{\nu\theta}=\varsigma(p'^2-p^2-\tilde m_\nu\tilde m_\theta)$ ($\theta\in\mathrm{FS}(\nu\to\mu)$) are distinct,
 and
 \[
- F(\theta):=\sum_{\psi:\,x_1=\theta}\rho_\psi
- =\frac{\operatorname{Top}(a\to\mu)}
- {\prod_{\theta'\in\mathrm{FS}(a\to\mu)\setminus\{\theta\}}(h'_{a\theta}-h'_{a\theta'})}.
+ F(\theta):=\sum_{\psi:\,\nu_1=\theta}\mathfrak r_\psi
+ =\frac{\operatorname{Top}(\nu\to\mu)}
+ {\prod_{\theta'\in\mathrm{FS}(\nu\to\mu)\setminus\{\theta\}}(h'_{\nu\theta}-h'_{\nu\theta'})}.
 \]
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
 (i) $\delta_g=h'_g(b_\star)t+O(t^2)$; by Lemma~\ref{lem:node-poles} the residues
-give $t^{-\sum_i(D_i-1)}=t^{n+1-D}$ with $D_i=D(x_i,x_{i+1})$, and
+give $t^{-\sum_i(D_i-1)}=t^{n+1-D}$ with $D_i=D(\nu_i,\nu_{i+1})$, and
 the links give $t^{-n}$.  The vanishing is the regularity of
-$c^{(k)}_{a\to\mu,j}$ (Lemma~\ref{lem:chain-regular}).  (ii) The odd layers
-between $a$ and $\mu$ give $2\lfloor D/2\rfloor$ nodes, and $\mu$ is added when
-$D$ is odd; the $\tilde m_\theta$ are distinct and $\tilde m_a\neq0$.  By
-Lemma~\ref{lem:node-labels}(iii) every chain has $x_1\in\mathrm{FS}(a\to\mu)$,
-and $h'_0=h'_{ax_1}$.  Part (i) with $(k,j)=(m+1,0)$ gives
-$\sum_\theta F(\theta)(h'_{a\theta})^m=0$ for $m\leq D-2$ and
-$=\operatorname{Top}(a\to\mu)$ for $m=D-1$; this Vandermonde system has the
+$c^{(k)}_{\nu\to\mu,j}$ (Lemma~\ref{lem:chain-regular}).  (ii) The odd layers
+between $\nu$ and $\mu$ give $2\lfloor D/2\rfloor$ nodes, and $\mu$ is added when
+$D$ is odd; the $\tilde m_\theta$ are distinct and $\tilde m_\nu\neq0$.  By
+Lemma~\ref{lem:node-labels}(iii) every chain has $\nu_1\in\mathrm{FS}(\nu\to\mu)$,
+and $h'_0=h'_{\nu \nu_1}$.  Part (i) with $(k,j)=(m+1,0)$ gives
+$\sum_\theta F(\theta)(h'_{\nu\theta})^m=0$ for $m\leq D-2$ and
+$=\operatorname{Top}(\nu\to\mu)$ for $m=D-1$; this Vandermonde system has the
 stated solution, by Lagrange interpolation.
 \end{proof}
 
 \begin{proposition}[Ratios of top coefficients]\label{prop:top-ratios}
-Every $\operatorname{Top}(x\to y)$ is nonzero in $K_\star$.  For
-$\theta\in\mathrm{FS}(a\to\mu)$, $\theta\neq\mu$,
+Every $\operatorname{Top}(\nu\to\mu)$ is nonzero in $K_\star$.  For
+$\theta\in\mathrm{FS}(\nu\to\mu)$, $\theta\neq\mu$,
 \[
- \operatorname{Top}(a\to\theta)\operatorname{Top}(\theta\to\mu)
- =\Bigl(\frac{\tilde m_\theta}{\tilde m_a}\Bigr)^{D(\theta,\mu)}
- \kappa(a,\theta,\mu)\operatorname{Top}(a\to\mu),
+ \operatorname{Top}(\nu\to\theta)\operatorname{Top}(\theta\to\mu)
+ =\Bigl(\frac{\tilde m_\theta}{\tilde m_\nu}\Bigr)^{D(\theta,\mu)}
+ \kappa(\nu,\theta,\mu)\operatorname{Top}(\nu\to\mu),
 \]
 with the rational number
-$\kappa(a,\theta,\mu)=\prod_{x\in\mathrm{FS}(\theta\to\mu)}(\pi_x-\pi_a)\big/
-\prod_{x\in\mathrm{FS}(a\to\mu)\setminus\mathrm{FS}(a\to\theta)}(\pi_x-\pi_\theta)$.
-For a node $\nu$ with $L_\nu-L_a$ even and $L_a<L_\nu<L_\mu$, the same identity
-holds with $\nu$ in place of $\theta$ and a rational number $\kappa(a,\nu,\mu)$
+$\kappa(\nu,\theta,\mu)=\prod_{\theta'\in\mathrm{FS}(\theta\to\mu)}(\pi_{\theta'}-\pi_\nu)\big/
+\prod_{\theta'\in\mathrm{FS}(\nu\to\mu)\setminus\mathrm{FS}(\nu\to\theta)}(\pi_{\theta'}-\pi_\theta)$.
+For a node $\xi$ with $L_\xi-L_\nu$ even and $L_\nu<L_\xi<L_\mu$, the same identity
+holds with $\xi$ in place of $\theta$ and a rational number $\kappa(\nu,\xi,\mu)$
 that depends only on the positions of the nodes.
 \end{proposition}
 
 \begin{proof}
-A chain with $x_1=\theta\neq\mu$ is the label from $a$ to $\theta$ followed by
+A chain with $\nu_1=\theta\neq\mu$ is the label from $\nu$ to $\theta$ followed by
 a chain $\psi'$ from $\theta$ to $\mu$, and
-$\rho_\psi=\rho_{a\theta}\rho_{\psi'}/(h'_{a\theta}-h'_{\theta x_2})$, where
-$h'_{a\theta}-h'_{\theta\theta'}=\varsigma \tilde m_\theta(\tilde m_{\theta'}-\tilde m_a)\neq0$.  Grouping
-by $x_2$, Lemma~\ref{lem:node-leading}(ii) from the base $\theta$ and partial
+$\mathfrak r_\psi=\mathfrak r_{\nu\theta}\mathfrak r_{\psi'}/(h'_{\nu\theta}-h'_{\theta \nu_2})$, where
+$h'_{\nu\theta}-h'_{\theta\theta'}=\varsigma \tilde m_\theta(\tilde m_{\theta'}-\tilde m_\nu)\neq0$.  Grouping
+by $\nu_2$, Lemma~\ref{lem:node-leading}(ii) from the base $\theta$ and partial
 fractions give
 \[
- F(\theta)=\rho_{a\theta}\sum_{\theta'\in\mathrm{FS}(\theta\to\mu)}
- \frac{\operatorname{Top}(\theta\to\mu)}{(h'_{a\theta}-h'_{\theta\theta'})
+ F(\theta)=\mathfrak r_{\nu\theta}\sum_{\theta'\in\mathrm{FS}(\theta\to\mu)}
+ \frac{\operatorname{Top}(\theta\to\mu)}{(h'_{\nu\theta}-h'_{\theta\theta'})
  \prod_{\theta''\neq\theta'}(h'_{\theta\theta'}-h'_{\theta\theta''})}
- =\frac{\rho_{a\theta}\operatorname{Top}(\theta\to\mu)}
- {\prod_{\theta'\in\mathrm{FS}(\theta\to\mu)}(h'_{a\theta}-h'_{\theta\theta'})}.
+ =\frac{\mathfrak r_{\nu\theta}\operatorname{Top}(\theta\to\mu)}
+ {\prod_{\theta'\in\mathrm{FS}(\theta\to\mu)}(h'_{\nu\theta}-h'_{\theta\theta'})}.
 \]
 Lemma~\ref{lem:node-leading}(ii) for the end $\theta$ and the one-label chain gives
-$\rho_{a\theta}=\operatorname{Top}(a\to\theta)/\prod_{\tilde\theta}(h'_{a\theta}-h'_{a\tilde\theta})$
-over $\tilde\theta\in\mathrm{FS}(a\to\theta)\setminus\{\theta\}$; so
-$\operatorname{Top}(x\to y)\neq0$ when $D(x,y)$ is odd.  Comparing with
+$\mathfrak r_{\nu\theta}=\operatorname{Top}(\nu\to\theta)/\prod_{\tilde\theta}(h'_{\nu\theta}-h'_{\nu\tilde\theta})$
+over $\tilde\theta\in\mathrm{FS}(\nu\to\theta)\setminus\{\theta\}$; so
+$\operatorname{Top}(\nu\to\mu)\neq0$ when $D(\nu,\mu)$ is odd.  Comparing with
 Lemma~\ref{lem:node-leading}(ii) for the end $\mu$, and using
-$\mathrm{FS}(a\to\theta)\subset\mathrm{FS}(a\to\mu)$,
-$h'_{a\theta}-h'_{a\tilde\theta}=\varsigma \tilde m_a(\tilde m_{\tilde\theta}-\tilde m_\theta)$ and
-$|\mathrm{FS}(\theta\to\mu)|=|\mathrm{FS}(a\to\mu)\setminus\mathrm{FS}(a\to\theta)|=D(\theta,\mu)$,
+$\mathrm{FS}(\nu\to\theta)\subset\mathrm{FS}(\nu\to\mu)$,
+$h'_{\nu\theta}-h'_{\nu\tilde\theta}=\varsigma \tilde m_\nu(\tilde m_{\tilde\theta}-\tilde m_\theta)$ and
+$|\mathrm{FS}(\theta\to\mu)|=|\mathrm{FS}(\nu\to\mu)\setminus\mathrm{FS}(\nu\to\theta)|=D(\theta,\mu)$,
 gives the identity; the differences are of momenta of the same parity, so the
-factors $N_0$ cancel.  For $D(x,y)$ even take $\theta$ of layer $L_x+1$: then
-$D(x,\theta)$ and $D(\theta,y)$ are odd, and the identity, whose left side is
-nonzero, gives $\operatorname{Top}(x\to y)\neq0$.  For $\nu$ at even distance
-from $a$ take $\theta$ of layer $L_a+1$; then $\nu\in\mathrm{FS}(\theta\to\mu)$,
-$\theta\in\mathrm{FS}(a\to\nu)$, and the three odd identities give the
-identity for $\nu$ with
-$\kappa(a,\nu,\mu)=\kappa(a,\theta,\mu)\kappa(\theta,\nu,\mu)/\kappa(a,\theta,\nu)$,
-because $D(\theta,\mu)-D(\theta,\nu)=D(\nu,\mu)$ makes the powers of the signed
-momenta combine to $(\tilde m_\nu/\tilde m_a)^{D(\nu,\mu)}$.
+factors $N_0$ cancel.  For $D(\nu,\mu)$ even take $\theta$ of layer $L_\nu+1$: then
+$D(\nu,\theta)$ and $D(\theta,\mu)$ are odd, and the identity, whose left side is
+nonzero, gives $\operatorname{Top}(\nu\to\mu)\neq0$.  For $\xi$ at even distance
+from $\nu$ take $\theta$ of layer $L_\nu+1$; then $\xi\in\mathrm{FS}(\theta\to\mu)$,
+$\theta\in\mathrm{FS}(\nu\to\xi)$, and the three odd identities give the
+identity for $\xi$ with
+$\kappa(\nu,\xi,\mu)=\kappa(\nu,\theta,\mu)\kappa(\theta,\xi,\mu)/\kappa(\nu,\theta,\xi)$,
+because $D(\theta,\mu)-D(\theta,\xi)=D(\xi,\mu)$ makes the powers of the signed
+momenta combine to $(\tilde m_\xi/\tilde m_\nu)^{D(\xi,\mu)}$.
 \end{proof}
 
 \begin{lemma}[Diagonal values]\label{lem:diagonal-values}
-Let $D=D(a,\mu)$.
+Let $D=D(\nu,\mu)$.
 \begin{enumerate}
 \item[(i)] For $k+j=D$ and $j\geq1$,
-$j\,c^{(k)}_{a\to\mu,j}(b_\star)=c^{(k+1)}_{a\to\mu,j-1}(b_\star)
--\sum_{L_\nu=L_a+k}\operatorname{Top}(a\to\nu)\,c^{(1)}_{\nu\to\mu,j-1}(b_\star)$.
+$j\,c^{(k)}_{\nu\to\mu,j}(b_\star)=c^{(k+1)}_{\nu\to\mu,j-1}(b_\star)
+-\sum_{L_\xi=L_\nu+k}\operatorname{Top}(\nu\to\xi)\,c^{(1)}_{\xi\to\mu,j-1}(b_\star)$.
 \item[(ii)] For $0\leq j\leq D-1$ the number
-$f_j(a,\mu)=j!\,(\tilde m_a/\tilde m_\mu)^j\,c^{(D-j)}_{a\to\mu,j}(b_\star)/\operatorname{Top}(a\to\mu)$
-is rational, depends only on $\pi_a$ and $\pi_\mu$ (not on $p,p',r,s$ or $d$),
+$f_j(\nu,\mu)=j!\,(\tilde m_\nu/\tilde m_\mu)^j\,c^{(D-j)}_{\nu\to\mu,j}(b_\star)/\operatorname{Top}(\nu\to\mu)$
+is rational, depends only on $\pi_\nu$ and $\pi_\mu$ (not on $p,p',r,s$ or $d$),
 and $f_0=1$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
 (i) is~\eqref{eq:cut-value}.  By Lemma~\ref{lem:node-leading}(i),
-$c^{(k)}_{a\to\nu,0}$ is $O(t^{k-D(a,\nu)})$ and $c^{(1)}_{\nu\to\mu,j-1}$ is
-$O(t^{j-D(\nu,\mu)})$; if $L_\nu<L_a+k$ the first vanishes at $b_\star$, and if
-$L_\nu>L_a+k$ the second does.
+$c^{(k)}_{\nu\to\xi,0}$ is $O(t^{k-D(\nu,\xi)})$ and $c^{(1)}_{\xi\to\mu,j-1}$ is
+$O(t^{j-D(\xi,\mu)})$; if $L_\xi<L_\nu+k$ the first vanishes at $b_\star$, and if
+$L_\xi>L_\nu+k$ the second does.
 
-(ii) We first write each $\rho_\psi$ as $\operatorname{Top}(a\to\mu)$ times
-a power of $\tilde m_a$ times a number that depends only on positions, and then
+(ii) We first write each $\mathfrak r_\psi$ as $\operatorname{Top}(\nu\to\mu)$ times
+a power of $\tilde m_\nu$ times a number that depends only on positions, and then
 use the vanishing sums of Lemma~\ref{lem:node-leading}(i).
 
 \emph{Step 1: the leading coefficients of the chains.}  Let
-$\psi=(x_0,\dots,x_{n+1})$ and $D_i=D(x_i,x_{i+1})$.  By the proof of
+$\psi=(\nu_0,\dots,\nu_{n+1})$ and $D_i=D(\nu_i,\nu_{i+1})$.  By the proof of
 Proposition~\ref{prop:top-ratios},
 \[
- \rho_{g_i}=\frac{\operatorname{Top}(x_i\to x_{i+1})}
- {\prod_{\tilde\theta}\varsigma\tilde m_{x_i}(\tilde m_{\tilde\theta}-\tilde m_{x_{i+1}})}
- \qquad\bigl(\tilde\theta\in\mathrm{FS}(x_i\to x_{i+1})\setminus\{x_{i+1}\}\bigr),
+ \mathfrak r_{g_i}=\frac{\operatorname{Top}(\nu_i\to \nu_{i+1})}
+ {\prod_{\tilde\theta}\varsigma\tilde m_{\nu_i}(\tilde m_{\tilde\theta}-\tilde m_{\nu_{i+1}})}
+ \qquad\bigl(\tilde\theta\in\mathrm{FS}(\nu_i\to \nu_{i+1})\setminus\{\nu_{i+1}\}\bigr),
 \]
 and by Proposition~\ref{prop:top-ratios}, applied inductively from the end,
 \[
- \prod_{i=0}^n\operatorname{Top}(x_i\to x_{i+1})=\operatorname{Top}(a\to\mu)
- \prod_{i=0}^{n-1}\Bigl(\frac{\tilde m_{x_{i+1}}}{\tilde m_{x_i}}\Bigr)^{D(x_{i+1},\mu)}
- \kappa(x_i,x_{i+1},\mu).
+ \prod_{i=0}^n\operatorname{Top}(\nu_i\to \nu_{i+1})=\operatorname{Top}(\nu\to\mu)
+ \prod_{i=0}^{n-1}\Bigl(\frac{\tilde m_{\nu_{i+1}}}{\tilde m_{\nu_i}}\Bigr)^{D(\nu_{i+1},\mu)}
+ \kappa(\nu_i,\nu_{i+1},\mu).
 \]
-Insert both into the definition of $\rho_\psi$ and count the powers of the
-signed momenta.  The power of $\tilde m_{x_i}$ is
-$D(x_i,\mu)-D(x_{i+1},\mu)-(D_i-1)-1=0$ for $1\leq i\leq n-1$, and
-$D_n-(D_n-1)-1=0$ for $x_n$, which has no outgoing factor; $\tilde m_a$ has
-the power $-D(x_1,\mu)-(D_0-1)=1-D$, also for a one-label chain.  The remaining
+We insert both into the definition of $\mathfrak r_\psi$ and count the powers of the
+signed momenta.  The power of $\tilde m_{\nu_i}$ is
+$D(\nu_i,\mu)-D(\nu_{i+1},\mu)-(D_i-1)-1=0$ for $1\leq i\leq n-1$, and
+$D_n-(D_n-1)-1=0$ for $\nu_n$, which has no outgoing factor; $\tilde m_\nu$ has
+the power $-D(\nu_1,\mu)-(D_0-1)=1-D$, also for a one-label chain.  The remaining
 factors are the ratios $\kappa$ and differences of momenta of the same
 parity, $\sum_i(D_i-1)+n=D-1$ of them in the denominator, each $N_0$ times a
 difference of positions.  So
 \[
- \rho_\psi=\operatorname{Top}(a\to\mu)\,(\varsigma N_0\tilde m_a)^{1-D}\,\hat\rho_\psi
+ \mathfrak r_\psi=\operatorname{Top}(\nu\to\mu)\,(\varsigma N_0\tilde m_\nu)^{1-D}\,\hat{\mathfrak r}_\psi
 \]
-with a rational number $\hat\rho_\psi$ determined by the positions of the
+with a rational number $\hat{\mathfrak r}_\psi$ determined by the positions of the
 nodes of $\psi$.
 
-\emph{Step 2: vanishing moments.}  Write $\tilde m_{x_1}=N_0(\mathfrak c_1+\pi_{x_1})$
-and $\tilde m_{x_n}=N_0(\mathfrak c_2+\pi_{x_n})$, with $\mathfrak c_1,\mathfrak c_2\in\{\alpha,\beta\}$
-fixed by the parities of $a$ and $\mu$.  By Lemma~\ref{lem:node-leading}(i),
+\emph{Step 2: vanishing moments.}  Write $\tilde m_{\nu_1}=N_0(\mathfrak c_1+\pi_{\nu_1})$
+and $\tilde m_{\nu_n}=N_0(\mathfrak c_2+\pi_{\nu_n})$, with $\mathfrak c_1,\mathfrak c_2\in\{\mathfrak c_{\mathrm e},\mathfrak c_{\mathrm o}\}$
+fixed by the parities of $\nu$ and $\mu$.  By Lemma~\ref{lem:node-leading}(i),
 \[
- \sum_\psi\hat\rho_\psi\,(p'^2-p^2-\tilde m_a\tilde m_{x_1})^{k-1}
- (p'^2-p^2-\tilde m_{x_n}\tilde m_\mu)^j=0\qquad(k+j<D).
+ \sum_\psi\hat{\mathfrak r}_\psi\,(p'^2-p^2-\tilde m_\nu\tilde m_{\nu_1})^{k-1}
+ (p'^2-p^2-\tilde m_{\nu_n}\tilde m_\mu)^j=0\qquad(k+j<D).
 \]
-The two factors are affine in $\pi_{x_1}$ and $\pi_{x_n}$, with the nonzero
-linear coefficients $-N_0\tilde m_a$ and $-N_0\tilde m_\mu$.  Taking
-$(k,j)=(e+1,e')$ for $e+e'=0,1,\dots,D-2$ in turn gives
+The two factors are affine in $\pi_{\nu_1}$ and $\pi_{\nu_n}$, with the nonzero
+linear coefficients $-N_0\tilde m_\nu$ and $-N_0\tilde m_\mu$.  Taking
+$(k,j)=(i+1,i')$ for $i+i'=0,1,\dots,D-2$ in turn gives
 \[
- \sum_\psi\hat\rho_\psi\,\pi_{x_1}^{e}\pi_{x_n}^{e'}=0\qquad(e+e'\leq D-2).
+ \sum_\psi\hat{\mathfrak r}_\psi\,\pi_{\nu_1}^{i}\pi_{\nu_n}^{i'}=0\qquad(i+i'\leq D-2).
 \]
 
 \emph{Step 3: the diagonal.}  For $k+j=D$, Lemma~\ref{lem:node-leading}(i)
-gives $c^{(k)}_{a\to\mu,j}(b_\star)$ as
-$\operatorname{Top}(a\to\mu)(N_0\tilde m_a)^{1-D}/j!$ times the first sum of Step~2,
+gives $c^{(k)}_{\nu\to\mu,j}(b_\star)$ as
+$\operatorname{Top}(\nu\to\mu)(N_0\tilde m_\nu)^{1-D}/j!$ times the first sum of Step~2,
 now taken with $k+j=D$.
 Expanding the two factors in the positions, Step~2 removes every term below
 the top degree, and
 \[
- f_j(a,\mu)=(-1)^{D-1}\sum_\psi\hat\rho_\psi\,\pi_{x_1}^{D-1-j}\pi_{x_n}^j .
+ f_j(\nu,\mu)=(-1)^{D-1}\sum_\psi\hat{\mathfrak r}_\psi\,\pi_{\nu_1}^{D-1-j}\pi_{\nu_n}^j .
 \]
-The chains from $a$ to $\mu$ are described by positions
+The chains from $\nu$ to $\mu$ are described by positions
 (Lemma~\ref{lem:node-labels}(iii)), so this is a rational number that depends
-only on $\pi_a$ and $\pi_\mu$.  Finally $f_0=1$ by the definition of
+only on $\pi_\nu$ and $\pi_\mu$.  Finally $f_0=1$ by the definition of
 $\operatorname{Top}$.
 \end{proof}
 
 \begin{theorem}[Coefficients on the diagonal]\label{thm:diagonal}
-For nodes $a,\mu$ with $D=D(a,\mu)\geq1$ and $0\leq j\leq D-1$,
+For nodes $\nu,\mu$ with $D=D(\nu,\mu)\geq1$ and $0\leq j\leq D-1$,
 \[
- c^{(D-j)}_{a\to\mu,j}(b_\star)=\frac{f_j(L_a,D)}{j!}
- \Bigl(\frac{\tilde m_\mu}{\tilde m_a}\Bigr)^{j}\operatorname{Top}(a\to\mu),
+ c^{(D-j)}_{\nu\to\mu,j}(b_\star)=\frac{f_j(L_\nu,D)}{j!}
+ \Bigl(\frac{\tilde m_\mu}{\tilde m_\nu}\Bigr)^{j}\operatorname{Top}(\nu\to\mu),
 \]
 where, with $n=\lfloor(D-1)/2\rfloor$,
 \[
@@ -2438,21 +2479,21 @@ where, with $n=\lfloor(D-1)/2\rfloor$,
 that is, $\sum_if_{2i}(l,D)x^i={}_2F_1(-n,-n-l;1-D-l;x)$.
 \end{theorem}
 
-The proof turns the cutting identity of
+To prove the theorem we turn the cutting identity of
 Lemma~\ref{lem:diagonal-values}(i) into a recursion for the numbers
 $f_j$~\eqref{eq:diagonal-rec}.  The numbers $f$ and $\kappa$ in it are the
 same in every minimal model, and after division by $N_0$ the model enters only
-through the two centres $\alpha$ and $\beta$, on which the recursion
+through the two centres $\mathfrak c_{\mathrm e}$ and $\mathfrak c_{\mathrm o}$, on which the recursion
 depends affinely.  Since the recursion holds in every model, and three models
-already give affinely independent pairs $(\alpha,\beta)$, it holds identically
-in $\alpha$ and $\beta$.  Comparing coefficients gives three identities; the
-proof takes the recursions that apply in each parity case and solves them by
-induction on the layer distance $D$.  The coefficients
+already give affinely independent pairs $(\mathfrak c_{\mathrm e},\mathfrak c_{\mathrm o})$, it holds identically
+in $\mathfrak c_{\mathrm e}$ and $\mathfrak c_{\mathrm o}$.  Comparing coefficients gives three identities; in each
+parity case we take the recursions that apply and solve them by induction on
+the layer distance $D$.  The coefficients
 $\kappa$ are ratios of products of differences of positions, and
 evaluating the two sums over them in the induction gives the binomial formula.
 The binomials come from the pairing of the nodes: the two nodes of a layer
 $m$ sit at the positions $\pm m/2$, so a pair contributes a difference of
-squares such as $\pi_a^2-m^2/4$, a product of two factors linear in the layer
+squares such as $\pi_\nu^2-m^2/4$, a product of two factors linear in the layer
 index, and a product of such factors over consecutive layers is a product of
 two Pochhammer symbols.  So successive coefficients have the ratio of two
 linear factors to two linear factors, which is what makes the series
@@ -2461,49 +2502,49 @@ is that of successive coefficients of the terminating
 ${}_2F_1(-n,-n-l;1-D-l;x)$, and $f_0=1$.
 
 \begin{proof}
-\emph{The recursion.}  Divide Lemma~\ref{lem:diagonal-values}(i) by
-$\operatorname{Top}(a\to\mu)$ and use Proposition~\ref{prop:top-ratios}: with
-$k=D-j$ and $\nu$ running over the two nodes of layer $L_a+k$,
+\emph{The recursion.}  We divide Lemma~\ref{lem:diagonal-values}(i) by
+$\operatorname{Top}(\nu\to\mu)$ and use Proposition~\ref{prop:top-ratios}: with
+$k=D-j$ and $\xi$ running over the two nodes of layer $L_\nu+k$,
 \begin{equation}\label{eq:diagonal-rec}
- f_j(a,\mu)\tilde m_\mu=f_{j-1}(a,\mu)\tilde m_a
- -\sum_\nu\kappa(a,\nu,\mu)f_{j-1}(\nu,\mu)\tilde m_\nu .
+ f_j(\nu,\mu)\tilde m_\mu=f_{j-1}(\nu,\mu)\tilde m_\nu
+ -\sum_\xi\kappa(\nu,\xi,\mu)f_{j-1}(\xi,\mu)\tilde m_\xi .
 \end{equation}
 
 \emph{Separating the centres.}  The rational numbers $f$ and $\kappa$
 depend only on positions and are the same in every minimal model
 (Lemma~\ref{lem:diagonal-values}(ii), Proposition~\ref{prop:top-ratios}),
-while each $\tilde m_x/N_0$ is the position of $x$ plus the centre for its
-parity.  So, after division by $N_0$, the difference of the two sides
+while the signed momentum of a node, divided by $N_0$, is its position plus the
+centre for its parity.  So, after division by $N_0$, the difference of the two sides
 of~\eqref{eq:diagonal-rec} is an affine function of the centres
-$(\alpha,\beta)$ whose coefficients do not depend on the model.  It vanishes
+$(\mathfrak c_{\mathrm e},\mathfrak c_{\mathrm o})$ whose coefficients do not depend on the model.  It vanishes
 at the centres of every model.  For the interior weights $h_{1,1}$ of
 the models $(p,p')=(2,3),(2,5),(3,4)$ these are $(\frac1{12},-\frac1{12})$,
 $(\frac3{20},-\frac3{20})$ and $(\frac1{24},-\frac5{24})$, three affinely
 independent points, and an affine function of two variables that vanishes at
 three affinely independent points is zero.  So we may compare
 in~\eqref{eq:diagonal-rec} the coefficients of the centre $\mathfrak c_A$ for
-the parity of $a$, of the centre $\mathfrak c_B$ for the other parity, and the
-constant terms.  We say that a node is of type $A$ if it has the parity of $a$,
+the parity of $\nu$, of the centre $\mathfrak c_B$ for the other parity, and the
+constant terms.  We say that a node is of type $A$ if it has the parity of $\nu$,
 and of type $B$ otherwise.
 
 \emph{Induction.}  We argue by induction on $D$, for all bases at once; $D=1$
-is $f_0=1$.  Write $l=L_a$.
+is $f_0=1$.  Write $l=L_\nu$.
 
-\emph{$D$ odd, $j$ odd.}  Then $\mu$ is of type $B$ and the nodes $\nu$ ($k$
+\emph{$D$ odd, $j$ odd.}  Then $\mu$ is of type $B$ and the nodes $\xi$ ($k$
 even) of type $A$; the $\mathfrak c_B$-coefficient of~\eqref{eq:diagonal-rec} is
-$f_j(a,\mu)=0$.
+$f_j(\nu,\mu)=0$.
 
-\emph{$D$ even, $j$ odd.}  Now $\mu$ is of type $A$ and $\nu$ of type $B$;
-the $\mathfrak c_A$-coefficient gives $f_j(a,\mu)=f_{j-1}(a,\mu)$, and then the constant
+\emph{$D$ even, $j$ odd.}  Now $\mu$ is of type $A$ and $\xi$ of type $B$;
+the $\mathfrak c_A$-coefficient gives $f_j(\nu,\mu)=f_{j-1}(\nu,\mu)$, and then the constant
 term gives
-$f_j(a,\mu)(\pi_\mu-\pi_a)=-f_{j-1}(l+k,j)\sum_\theta\kappa(a,\theta,\mu)\pi_\theta$,
+$f_j(\nu,\mu)(\pi_\mu-\pi_\nu)=-f_{j-1}(l+k,j)\sum_\theta\kappa(\nu,\theta,\mu)\pi_\theta$,
 where $f_{j-1}(\theta,\mu)=f_{j-1}(l+k,j)$ by induction, as $D(\theta,\mu)=j<D$.
 
-\emph{$D$ odd, $j$ even, $j\geq2$.}  Now $\mu$ and $\nu$ are of type $B$, and the
+\emph{$D$ odd, $j$ even, $j\geq2$.}  Now $\mu$ and $\xi$ are of type $B$, and the
 $\mathfrak c_B$-coefficient of~\eqref{eq:diagonal-rec} is
-$f_j(a,\mu)=-f_{j-1}(l+k,j)\sum_\theta\kappa(a,\theta,\mu)$.
+$f_j(\nu,\mu)=-f_{j-1}(l+k,j)\sum_\theta\kappa(\nu,\theta,\mu)$.
 
-These determine every $f_j(a,\mu)$ from $f_0=1$ and the values at smaller $D$
+These determine every $f_j(\nu,\mu)$ from $f_0=1$ and the values at smaller $D$
 (for $D$ even and $j$ even, $f_j=f_{j+1}$).
 
 \emph{The two sums: the factors of $\kappa$.}  It remains to evaluate
@@ -2512,17 +2553,17 @@ $\theta$ runs over the two nodes $\theta_\epsilon$ ($\epsilon=\pm1$) of layer
 $l+k$, at the positions $\epsilon\upsilon$ with $\upsilon=\frac{l+k}2$.  By
 Proposition~\ref{prop:top-ratios},
 \[
- \kappa(a,\theta_\epsilon,\mu)=
- \frac{\prod_{x\in\mathrm{FS}(\theta_\epsilon\to\mu)}(\pi_x-\pi_a)}
- {\prod_{x\in\mathrm{FS}(a\to\mu)\setminus\mathrm{FS}(a\to\theta_\epsilon)}(\pi_x-\epsilon\upsilon)} .
+ \kappa(\nu,\theta_\epsilon,\mu)=
+ \frac{\prod_{\theta'\in\mathrm{FS}(\theta_\epsilon\to\mu)}(\pi_{\theta'}-\pi_\nu)}
+ {\prod_{\theta'\in\mathrm{FS}(\nu\to\mu)\setminus\mathrm{FS}(\nu\to\theta_\epsilon)}(\pi_{\theta'}-\epsilon\upsilon)} .
 \]
-The factors are the following.  Recall $|\pi_a|=\frac l2$, and that a layer $m$
+The factors are the following.  Recall $|\pi_\nu|=\frac l2$, and that a layer $m$
 has its two nodes at $\pm\frac m2$.
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item Numerator.  The nodes are of type $A$.  They form pairs over the layers
 $m=l+k+1+2i'$, $i'\geq0$, below $L_\mu$, and each pair contributes
 \[
- \Bigl(\frac m2-\pi_a\Bigr)\Bigl(-\frac m2-\pi_a\Bigr)=\pi_a^2-\frac{m^2}4
+ \Bigl(\frac m2-\pi_\nu\Bigr)\Bigl(-\frac m2-\pi_\nu\Bigr)=\pi_\nu^2-\frac{m^2}4
  =-\Bigl(\frac{k+1}2+i'\Bigr)\Bigl(l+\frac{k+1}2+i'\Bigr).
 \]
 The node $\mu$ is added when it is of type $A$, that is when $D$ is even.
@@ -2549,7 +2590,7 @@ denominator, and the products over the pairs are
 \]
 So
 \[
- \kappa(a,\theta_\epsilon,\mu)=
+ \kappa(\nu,\theta_\epsilon,\mu)=
  \frac{(-1)^i\frac{n!}{(n-i)!}\frac{(l+n)!}{(l+n-i)!}}
  {(-2\epsilon\upsilon)\,(-1)^{i-1}(i-1)!\,(l+k+1)_{i-1}\,(\pi_\mu-\epsilon\upsilon)} .
 \]
@@ -2567,12 +2608,12 @@ $f_{2i-1}(l+k,2i)=(-1)^{i-1}\binom{l+k+i-1}{i-1}/\binom{l+k+2i-1}{i-1}$
 There are $i$ pairs and the node $\mu$ in the numerator, and $i$ pairs in the
 denominator:
 \[
- \kappa(a,\theta_\epsilon,\mu)=
- \frac{(-1)^i\frac{n!}{(n-i)!}\frac{(l+n)!}{(l+n-i)!}\,(\pi_\mu-\pi_a)}
+ \kappa(\nu,\theta_\epsilon,\mu)=
+ \frac{(-1)^i\frac{n!}{(n-i)!}\frac{(l+n)!}{(l+n-i)!}\,(\pi_\mu-\pi_\nu)}
  {(-2\epsilon\upsilon)\,(-1)^i\,i!\,(l+k+1)_i}.
 \]
 Multiplying by $\pi_\theta=\epsilon\upsilon$ and summing over $\epsilon$ gives
-$\sum_\theta\kappa\,\pi_\theta=-\Xi(\pi_\mu-\pi_a)$, and with
+$\sum_\theta\kappa\,\pi_\theta=-\Xi(\pi_\mu-\pi_\nu)$, and with
 $f_{2i}(l+k,2i+1)=(-1)^i\binom{l+k+i}i/\binom{l+k+2i}i$ (induction),
 \[
  f_{2i+1}(l,2n+2)=f_{2i}(l+k,2i+1)\,\Xi=(-1)^i\binom ni\binom{l+n}i\Big/\binom{l+2n+1}i .
@@ -2637,11 +2678,11 @@ Lemma~\ref{lem:node-labels}(i),(ii) the slopes
 $h'_g(b_\star)=\varsigma(p'^2-p^2-\tilde m_\nu\tilde m_{\nu'})$ of the four labels are
 $0$, $60\varsigma$, $12\varsigma$ and $-72\varsigma$.  Every link has layer
 distance $1$, so by Lemma~\ref{lem:node-poles} every residue is regular at
-$b_\star$, and $\rho_g$ is the value ${\mathcal R}_{r,s}={\mathcal R}_{r,s}(b_\star,d)$
+$b_\star$, and $\mathfrak r_g$ is the value ${\mathcal R}_{r,s}={\mathcal R}_{r,s}(b_\star,d)$
 for $g=(r,s)$.  With the denominators $h'_0-h'_1$,
 \[
- \rho_{(0,1,5)}=\frac{{\mathcal R}_{1,1}{\mathcal R}_{1,4}}{-60\varsigma},\qquad
- \rho_{(0,2,5)}=\frac{{\mathcal R}_{1,2}{\mathcal R}_{3,1}}{84\varsigma}.
+ \mathfrak r_{(0,1,5)}=\frac{{\mathcal R}_{1,1}{\mathcal R}_{1,4}}{-60\varsigma},\qquad
+ \mathfrak r_{(0,2,5)}=\frac{{\mathcal R}_{1,2}{\mathcal R}_{3,1}}{84\varsigma}.
 \]
 Lemma~\ref{lem:node-leading}(i) with $(k,j)=(1,0)$ says that these two numbers
 add up to zero, which is the cancellation
@@ -2649,9 +2690,9 @@ ${\mathcal R}_{1,1}{\mathcal R}_{1,4}/5={\mathcal R}_{1,2}{\mathcal R}_{3,1}/7$
 of that example.  On the diagonal $k+j=2$ the same lemma weights each chain by
 its first slope for $(k,j)=(2,0)$ and by its last slope for $(k,j)=(1,1)$:
 \begin{align*}
- \operatorname{Top}(0\to5)&=12\varsigma\,\rho_{(0,2,5)}
+ \operatorname{Top}(0\to5)&=12\varsigma\,\mathfrak r_{(0,2,5)}
  =\frac{{\mathcal R}_{1,2}{\mathcal R}_{3,1}}7,\\
- c^{(1)}_{0\to5,1}(b_\star)&=60\varsigma\,\rho_{(0,1,5)}-72\varsigma\,\rho_{(0,2,5)}
+ c^{(1)}_{0\to5,1}(b_\star)&=60\varsigma\,\mathfrak r_{(0,1,5)}-72\varsigma\,\mathfrak r_{(0,2,5)}
  =-11\operatorname{Top}(0\to5).
 \end{align*}
 Corollary~\ref{cor:diagonal-lambda} gives the second value as
@@ -2673,32 +2714,33 @@ Theorems~\ref{thm:jantzen-smith} and~\ref{thm:top-layer} and
 Section~\ref{sec:diagonal} treat the interior weights, whose embedding diagram
 is braided.  We call a weight a \emph{boundary weight} if its momentum is
 divisible by exactly one of \(p\) and \(p'\).  Its embedding diagram is linear,
-with one submodule in each layer, and this subsection gives there the top chain values, the chain values on the diagonal, and the exact
-pole order for indeterminate \(d\) with its top coefficient
-(Theorem~\ref{thm:boundary}).
+with one submodule in each layer, and we determine there the top chain values, the chain
+values on the diagonal, and the exact pole order for indeterminate \(d\) with
+its top coefficient (Theorem~\ref{thm:boundary}).  The results of this
+subsection are not used later.
 
-Let $\lambda=d_{x_0}$, where $x_0$ is a positive multiple of exactly one of
-$p,p'$ and $x_0<pp'$.  Put $\epsilon=1$ if $p\mid x_0$ and $\epsilon=-1$ if
-$p'\mid x_0$, and for $k\geq0$
+Let $\lambda=d_{m_0}$, where $m_0$ is a positive multiple of exactly one of
+$p,p'$ and $m_0<pp'$.  Put $\epsilon=1$ if $p\mid m_0$ and $\epsilon=-1$ if
+$p'\mid m_0$, and for $k\geq0$
 \[
- \pi_k=(-1)^k\lceil k/2\rceil,\qquad \tilde m_k=x_0+\pi_kN_0,\qquad m_k=|\tilde m_k|,\qquad
+ \pi_k=(-1)^k\lceil k/2\rceil,\qquad \tilde m_k=m_0+\pi_kN_0,\qquad m_k=|\tilde m_k|,\qquad
  \mu_k=d_{m_k},
 \]
-so $m_0=x_0$, $m_1=N_0-x_0$, $m_2=N_0+x_0,\dots$ increase with $k$ and are the
-positive elements of $\pm x_0+N_0\mathbb Z$.  The $\mu_k$ are the nodes, $\mu_k$ of
+so $m_1=N_0-m_0$, $m_2=N_0+m_0$ and so on.  The $m_k$ increase with $k$ and are the
+positive elements of $\pm m_0+N_0\mathbb Z$.  The $\mu_k$ are the nodes, $\mu_k$ of
 layer $k$, and $\mu_0=\lambda$.  Every weight $d_x$ with exactly one of
-$p\mid x$, $p'\mid x$ is a node $\mu_i$ for exactly one such $x_0$, the element
+$p\mid x$, $p'\mid x$ is a node $\mu_i$ for exactly one such $m_0$, the element
 of $\pm x+N_0\mathbb Z$ of smallest absolute value (it is not $pp'$, which both
 divide); for instance $d_{10}=\frac{33}8$ at $(p,p')=(2,3)$ is $\mu_1$ for
-$x_0=2$.  For nodes $\mu_i,\mu_k$ with $i<k$ put
+$m_0=2$.  For nodes $\mu_i,\mu_k$ with $i<k$ put
 $D(\mu_i,\mu_k)=k-i$ and $\operatorname{Top}(\mu_i\to\mu_k)=
 c^{(k-i)}_{\mu_i\to\mu_k,0}(b_\star)$.
 
 \begin{lemma}[Labels at a boundary weight]\label{lem:boundary-labels}
 For $0\leq i<k$ there is exactly one positive label $g$ of weight $\mu_i$
 leading to $\mu_k$; it has $y_g=m_k$, $x_g=-\epsilon\operatorname{sgn}(\tilde m_k)\tilde m_i$ and
-$x_gy_g=-\epsilon\tilde m_i\tilde m_k$, and $R_g=\rho_g\,t^{1-(k-i)}+O(t^{2-(k-i)})$ with
-$\rho_g\neq0$ in $K_\star$.  Every positive label whose weight is a node $\mu_i$
+$x_gy_g=-\epsilon\tilde m_i\tilde m_k$, and $R_g=\mathfrak r_g\,t^{1-(k-i)}+O(t^{2-(k-i)})$ with
+$\mathfrak r_g\neq0$ in $K_\star$.  Every positive label whose weight is a node $\mu_i$
 leads to a node $\mu_k$ with $k>i$.
 \end{lemma}
 
@@ -2709,23 +2751,23 @@ ${\mathcal A}_g$ that vanish at $b_\star$ gives the pole order.
 
 \emph{Where a label leads.}  Let $g$ have weight $\mu_i$, so that
 $x_g=\pm\tilde m_i$.  Recall $y_g\equiv x_g\pmod{2p}$ and
-$y_g\equiv-x_g\pmod{2p'}$.  If $p\mid x_0$, then $p\mid x_g$ and
-$x_g\equiv-x_g\pmod{2p}$, so $y_g\equiv-x_g\pmod{N_0}$.  If $p'\mid x_0$, then
+$y_g\equiv-x_g\pmod{2p'}$.  If $p\mid m_0$, then $p\mid x_g$ and
+$x_g\equiv-x_g\pmod{2p}$, so $y_g\equiv-x_g\pmod{N_0}$.  If $p'\mid m_0$, then
 $x_g\equiv-x_g\pmod{2p'}$, so $y_g\equiv x_g\pmod{N_0}$.  In both cases
-$y_g\equiv-\epsilon x_g\pmod{N_0}$, so $y_g\in\pm x_0+N_0\mathbb Z$, and
+$y_g\equiv-\epsilon x_g\pmod{N_0}$, so $y_g\in\pm m_0+N_0\mathbb Z$, and
 $y_g>|x_g|=m_i$ makes $y_g=m_k$ with $k>i$.
 
 \emph{The label from $\mu_i$ to $\mu_k$.}  It has $y_g=m_k\equiv
-\operatorname{sgn}(\tilde m_k)x_0$, hence
-$x_g\equiv-\epsilon\operatorname{sgn}(\tilde m_k)x_0\pmod{N_0}$.  As
-$x_g=\pm\tilde m_i$ with $\tilde m_i\equiv x_0$ and $2x_0\not\equiv0\pmod{N_0}$, this
+\operatorname{sgn}(\tilde m_k)m_0$, hence
+$x_g\equiv-\epsilon\operatorname{sgn}(\tilde m_k)m_0\pmod{N_0}$.  As
+$x_g=\pm\tilde m_i$ with $\tilde m_i\equiv m_0$ and $2m_0\not\equiv0\pmod{N_0}$, this
 fixes the sign: $x_g=-\epsilon\operatorname{sgn}(\tilde m_k)\tilde m_i$.  Conversely, for
 these values
 $y_g\pm x_g=\operatorname{sgn}(\tilde m_k)(\tilde m_k\mp\epsilon \tilde m_i)$.  One of the
 two numbers is $\equiv0$ and the other is
-$\equiv2\operatorname{sgn}(\tilde m_k)x_0\pmod{N_0}$.  For $\epsilon=1$ the number
-$y_g+x_g$ is $\equiv0$, and $2x_0$ is divisible by $2p$; for $\epsilon=-1$ the
-number $y_g-x_g$ is $\equiv0$, and $2x_0$ is divisible by $2p'$.  So
+$\equiv2\operatorname{sgn}(\tilde m_k)m_0\pmod{N_0}$.  For $\epsilon=1$ the number
+$y_g+x_g$ is $\equiv0$, and $2m_0$ is divisible by $2p$; for $\epsilon=-1$ the
+number $y_g-x_g$ is $\equiv0$, and $2m_0$ is divisible by $2p'$.  So
 $u=(y_g+x_g)/(2p')$ and $v=(y_g-x_g)/(2p)$ are integers, and they are positive
 because $y_g>|x_g|$.
 
@@ -2734,7 +2776,7 @@ Lemma~\ref{lem:node-poles}, it is
 $\#\{i'\geq1:i'\leq X\}+\#\{i'\geq1:i'<X\}$ with $X=(m_k-m_i)/N_0$.  Put
 $D=k-i$.  If $D$ is even, then $X=\frac D2$ and the counts are $\frac D2$ and
 $\frac D2-1$.  If $D$ is odd, then $X=\frac{D-1}2+(m_{i+1}-m_i)/N_0$ with
-$m_{i+1}-m_i\in\{2x_0,N_0-2x_0\}$ strictly between $0$ and $N_0$, and both
+$m_{i+1}-m_i\in\{2m_0,N_0-2m_0\}$ strictly between $0$ and $N_0$, and both
 counts are $\frac{D-1}2$.  The sum is $D-1$ in both cases, and
 ${\mathcal N}_g(b_\star,d)\neq0$ as before.
 \end{proof}
@@ -2742,22 +2784,22 @@ ${\mathcal N}_g(b_\star,d)\neq0$ as before.
 With this lemma in place of Lemmas~\ref{lem:node-labels}(ii),(iii)
 and~\ref{lem:node-poles}, the proofs of Lemma~\ref{lem:node-leading},
 Proposition~\ref{prop:top-ratios} and Lemma~\ref{lem:diagonal-values} apply
-with the signed momenta $\tilde m(\mu_k)=\tilde m_k$ and $h'_{a\theta}=\varsigma(p'^2-p^2+\epsilon\tilde m_a\tilde m_\theta)$; now
-every node strictly between $a$ and $\mu$, and $\mu$ itself, is a first step,
-one per layer, and the signs $\epsilon$ cancel in $f_j(a,\mu)$, which depends
+with the signed momenta $\tilde m(\mu_k)=\tilde m_k$ and $h'_{\nu\theta}=\varsigma(p'^2-p^2+\epsilon\tilde m_\nu\tilde m_\theta)$; now
+every node strictly between $\nu$ and $\mu$, and $\mu$ itself, is a first step,
+one per layer, and the signs $\epsilon$ cancel in $f_j(\nu,\mu)$, which depends
 only on the positions $\pi$ of the nodes.
 
 \begin{theorem}[Boundary weights]\label{thm:boundary}
-Let $a=\mu_i$, $\mu=\mu_k$, $D=k-i\geq1$, and let $g$ be the label from $\mu_i$
+Let $\nu=\mu_i$, $\mu=\mu_k$, $D=k-i\geq1$, and let $g$ be the label from $\mu_i$
 to $\mu_k$.
 \begin{enumerate}
-\item[(i)] $\operatorname{Top}(a\to\mu)=\rho_g\prod_{i<n<k}(h'_{a\mu}-h'_{a\mu_n})
-=\rho_g(\epsilon\varsigma N_0\tilde m_i)^{D-1}\prod_{i<n<k}(\pi_k-\pi_n)$, which is
+\item[(i)] $\operatorname{Top}(\nu\to\mu)=\mathfrak r_g\prod_{i<n<k}(h'_{\nu\mu}-h'_{\nu\mu_n})
+=\mathfrak r_g(\epsilon\varsigma N_0\tilde m_i)^{D-1}\prod_{i<n<k}(\pi_k-\pi_n)$, which is
 nonzero in $K_\star$.
 \item[(ii)] For $0\leq j\leq D-1$,
 \[
- c^{(D-j)}_{a\to\mu,j}(b_\star)=\frac1{j!}\Bigl(\frac{\tilde m_k}{\tilde m_i}\Bigr)^{j}
- \prod_{m=1}^j\frac{\pi_i-\pi_{k-m}}{\pi_k-\pi_{k-m}}\,\operatorname{Top}(a\to\mu).
+ c^{(D-j)}_{\nu\to\mu,j}(b_\star)=\frac1{j!}\Bigl(\frac{\tilde m_k}{\tilde m_i}\Bigr)^{j}
+ \prod_{m=1}^j\frac{\pi_i-\pi_{k-m}}{\pi_k-\pi_{k-m}}\,\operatorname{Top}(\nu\to\mu).
 \]
 \item[(iii)] Put $\ell_m=\mu_{i+m}-\mu_i$ and let $\ell_D\leq N<\ell_{D+1}$.
 Then $A^\star_{\mu_i,k',N}=0$ for $k'>D$, and $A^\star_{\mu_i,D,N}$ is
@@ -2771,19 +2813,19 @@ $\operatorname{Top}(\mu_i\to\mu_{i+D})\,H_{N-\ell_D}(c_\star,\mu_{i+D},d)\neq0$.
 
 \begin{proof}
 (i) is Lemma~\ref{lem:node-leading}(ii) for the one-label chain, with
-$h'_{a\mu}-h'_{a\mu_n}=\epsilon\varsigma\tilde m_i(\tilde m_k-\tilde m_n)$.  (ii) The analogue
-of~\eqref{eq:diagonal-rec} has one node $\nu=\mu_{k-j}$ in the layer $L_a+D-j$:
-$f_j(a,\mu)\tilde m_k=f_{j-1}(a,\mu)\tilde m_i-\kappa(a,\nu,\mu)f_{j-1}(\nu,\mu)\tilde m_{k-j}$.
-Here $\tilde m_n/N_0=\alpha_0+\pi_n$ for all $n$, with $\alpha_0=x_0/N_0$, and
+$h'_{\nu\mu}-h'_{\nu\mu_n}=\epsilon\varsigma\tilde m_i(\tilde m_k-\tilde m_n)$.  (ii) The analogue
+of~\eqref{eq:diagonal-rec} has one node $\xi=\mu_{k-j}$ in the layer $L_\nu+D-j$:
+$f_j(\nu,\mu)\tilde m_k=f_{j-1}(\nu,\mu)\tilde m_i-\kappa(\nu,\xi,\mu)f_{j-1}(\xi,\mu)\tilde m_{k-j}$.
+Here $\tilde m_n/N_0=\mathfrak c+\pi_n$ for all $n$, with $\mathfrak c=m_0/N_0$, and
 $f$ and $\kappa$ depend only on positions.  As in the proof of
 Theorem~\ref{thm:diagonal}, the difference of the two sides, divided by $N_0$,
-is an affine function of $\alpha_0$ with coefficients that do not depend on the
-model; it vanishes at the two boundary weights $x_0=2,4$ of $(p,p')=(2,3)$
-($\alpha_0=\frac16,\frac13$), hence identically.  Its two coefficients give
-$f_j=f_{j-1}-\kappa f_{j-1}(\nu,\mu)$ and
-$f_j\pi_k=f_{j-1}\pi_i-\kappa f_{j-1}(\nu,\mu)\pi_{k-j}$.  Eliminating the
-last term, $f_j(a,\mu)(\pi_k-\pi_{k-j})=f_{j-1}(a,\mu)(\pi_i-\pi_{k-j})$, and
-induction from $f_0=1$ gives (ii).  (iii) Apply~\eqref{eq:fixed-charge} at the
+is an affine function of $\mathfrak c$ with coefficients that do not depend on the
+model; it vanishes at the two boundary weights $m_0=2,4$ of $(p,p')=(2,3)$
+($\mathfrak c=\frac16,\frac13$), hence identically.  Its two coefficients give
+$f_j=f_{j-1}-\kappa f_{j-1}(\xi,\mu)$ and
+$f_j\pi_k=f_{j-1}\pi_i-\kappa f_{j-1}(\xi,\mu)\pi_{k-j}$.  Eliminating the
+last term, $f_j(\nu,\mu)(\pi_k-\pi_{k-j})=f_{j-1}(\nu,\mu)(\pi_i-\pi_{k-j})$, and
+induction from $f_0=1$ gives (ii).  (iii) We apply~\eqref{eq:fixed-charge} at the
 weight $\mu_i$, which lies in $\operatorname{Kac}_N(b_\star)$ as the weight of the
 label to $\mu_{i+1}$.  By Lemma~\ref{lem:boundary-labels} the chains from
 $\mu_i$ end at nodes $\mu_{i+m}$, and
@@ -2813,7 +2855,7 @@ it; contracting with the torus form can only lower this order.
 Theorem~\ref{thm:boundary} shows that the block keeps the order $D$ over $K_\star$,
 and gives its top coefficient: at the level $N=\ell_D$ it is
 $\operatorname{Top}(\mu_i\to\mu_{i+D})$, the leading coefficient
-$\rho_g=\operatorname{lead}({\mathcal A}_g){\mathcal N}_g(b_\star,d)$ of the single
+$\mathfrak r_g=\operatorname{lead}({\mathcal A}_g){\mathcal N}_g(b_\star,d)$ of the single
 residue from $\mu_i$ to $\mu_{i+D}$ times a product of slope differences, and at
 larger $N$ it is this times $H_{N-\ell_D}(c_\star,\mu_{i+D},d)$.  For
 example at $c=0$ the weight $\lambda=d_2=\frac18$ has nodes at the levels
@@ -2836,19 +2878,18 @@ products
 \(M^\pm=N-\ell^\pm_k\geq1\), and Theorem~\ref{thm:top-layer} does not exclude
 that they cancel.
 
-To show that they do not, it suffices to find one value of \(d\) and one
+To show that they do not, we only have to find one value of \(d\) and one
 Taylor coefficient there at which the sum is nonzero.  At \(d=0\) both
 products vanish to order at least \(k+1\), and up to a nonzero factor the
 coefficient of \(d^{k+1}\) is a sum or difference of two sums, each of either
 sign, which we cannot show to be nonzero; so we work at other values of
 \(d\).
 
-Part~II proves the same sharpness for the sphere block by a shorter route
-(Theorems~\ref{thm:sharp-B} and~\ref{thm:sharp-H}).  There the four external
-weights can be chosen so that the three-point factor of the higher singular
-vector vanishes, which removes one of the two terms.  For \(\mathcal B_N\) the
-surviving shifted coefficient is then evaluated through a solution of a BPZ
-equation; for \(\Hsph_N\) its leading coefficient in an external momentum is a
+In Part~II we prove the same sharpness for the sphere block by a shorter route
+(Theorems~\ref{thm:sharp-B} and~\ref{thm:sharp-H}).  There we can choose the four
+external weights so that the three-point factor of the higher singular vector
+vanishes, which removes one of the two terms.  For \(\mathcal B_N\) we then
+evaluate the surviving shifted coefficient through a solution of a BPZ equation; for \(\Hsph_N\) its leading coefficient in an external momentum is a
 nonzero value of a Hermite polynomial.  The torus block has the single
 external weight \(d\), and one value of \(d\) would have to do both things.
 The values at which the shifted torus blocks are under control are the
@@ -2863,9 +2904,9 @@ larger order drops out of the lowest Taylor coefficient at
 is the torus analogue of the sphere argument.  For the other \(s\) neither
 term drops out, and the two terms have to be compared.
 
-The proof below uses the external weights \(d_1=h_{1,3}(b_\star)\) and
-\(d_2=h_{1,-3}(b_\star)\) instead, where the size of each shifted block at an
-odd prime \(\varpi\) dividing \(p'\) is known.  At these weights the generic
+In the proof below we use the external weights \(d_1=h_{1,3}(b_\star)\) and
+\(d_2=h_{1,-3}(b_\star)\) instead, where we know the size of each shifted block at
+an odd prime \(\varpi\) dividing \(p'\).  At these weights the generic
 recursion keeps only the labels \((u,1)\).  In this section and in
 Appendices~\ref{app:h13} and~\ref{app:case3} we write \(T=b^2\).  After its denominators are
 cleared, \(H_M\) becomes a polynomial in \(T\) and \(Y=\Delta T^2\) with
@@ -2877,11 +2918,11 @@ valuation of \(H_M(c_\star,\mu,d_1)\) and of \(H_M(c_\star,\mu,d_2)\) is minus t
 denominator, given by~\eqref{eq:h13-valuation}.  When the last sum in~\eqref{eq:h13-valuation}
 vanishes, this valuation is \(-v_\varpi(M!)-Mv_\varpi(p')\), which decreases strictly
 with \(M\).  The torus norms are products of linear forms in \(d\)
-(Definition~\ref{def:generic-residue}), so the valuations of their Taylor
+(Definition~\ref{def:generic-residue}), so we can count the valuations of their Taylor
 coefficients at \(d_1\), and through Proposition~\ref{prop:layer-coefficients}
-those of the Jantzen norms, can be counted factor by factor.
+those of the Jantzen norms, factor by factor.
 
-Proposition~\ref{prop:two-term-criteria} splits into three cases by \(s\).  In
+In Proposition~\ref{prop:two-term-criteria} we distinguish three cases by \(s\).  In
 Case~2, the main one, the count shows that
 \([(d-d_1)^k]\mathcal N^\pm_k/\gamma^\pm_k\) has the same valuation for both
 signs, and the last sum in~\eqref{eq:h13-valuation} vanishes.  Both products
@@ -2890,9 +2931,8 @@ there then have valuations differing by
 \(-v_\varpi(M^+!)+v_\varpi(M^-!)-(M^+-M^-)v_\varpi(p')\neq0\), and two rational numbers
 of different valuation cannot cancel.  Case~1 is simpler: the two torus norms
 vanish to different orders at \(d_1\).  In Case~3 the last sum
-in~\eqref{eq:h13-valuation} can make the two valuations equal.  The proof then
-compares the ratio of the two leading Taylor coefficients at \(d_1\) with the
-ratio at \(d_2\), using Proposition~\ref{prop:h13-nonvanishing}(iv) to control
+in~\eqref{eq:h13-valuation} can make the two valuations equal.  We then compare the ratio of the two leading Taylor coefficients at \(d_1\) with
+the ratio at \(d_2\), using Proposition~\ref{prop:h13-nonvanishing}(iv) to control
 how the ratio of shifted blocks changes with the level.
 
 In the Lee--Yang model, \((p,p')=(2,5)\), at
@@ -2916,6 +2956,20 @@ as~\eqref{eq:h13-valuation} gives with \(E=1\), so the sum
 \(\frac{481}{2975}\) is nonzero.  (Here \(\gamma^+_1=-\frac{84}{25}\),
 \(\gamma^-_1=\frac{4536}{625}\) and \(H_1(c,\Delta,d)=d(d-1)/(2\Delta)\).)
 
+That the norm ratios are units can be seen factor by factor.  The factors
+\(d-d_x\) of \(\mathcal N^+_1={\mathcal N}_{1,2}\) have \(x=|5\pm2l|\) with
+\(l=1,3\), that is \(x=7,3,11,1\), where \(x=3\) belongs to the weight \(0\)
+and \(x=1\) to \(d_1=-\frac15\).  Up to the same power of \(4pp'=40\), the
+first Taylor coefficient of \(\mathcal N^+_1\) at \(d_1\) is the product of
+\(1^2-x^2\) over \(x=7,3,11\), that is of \(-48,-8,-120\), and the one at \(0\),
+which enters through \(\gamma^+_1\), is the product of \(3^2-x^2\) over
+\(x=7,11,1\), that is of \(-40,-112,8\).  Each product has one factor divisible
+by \(5\), and only once: \(-120\), from \(l=3\), and \(-40\), from \(l=1\).
+For \(\mathcal N^-_1={\mathcal N}_{1,3}\) the index \(l=5\) adds \(x=15\) and
+\(x=5\), whose differences \(-224,-24\) and \(-216,-16\) are prime to \(5\).
+Case~2 below pairs the indices \(l\equiv\pm3\) with the indices
+\(l\equiv\pm1\) modulo \(\varpi\) in the same way in every model.
+
 \begin{proposition}[Layer coefficients at \(d=0\)]
 \label{prop:layer-coefficients}
 In the setting of Theorem~\ref{thm:top-layer}, let \(n^\pm_k\) be the
@@ -2927,199 +2981,87 @@ Coulomb momentum of \(\lambda+\ell^\pm_k\) (Section~\ref{sec:mm-layers}),
 \end{proposition}
 
 \begin{proof}
-We read off \(\mathcal N^\pm_k/\gamma^\pm_k\) from the generic recursion by letting
-\(b^2\), \(\Delta\) and \(d\) tend to \((b_\star^2,\lambda,0)\) at the same
-rate.  Along such a curve only the chains of labels whose poles collide at
-every step survive (Steps~1 and~2), and the limit is the lowest homogeneous
-part of \(H_N\), whose behaviour at large slope \(\zeta\) gives
-\([d^k](\mathcal N^\pm_k/\gamma^\pm_k)\) (Step~3).  Steps~4 and~5 list the colliding
-chains and evaluate the resulting moments.
+By Corollary~\ref{cor:diagonal-lambda} with \(j=0\),
+\(\mathcal N^\pm_k/\gamma^\pm_k=\operatorname{Top}(\lambda\to\mu^\pm_k)\).
+Section~\ref{sec:diagonal} expresses this value through leading coefficients
+of residues, and we expand those at \(d=0\).  We use \(T=b^2\) instead of
+\(b\): put \(T_\star=-p'/p\), let \(\mathfrak r_g\) be the coefficient of
+\((T-T_\star)^{1-D}\) in \(R_g\) for a label \(g\) between nodes at layer
+distance \(D\), and let dots denote \(d/dT\) at \(T_\star\).  By
+Lemma~\ref{lem:node-labels}(i),(ii) the label from a node \(\nu\) to a node
+\(\theta\) has
+\(4p'^2\dot h_{\nu\theta}=p'^2-p^2-\tilde m_\nu\tilde m_\theta\).
+Lemma~\ref{lem:node-leading}(ii) for a one-label chain holds in this
+coordinate, because there \(\mathfrak r_g\) is multiplied by \(D-1\) slope
+differences.
 
-Put \(T=b^2\), \(T_\star=-p'/p\), \(N_0=2pp'\); dots denote \(d/dT\) at
-\(T_\star\).  As in the proof of Lemma~\ref{lem:d-derivatives}, write
-\(\Lambda_{x,y}=xb+yb^{-1}\), which vanishes at \(T_\star\) iff
-\((x,y)\in\mathbb Z(p,p')\), and put \(\mathrm{Box}_g=[1-u,u]\times[1-v,v]\) for a label
-\(g=(u,v)\).
+\emph{One label.}  Let \(g=(u,v)\) be the label from a node \(\nu\) to a node
+\(\nu'\) at layer distance \(D=2n+1\), and put
+\(\vartheta_g=\partial_dR_g|_{d=0}\) at \(T=T_\star\).  By
+Lemma~\ref{lem:d-derivatives} and its proof,
+\(\vartheta_g=-(p'u-pv)/(2(p'-p))=-x_g/(2(p'-p))\).  We claim that
+\begin{equation}\tag{\(\ast\)}\label{eq:one-label}
+ \mathfrak r_g=\frac{(-1)^n\,\vartheta_g}{n!^2}
+ \Bigl(\frac{p'}{p(p'-p)}\Bigr)^{2n}d^{2n+1}+O(d^{2n+2}).
+\end{equation}
+By the proof of Lemma~\ref{lem:node-poles}, the points \(i(p,p')\) with
+\(i\neq0\) in the box \([1-u,u]\times[1-v,v]\) are those with
+\(1\leq|i|\leq n\), and they give the pole of order \(2n\) of
+\({\mathcal A}_g\).  By the proof of Lemma~\ref{lem:d-derivatives}, one factor
+of \({\mathcal N}_g\) is \(-d\), and among the others exactly those with the
+values \(\frac14\Lambda_{2ip,2ip'}\Lambda_{2-2ip,2-2ip'}\),
+\(1\leq|i|\leq n\), at \(d=0\) vanish at \((T,d)=(T_\star,0)\); their
+\(T\)-derivatives there are \(ip(p'-p)/p'\).  Let \(\mathcal K\) be the leading
+coefficient of \({\mathcal A}_g\) times the values of the remaining factors of
+\({\mathcal N}_g\) at \((T_\star,0)\).  Every factor of \({\mathcal N}_g\) is
+\(-d\) plus its value at \(d=0\).  So at \(T=T_\star\) the first \(2n+1\)
+factors are all equal to \(-d\), and
+\(\mathfrak r_g=-\mathcal K\,d^{2n+1}+O(d^{2n+2})\).  At \(d=0\), on the other
+hand, the zeros of the \(2n\) factors cancel the pole of \({\mathcal A}_g\), and
+\[
+ \vartheta_g=-\mathcal K\prod_{1\leq|i|\leq n}\frac{ip(p'-p)}{p'}
+ =-\mathcal K\,(-1)^n\,n!^2\Bigl(\frac{p(p'-p)}{p'}\Bigr)^{2n}.
+\]
+Eliminating \(\mathcal K\) gives~\eqref{eq:one-label}.
 
-\emph{Step 1: the multipliers along a blow-up.}  By the proof of
-Lemma~\ref{lem:d-derivatives}, the factors of \({\mathcal N}_g(b,d)\) vanishing
-at \((T,d)=(T_\star,0)\) are \(-d\) and the factors whose restrictions to
-\(d=0\) are \(\frac14\Lambda_{2jp,2jp'}\Lambda_{2-2jp,2-2jp'}\) with \(j\neq0\)
-and \((jp,jp')\in\mathrm{Box}_g\).  At \(d=0\) their \(T\)-derivatives are
-\(j\kappa_0\), where \(\kappa_0=p(p'-p)/p'\).  The pole of \({\mathcal A}_g\)
-has order at most their number minus one, with equality when
-\(\vartheta_g:=\partial_d{\mathcal R}_g|_{d=0}=-(p'u-pv)/(2(p'-p))\)
-(Lemma~\ref{lem:d-derivatives}) is nonzero.  So along the curve
+\emph{The case \(k=2j+1\).}  There is a label \(g\) from \(\lambda\) to
+\(\mu^\pm_k\), with \(x_g=\pm n_0\) and hence \(\vartheta_g=\pm\vartheta\).
+The other first steps \(\theta\) of chains from \(\lambda\) to \(\mu^\pm_k\)
+are the nodes of the odd layers below \(k\), so
+\(\pi_\theta-\pi_{\mu^\pm_k}\) takes the values \(\mp1,\mp2,\dots,\mp(k-1)\),
+and \(\dot h_{\lambda\mu^\pm_k}-\dot h_{\lambda\theta}
+=\frac{n_0N_0}{4p'^2}(\pi_\theta-\pi_{\mu^\pm_k})\).  Since
+\(\frac{n_0N_0}{4p'^2}\cdot\frac{p'}{p(p'-p)}=\frac{n_0}{2(p'-p)}=-\vartheta\),
+Lemma~\ref{lem:node-leading}(ii) and~\eqref{eq:one-label} with \(n=j\) give
 \[
- (T,\Delta,d)=(T_\star+\varepsilon,\ \lambda+\varepsilon\zeta,\ \varepsilon y)
- \qquad(\varepsilon\to0)
+ \operatorname{Top}(\lambda\to\mu^\pm_k)
+ =\mathfrak r_g\prod_\theta\bigl(\dot h_{\lambda\mu^\pm_k}-\dot h_{\lambda\theta}\bigr)
+ =\pm\vartheta\,\frac{(-1)^j}{j!^2}\,(2j)!\,\vartheta^{2j}\,d^k+O(d^{k+1}),
 \]
-with \(\zeta\) and \(y\) fixed,
-\[
- \frac{{\mathcal R}_g}{\varepsilon}\to\vartheta_g\,y\prod_j\Bigl(1-\frac{y}{j\kappa_0}\Bigr).
-\]
+and the coefficient is
+\(\pm(-1)^j\binom{2j}j\vartheta^k=\Theta_k(\pm\vartheta)^k\).
 
-\emph{Step 2: the limit along the curve.}  Expand \(H_N\) by
-Proposition~\ref{prop:generic-recursion} into chains \(g_1,\dots,g_n\) with
-denominators \(z_{i-1}-h_{g_i}\), where \(z_0=\Delta\) and
-\(z_i=h_{g_i}+\ell_{g_i}\).  For generic \(\zeta,y\), such a denominator is of
-order \(\varepsilon\) if \(h_{g_i}(T_\star)=z_{i-1}(T_\star)\), and a unit
-otherwise; consecutive slopes differ, as Step~4 shows.  Only the chains whose
-denominators are all of order \(\varepsilon\) contribute to the limit, and \(H_N\)
-tends to
+\emph{The case \(k=2j\).}  Put \(\theta=\mu^+_{k-1}\) and let \(g\) be the label
+from \(\theta\) to \(\mu^\pm_k\).  Its layer distance is \(1\), and
+\(x_g=\pm\tilde m_\theta\), so~\eqref{eq:one-label} with \(n=0\) gives
+\(\operatorname{Top}(\theta\to\mu^\pm_k)=\mathfrak r_g
+=\pm(\tilde m_\theta/n_0)\vartheta\,d+O(d^2)\).  In
+Proposition~\ref{prop:top-ratios} the only first step from \(\theta\) is
+\(\mu^\pm_k\), at the position \(\pm j\), and the only element of
+\(\mathrm{FS}(\lambda\to\mu^\pm_k)\) outside \(\mathrm{FS}(\lambda\to\theta)\) is
+\(\mu^-_{k-1}\), so \(\kappa(\lambda,\theta,\mu^\pm_k)=\mp j/(k-1)\) and
 \[
- \mathcal T_N(\zeta,y)=\sum_{\text{colliding chains}}\ \prod_i
- \frac{\vartheta_{g_i}\,y\prod_j(1-y/(j\kappa_0))}{\zeta_{i-1}-\dot h_{g_i}},
- \qquad \zeta_0=\zeta,\quad\zeta_i=\dot h_{g_i}.
+ \operatorname{Top}(\lambda\to\mu^\pm_k)
+ =\mp\frac{k-1}j\,\frac{n_0}{\tilde m_\theta}\,
+ \operatorname{Top}(\lambda\to\theta)\operatorname{Top}(\theta\to\mu^\pm_k)
+ =-\frac{k-1}j\,\Theta_{k-1}\vartheta^k\,d^k+O(d^{k+1})
 \]
+by the odd case.  The coefficient is
+\((-1)^j\frac{2j-1}j\binom{2j-2}{j-1}\vartheta^k
+=(-1)^j\binom{2j-1}{j-1}\vartheta^k=\Theta_k(\pm\vartheta)^k\).
 
-\emph{Step 3: reduction to a limit in \(\zeta\).}  We show
-\begin{equation*}
- [d^k]\frac{\mathcal N^\pm_k}{\gamma^\pm_k}
- =\lim_{\zeta\to\infty}\zeta^k[y^k]\mathcal T_{\ell^\pm_k}(\zeta,y),
-\end{equation*}
-by comparing two curves through the point \((T_\star,\lambda,0)\): the curve of
-Step~1 with large slope \(\zeta\), and the curve at fixed charge.  Let
-\(N=\ell^\pm_k\), so that \(j_N(\lambda)=k\).
-
-(a) \emph{The lowest homogeneous part.}  Use the coordinates
-\((a,e,y)=(T-T_\star,\Delta-\lambda,d)\), and let \(\Phi(a,e,y)\) be the
-quotient of the lowest homogeneous parts of the numerator and the denominator of
-\(H_N\).  The denominator is a product of powers of the factors
-\(\Delta-h_g(T)\).  Such a factor is a unit if \(h_g(T_\star)\neq\lambda\), and
-otherwise its lowest homogeneous part is \(e-\dot h_ga\).  So the denominator of
-\(\Phi\) is a nonzero constant times a product of linear forms \(e-\dot h_ga\).
-Along the curve of Step~1,
-\(H_N=\varepsilon^{\deg\Phi}(\Phi(1,\zeta,y)+O(\varepsilon))\).  By Step~2 the
-limit is \(\mathcal T_N(\zeta,y)\), which is not identically zero because its
-coefficient \(C_{\theta_0}\) in Step~5 is nonzero.  Hence \(\deg\Phi=0\) and
-\(\mathcal T_N(\zeta,y)=\Phi(1,\zeta,y)\).
-
-(b) \emph{Large slope.}  By homogeneity of degree \(0\),
-\(\Phi(1,\zeta,y)=\Phi(\zeta^{-1},1,\zeta^{-1}y)\).  Every form
-\(e-\dot h_ga\) equals \(1\) at \((a,e)=(0,1)\), so \(\Phi(\cdot,1,\cdot)\) is
-regular there, and
-\[
- [y^k]\mathcal T_N(\zeta,y)
- =\zeta^{-k}\bigl([y^k]\Phi(0,1,y)+O(\zeta^{-1})\bigr)\qquad(\zeta\to\infty).
-\]
-In particular \([y^k]\mathcal T_N=O(\zeta^{-k})\).
-
-(c) \emph{Fixed charge.}  At the points \((0,\varepsilon,\varepsilon y)\) the
-same expansion gives
-\(H_N(c_\star,\lambda+\varepsilon,\varepsilon y)\to\Phi(0,1,y)\) as
-\(\varepsilon\to0\).  Write
-\[
- H_N(c_\star,\lambda+x,d)=\sum_{i=1}^ka_i(d)x^{-i}+r(x,d)
-\]
-with \(r\) regular at \(x=0\) (Theorem~\ref{thm:jantzen-smith}).  Every \(a_i\)
-vanishes at \(d=0\) to order at least \(i\): if some \(a_i\) vanished to an order
-\(o_i<i\), the indices with the largest \(i-o_i\) would contribute
-\(\varepsilon^{-(i-o_i)}\sum_i[d^{o_i}]a_i\,y^{o_i}\) to
-\(H_N(c_\star,\lambda+\varepsilon,\varepsilon y)\), and this diverges, because
-distinct \(i\) with the same \(i-o_i\) give distinct powers of \(y\).  So the
-limit is \(r(0,0)+\sum_i([d^i]a_i)\,y^i\), and
-\([y^k]\Phi(0,1,y)=[d^k]a_k\).
-
-(d) \emph{The coefficient \(a_k\).}  By Theorem~\ref{thm:top-layer},
-\(a_k=\mathcal N^\pm_k/\gamma^\pm_k\) when \(\ell^\pm_k=\ell_k\), and otherwise
-\[
- a_k=\frac{\mathcal N^\pm_k}{\gamma^\pm_k}
- +\frac{\mathcal N^\mp_k}{\gamma^\mp_k}\,H_M(c_\star,\mu^\mp_k,d),\qquad
- M=\ell^\pm_k-\ell_k\geq1 .
-\]
-In the second case the extra term vanishes to order at least \(k+1\) at
-\(d=0\): its first factor is the \(a_k\) of the level \(\ell_k\), of order at
-least \(k\) by~(c), and \(H_M(c_\star,\mu^\mp_k,0)=0\) by
-Lemma~\ref{lem:d-derivatives}.  So
-\([d^k]a_k=[d^k](\mathcal N^\pm_k/\gamma^\pm_k)\) in both cases, and (b) and~(c)
-give the formula stated at the beginning of this step.
-
-\emph{Step 4: the colliding chains.}  By integrality of \(u,v\), the colliding
-chains from \(\lambda\) are the sequences \(n_0=x_0,x_1,\dots\) with
-\(|x_i|\) increasing and \(x_i\) alternately in \(n_1+N_0\mathbb Z\) and
-\(n_0+N_0\mathbb Z\), via
-\[
- g_i=\Bigl(\frac{\epsilon_i(x_{i-1}+x_i)}{2p'},\
-          \frac{\epsilon_i(x_i-x_{i-1})}{2p}\Bigr),
- \qquad \epsilon_i=\operatorname{sgn}x_i.
-\]
-Then
-\[
- \vartheta_{g_i}=-\frac{\epsilon_ix_{i-1}}{2(p'-p)},\qquad
- 4p'^2\dot h_{g_i}=p'^2-p^2-x_{i-1}x_i,
-\]
-so \(4p'^2(\dot h_{g_{i-1}}-\dot h_{g_i})=x_{i-1}(x_i-x_{i-2})\neq0\), and
-\(|x_i|\) is the momentum reached.  The table gives the end point \(x\) of the
-chains that reach \(\lambda+\ell^\pm_k\), with \(|x|=n^\pm_k\), and their
-possible first steps \(x_1\):
-\[
- \begin{array}{c|c|c}
-  & \text{end point} & \text{first steps}\\\hline
-  k=2j+1,\ \text{sign }+ & n_1+jN_0 & n_1+iN_0,\ -j\leq i\leq j\\
-  k=2j+1,\ \text{sign }- & n_1-(j+1)N_0 & n_1+iN_0,\ -j-1\leq i\leq j-1\\
-  k=2j,\ \text{sign }\pm & n_0\pm jN_0 & n_1+iN_0,\ -j\leq i\leq j-1
- \end{array}
-\]
-In each case there are \(k\) first steps, with distinct slopes.
-
-\emph{Step 5: the moments.}  Group the colliding chains of
-\(\mathcal T_{\ell^\pm_k}\) by their first step \(\theta\).  Only the first
-denominator of a chain depends on \(\zeta\), so
-\[
- [y^k]\mathcal T_{\ell^\pm_k}=\sum_\theta\frac{C_\theta}{\zeta-\dot h_\theta}
- =\sum_{i\geq0}\zeta^{-i-1}\sum_\theta C_\theta\dot h_\theta^{\,i},
-\]
-summed over the \(k\) first steps of Step~4, with \(C_\theta\) independent of
-\(\zeta\).  By Step~3(b) this is \(O(\zeta^{-k})\).  Hence
-\begin{equation*}
- \sum_\theta C_\theta\dot h_\theta^{\,i}=0\quad(0\leq i\leq k-2),\qquad
- \lim_{\zeta\to\infty}\zeta^k[y^k]\mathcal T_{\ell^\pm_k}
- =\sum_\theta C_\theta\dot h_\theta^{\,k-1}.
-\end{equation*}
-The \(k-1\) equations on the left form a Vandermonde system of rank \(k-1\) for
-the \(k\) unknowns, so
-\(C_\theta=C/\prod_{\theta'\neq\theta}(\dot h_\theta-\dot h_{\theta'})\) with a
-constant \(C\).  By Lagrange interpolation the sum on the right is \(C\).  So the
-limit can be computed from a single first step \(\theta_0\), and with
-\(4p'^2(\dot h_{\theta_0}-\dot h_\theta)=n_0(x_\theta-x_{\theta_0})\) (Step~4
-with \(x_0=n_0\), where \(x_\theta\) is the first momentum of \(\theta\)),
-\begin{equation*}
- \lim_{\zeta\to\infty}\zeta^k[y^k]\mathcal T_{\ell^\pm_k}
- =C_{\theta_0}\prod_{\theta\neq\theta_0}(\dot h_{\theta_0}-\dot h_\theta)
- =C_{\theta_0}\prod_{\theta\neq\theta_0}\frac{n_0(x_\theta-x_{\theta_0})}{4p'^2}.
-\end{equation*}
-We choose \(\theta_0\) so that only one chain begins with it.  Its coefficient
-\(C_{\theta_0}\) is then read off from the product of Step~2 alone.  Write
-\(\kappa_1=n_0N_0/(4p'^2)\) and note \(\kappa_1/\kappa_0=-\vartheta\).
-
-\emph{The case \(k=2j+1\).}  Let \(\theta_0\) be the label from \(\lambda\) to
-the end point, \((r+jp,s+jp')\) or \(((j+1)p-r,(j+1)p'-s)\).  Since \(0<r<p\) and
-\(0<s<p'\), its box contains \(i(p,p')\) exactly for \(|i|\leq j\), and
-\(\vartheta_{\theta_0}=\pm\vartheta\).  The differences \(x_\theta-x_{\theta_0}\)
-are \(\mp N_0,\mp2N_0,\dots,\mp2jN_0\).  So
-\[
- C_{\theta_0}=\pm\vartheta\prod_{1\leq|i|\leq j}\Bigl(-\frac1{i\kappa_0}\Bigr)
- =\pm\vartheta\,\frac{(-1)^j}{j!^2\kappa_0^{2j}},\qquad
- \prod_{\theta\neq\theta_0}\frac{n_0(x_\theta-x_{\theta_0})}{4p'^2}=(2j)!\,\kappa_1^{2j},
-\]
-and the product of the two is
-\(\pm(-1)^j\binom{2j}j\vartheta^{2j+1}=\Theta_k(\pm\vartheta)^k\).
-
-\emph{The case \(k=2j\).}  Let \(\theta_0\) be the first step with
-\(x_{\theta_0}=n_1+(j-1)N_0\), whose box contains \(i(p,p')\) exactly for
-\(|i|\leq j-1\).  It is followed by the label \(g\) to the end point,
-\((r+(2j-1)p,p'-s)\) or \((p-r,s+(2j-1)p')\), whose box contains \(i(p,p')\) only
-for \(i=0\).  By Step~4,
-\(\vartheta_g/(\dot h_{\theta_0}-\dot h_g)=-2p'^2/((p'-p)jN_0)=\vartheta/(j\kappa_1)\).
-The differences \(x_\theta-x_{\theta_0}\) are
-\(-N_0,-2N_0,\dots,-(2j-1)N_0\).  So
-\[
- C_{\theta_0}=\vartheta\,\frac{(-1)^{j-1}}{(j-1)!^2\kappa_0^{2j-2}}\cdot\frac{\vartheta}{j\kappa_1},\qquad
- \prod_{\theta\neq\theta_0}\frac{n_0(x_\theta-x_{\theta_0})}{4p'^2}=-(2j-1)!\,\kappa_1^{2j-1},
-\]
-and the product of the two is
-\((-1)^j\binom{2j-1}{j-1}\vartheta^{2j}=\Theta_k(\pm\vartheta)^k\).
+Since \(\vartheta\neq0\), \(\mathcal N^\pm_k\) vanishes to order exactly \(k\) at
+\(d=0\) in both cases.
 \end{proof}
 
 \begin{proposition}[Integrality, valuation, and level polynomiality at \(d=h_{1,\pm3}(b)\)]
@@ -3167,7 +3109,7 @@ then
 \begin{proof}
 Parts (i) and (ii) are proved in Appendix~\ref{app:h13}.
 
-(iii) Specialize to \(T_\star=-p'/p\) and \(\Delta=\mu\).  By the Kac
+(iii) We specialize to \(T_\star=-p'/p\) and \(\Delta=\mu\).  By the Kac
 determinant formula, \(\det G_M(c_\star,\mu)\neq0\) gives
 \(\det G_{M'}(c_\star,\mu)\neq0\) (\(M'\leq M\)) and
 \(\mu\neq h_{u,1}(b_\star)\) (\(1\leq u\leq M\)), so
@@ -3184,7 +3126,7 @@ whence \(v_\varpi(\widehat H_M(T_\star,Y_\star))=0\) and
 factor, so \(b\mapsto b^{-1}\) gives \(H_M(c_\star,\mu,d)\not\equiv0\) in
 general.
 
-(iv) Fix one of the two weights, and write \(\widehat H_M\) and \(\xi_{i,j}(M)\) for
+(iv) We fix one of the two weights, and write \(\widehat H_M\) and \(\xi_{i,j}(M)\) for
 \(\widehat H_M^{(1)}\) and \(\xi_{i,j}^{(1)}(M)\), or for \(\widehat H_M^{(2)}\) and
 \(\xi_{i,j}^{(2)}(M)\).  By~(i)
 and~(ii), each \(\xi_{i,j}(M)\) has degree \(n\leq2i+2j\) and lies in
@@ -3207,6 +3149,8 @@ As \(\widehat H_{M_2}(T_0,Y)/4^{M_2}\in\mathbb Z_\varpi[Y]\),
 for both weights, and since all four values are \(\varpi\)-adic units,
 \eqref{eq:second-screening-lip} follows.
 \end{proof}
+
+We can now show that the two terms never cancel.
 
 \begin{proposition}[Nonvanishing on all two-vector levels]
 \label{prop:two-term-criteria}
@@ -3241,10 +3185,10 @@ Theorem~\ref{thm:top-layer}, write
 \(o^\pm_k(x)=\ord_{d=d_x}\mathcal N^\pm_k\); the factorization of
 \(\mathcal N^\pm_k\) into the generic norms \({\mathcal N}_{R,S}\) is the one
 displayed there.  Moreover \(M^+-M^-=\ell^-_k-\ell^+_k\) equals \(k(pp'-n_1)>0\) for odd \(k\)
-and \(-kn_0\neq0\) for even \(k\).  Put \(e_\pm:=o^\pm_k(x_1)\), the
+and \(-kn_0\neq0\) for even \(k\).  Put \(o_\pm:=o^\pm_k(x_1)\), the
 multiplicity of \(d_1\) in \(\mathcal N^\pm_k\).
 
-\emph{Case 1: \(s\in\{1,p'-1\}\).}  Solve \(|p'a'\pm pl|=|p'-3p|\) in odd
+\emph{Case 1: \(s\in\{1,p'-1\}\).}  We solve \(|p'a'\pm pl|=|p'-3p|\) in odd
 positive integers \((a',l)\).  The plus sign gives \(p'(a'+1)=p(3-l)\), which
 forces \(l=1\) and \(p'\mid2\), impossible as \(\varpi\mid p'\), or
 \(p'(a'-1)=-p(l+3)\), which is impossible.  The minus sign gives
@@ -3257,19 +3201,19 @@ multiplicity of \(d_1\) in \({\mathcal N}_{R,S}\) is
 Evaluating on \(\mathcal N^\pm_k\) gives
 \[
  \begin{array}{c|cc}
-  & e_+ & e_-\\\hline
+  & o_+ & o_-\\\hline
   k=2j+1 & 2j+\mathbf 1_{s\geq2} & 2j+\mathbf 1_{s\leq p'-2}\\
   k=2j & 2j-1+\mathbf 1_{s\leq p'-2} & 2j-\mathbf 1_{s=1}
  \end{array}
 \]
-Hence \(e_+\neq e_-\) if and only if \(s\in\{1,p'-1\}\), and \(e_+=e_-=k\)
-otherwise.  When \(e_+\neq e_-\), extracting
-\([(d-d_1)^{\min(e_+,e_-)}]A_N(d)\) removes the branch of higher order and
+Hence \(o_+\neq o_-\) if and only if \(s\in\{1,p'-1\}\), and \(o_+=o_-=k\)
+otherwise.  When \(o_+\neq o_-\), extracting
+\([(d-d_1)^{\min(o_+,o_-)}]A_N(d)\) removes the branch of higher order and
 leaves a nonzero multiple of \(H_{M^{\min}}(c_\star,\mu^{\min}_k,d_1)\), which
 is nonzero by Proposition~\ref{prop:h13-nonvanishing}(iii).
 
 \emph{Case 2: \(2\leq s\leq p'-2\) and \(s\not\equiv\pm1\pmod\varpi\).}  Now
-\(e_+=e_-=k\).  By Proposition~\ref{prop:layer-coefficients},
+\(o_+=o_-=k\).  By Proposition~\ref{prop:layer-coefficients},
 \(\gamma^\pm_k=[d^k]\mathcal N^\pm_k/(\Theta_k(\pm\vartheta)^k)\).  We have
 \begin{align*}
  [(d-d_1)^k]\mathcal N^\pm_k&=(4pp')^{k-2\ell^\pm_k}\prod_{x\neq x_1}(x_1^2-x^2)^{o^\pm_k(x)},\\
@@ -3293,14 +3237,14 @@ If \(\varpi\geq5\), the odd indices \(1\leq l<2S\) with
 \(l\equiv\pm3\pmod\varpi\) pair bijectively with those with
 \(l\equiv\pm1\pmod\varpi\) via \((2i\varpi+3\epsilon,\,2i\varpi+\epsilon)\), with
 \(\epsilon=+1\), \(i\geq0\) and with \(\epsilon=-1\), \(i\geq1\).  For
-\(\beta\in\{1,3\}\), \(\sigma\in\{\pm1\}\) and odd \(a'\), put
-\(A=p'-\beta p\) and \(B=p'a'+\sigma p(2i\varpi+\beta\epsilon)\).  Then
+\(l_0\in\{1,3\}\), \(\sigma\in\{\pm1\}\) and odd \(a'\), put
+\(A=p'-l_0p\) and \(B=p'a'+\sigma p(2i\varpi+l_0\epsilon)\).  Then
 \[
  A^2-B^2=(A+\epsilon\sigma B)(A-\epsilon\sigma B),\qquad
  A+\epsilon\sigma B=p'(1+\epsilon\sigma a')+2\epsilon i\varpi p,
 \]
-where \(A+\epsilon\sigma B\) does not depend on \(\beta\), and
-\(A-\epsilon\sigma B\equiv-2\beta p\not\equiv0\pmod\varpi\) (as \(\varpi\mid p'\)).
+where \(A+\epsilon\sigma B\) does not depend on \(l_0\), and
+\(A-\epsilon\sigma B\equiv-2l_0p\not\equiv0\pmod\varpi\) (as \(\varpi\mid p'\)).
 So the paired factors either both vanish or have the same \(\varpi\)-adic
 valuation.
 
@@ -3319,7 +3263,7 @@ first and fourth of these (at \(6i+1\)) and the second and third (at
 both it and its partner \(2(p'-3p)\), whereas the \(x_0\)-sum skips the
 matching zero, whose partner \(\pm2(p'-p)\) is a \(3\)-adic unit, and keeps
 \(2(p'-3p)\).  Thus the first two sums in \(V_3^\pm(N)\) total
-\(-e_\pm v_3(p'-3p)=-kv_3(p'-3p)\), independent of the sign.
+\(-o_\pm v_3(p'-3p)=-kv_3(p'-3p)\), independent of the sign.
 
 In both cases these sums cancel in \(V_\varpi^+(N)-V_\varpi^-(N)\).  Since
 \(n^+_k\equiv(-1)^{k+1}ps\) and \(n^-_k\equiv-(-1)^{k+1}ps\pmod{p'}\) give
@@ -3332,8 +3276,7 @@ which is nonzero because \(M^+\neq M^-\), \(E\geq1\) and \(v_\varpi(M!)\) does n
 decrease with \(M\).  Two numbers of different \(\varpi\)-adic valuation do not
 cancel, so \([(d-d_1)^k]A_N(d)\neq0\).
 
-\emph{Case 3: \(2\leq s\leq p'-2\) and \(s\equiv\pm1\pmod\varpi\).}  Here the
-two summands can have the same valuation at \(d_1\), and the proof compares
+\emph{Case 3: \(2\leq s\leq p'-2\) and \(s\equiv\pm1\pmod\varpi\).}  Here the two summands can have the same valuation at \(d_1\), and we compare
 \(d_1\) with \(d_2\) in four steps.  Both norms vanish to order \(k\) at
 \(d_2\) as well.  The ratio \(X_k\) of the two norm ratios, at \(d_1\) and at
 \(d_2\), has a closed form, from which \(v_\varpi(X_k)\neq0\) or
@@ -3450,11 +3393,10 @@ and, in a longer run, at \(N=10\) (see the code availability section).
 
 \section{The sphere four-point block}\label{sec:setup-sph}
 
-Part~II uses the Verma module \(M(c,\Delta)\), its PBW basis and the
-Shapovalov Gram matrices \(G_N(c,\Delta)\) of Section~\ref{sec:blocks}, and
-writes \(v_\Delta=\lvert\Delta\rangle\) for the highest-weight vector and
-\(\langle u,v\rangle\) for the Shapovalov form.  Zamolodchikov's elliptic
-coefficients of the sphere block are written \(\Hsph_N\)
+In Part~II we use the Verma module \(M(c,\Delta)\), its PBW basis and the
+Shapovalov Gram matrices \(G_N(c,\Delta)\) of Section~\ref{sec:blocks}, and write \(v_\Delta=\lvert\Delta\rangle\) for the highest-weight vector and
+\(\langle u,v\rangle\) for the Shapovalov form.  We write \(\Hsph_N\) for Zamolodchikov's elliptic coefficients of the sphere
+block
 (Definition~\ref{def:H-series}); the superscript keeps them apart from the
 eta-reduced torus coefficients \(H_N\) of Part~I.
 
@@ -3651,7 +3593,7 @@ as an identity of rational functions of \(\Delta\), polynomial in
 \end{proposition}
 
 \begin{proof}
-Exclude \(b=0\) and the finitely many algebraic values, for
+We exclude \(b=0\) and the finitely many algebraic values, for
 \(\ell_a,\ell_g\leq N\), where some \(h_a(b)-h_g(b)\) (\(a\neq g\)) or
 \(h_a(b)+\ell_a-h_g(b)\) vanishes (Lemma~\ref{lem:no-generic-shifted-pole}) or where
 \(\mathcal A_a(b)\) has a pole.  Let \(a=(r,s)\) with \(\ell_a\leq N\).  Since
@@ -3838,7 +3780,7 @@ by~\eqref{eq:B-from-H}.
 
 \section{Minimal-model pole orders for the sphere block}\label{sec:jantzen}
 
-Keep the setting of Section~\ref{sec:mm-layers}: coprime \(p,p'\geq2\), an
+We keep the setting of Section~\ref{sec:mm-layers}: coprime \(p,p'\geq2\), an
 interior Kac weight \(\lambda=h_{r,s}(b_\star)\) with the label chosen so that
 \(n_1=p'r+ps<pp'\), \(n_0=p'r-ps\neq0\), the layer levels \(\ell^\pm_k\) and
 \(\ell_k\), the Jantzen depth \(j_N(\lambda)\), the weights
@@ -3857,8 +3799,8 @@ Write \(n^{\mathrm{small}}_k<n^{\mathrm{big}}_k\) for the two momenta \(n^\pm_k\
 \(w^{\mathrm{small}}_k,w^{\mathrm{big}}_k\).  Since \(n_1<pp'\) and
 \(n_0\neq0\), \(n^{\mathrm{big}}_k\geq kpp'+1\).
 
-This section uses the results of Part~I on the Verma module
-\(M(c_\star,\lambda)\), which concern the Shapovalov matrix alone:
+We use the results of Part~I on the Verma module \(M(c_\star,\lambda)\), which
+concern the Shapovalov matrix alone:
 Lemmas~\ref{lem:smith}, \ref{lem:jantzen-smith} and~\ref{lem:top-coefficient},
 Theorem~\ref{thm:jantzen-smith}, and Theorem~\ref{thm:top-layer} with its
 proof.  We write \(W^\pm_k:=U(\Vir_-)w^\pm_k\) for the submodules generated by
@@ -3990,7 +3932,7 @@ form~\eqref{eq:B-def} and factoring via
 Lemma~\ref{lem:3pt-factor} gives~\eqref{eq:top-B} at every such level
 \(N'\).
 
-For~\eqref{eq:top-H}, apply~\eqref{eq:H-def} at \(\Delta=\lambda+x\).  The
+For~\eqref{eq:top-H}, we apply~\eqref{eq:H-def} at \(\Delta=\lambda+x\).  The
 reciprocal prefactor is regular at \(x=0\).  Since \(\mathcal B_m\) has pole
 order at most \(k\) for \(m<\ell_{k+1}\), only the constant term of the
 prefactor contributes to \([x^{-k}]\), and levels \(m<\ell_k\) contribute zero.
@@ -4035,8 +3977,15 @@ regularity.  For \(k\geq1\), so that \(\ell_k\leq N<\ell_{k+1}\), set
 \(M:=N-\ell^{\mathrm{small}}_k\geq0\), \(\mu:=\mu^{\mathrm{small}}_k\) and
 \(\Lambda_\mu:=in^{\mathrm{small}}_k/\sqrt{pp'}\).
 By Theorem~\ref{thm:top-layer-sph}, \(\det G_m(c_\star,\mu)\neq0\) for
-\(0\leq m\leq M\).  Specialize the external weights to
-\(\Delta_j=(x_j^2-(p'-p)^2)/(4pp')\), where
+\(0\leq m\leq M\).  We specialize the external weights to
+\(\Delta_j=(x_j^2-(p'-p)^2)/(4pp')\) and choose the \(x_j\) as follows.  For the
+BPZ equation in~(c) we need \(\Delta_2=h_{2,1}(b_\star)\), so \(x_2=2p'-p\), and
+\(\Lambda_1=\Lambda_\mu+b_\star\), so \(x_1=n^{\mathrm{small}}_k+p'\).  The two
+other momenta solve two linear equations:
+\(x_3-x_4=n^{\mathrm{big}}_k-p'-p\) makes the three-point factor of
+\(w^{\mathrm{big}}_k\) vanish in~(a), and
+\(x_3+x_4=n^{\mathrm{small}}_k+p'-p\) makes the hypergeometric function in~(c)
+equal to \(1\).  As \(n^{\mathrm{small}}_k+n^{\mathrm{big}}_k=2kpp'\), the result is
 \[
  x_1=n^{\mathrm{small}}_k+p',\quad
  x_2=2p'-p,\quad
@@ -4124,17 +4073,16 @@ viewed as a rational function of \(\Delta\) over
 \end{theorem}
 
 \begin{proof}
-The plan is the one of Theorem~\ref{thm:sharp-B}, with a different
-specialization.  Setting \((\Delta_1,\Delta_2)=(\mu,0)\) inserts the
-identity, so that \(\mathcal B_m=\delta_{m,0}\) through the level needed and
+We proceed as for Theorem~\ref{thm:sharp-B}, with a different specialization.
+By setting \((\Delta_1,\Delta_2)=(\mu,0)\) we insert the identity, so that \(\mathcal B_m=\delta_{m,0}\) through the level needed and
 \(\Hsph_M\) comes from the prefactor \(\widetilde\Phi\) alone.  On the line
 \(\Lambda_3-\Lambda_4=i\alpha\), \(\Lambda_3+\Lambda_4=iv\) in the momenta,
 with \(\alpha\) fixed below, the top coefficient \([v^M]\Hsph_M\)
 is then a value of a Hermite polynomial, and its nonvanishing is a question
 about the roots of Hermite polynomials.
 
-Use \(k\), \(M\) and \(\mu\) as in the proof of Theorem~\ref{thm:sharp-B}; the
-case \(k=0\) is the same.  For \(k\geq1\) specialize
+We use \(k\), \(M\) and \(\mu\) as in the proof of Theorem~\ref{thm:sharp-B}; the
+case \(k=0\) is the same.  For \(k\geq1\) we specialize
 \((\Delta_1,\Delta_2):=(\mu,0)\); in the coordinates of
 Lemma~\ref{lem:pi-factorization}(iii) this is \(x_1=n^{\mathrm{small}}_k\) and
 \(x_2=p'-p\).  Put \(e_k:=n^{\mathrm{big}}_k-p'-p\) and
@@ -4241,7 +4189,7 @@ of~\eqref{eq:top-H} is a nonzero polynomial in \(v\).
 
 \section{Minimal-model examples for the sphere block}\label{sec:examples-sph}
 
-The two propositions below evaluate Theorem~\ref{thm:top-layer-sph} at the
+We evaluate Theorem~\ref{thm:top-layer-sph} at the
 first level of the second Jantzen layer, where the top coefficient has a single
 term: at \(c=0\) and \(\lambda=0\), where it can be compared with Ribault's
 computation, and at the three interior weights of the Ising model.
@@ -4316,19 +4264,18 @@ Lemma~\ref{lem:pi-factorization}(iii)).
 
 Several questions remain open.  At the charges \(c_\star=1,25\), at weights
 whose momentum is divisible by \(pp'\), and for the sphere block at the
-boundary weights, the confluence formulas still give every
-coefficient, but the pole order and the top coefficient are not determined
-here; Sections~\ref{sec:diagonal} and~\ref{sec:boundary} are written for the
-torus block.  The coefficients below the top one, \(A^\star_{\lambda,k,N}\)
+boundary weights, the confluence formulas still give every coefficient, but we do
+not determine the pole order and the top coefficient; Sections~\ref{sec:diagonal}
+and~\ref{sec:boundary} are written for the torus block.  The coefficients below the top one, \(A^\star_{\lambda,k,N}\)
 with \(k<m^\star_{\lambda,N}\), are given by Theorem~\ref{thm:fixed-charge}.  The
 values \(c^{(k)}_{\lambda\to\mu,j}(b_\star)\) with \(k+j\) equal to the layer
 distance have the closed form of Theorem~\ref{thm:diagonal}, and all values are
 determined by the Shapovalov and torus forms at \(c_\star\)
 (Corollary~\ref{cor:chain-values}); an identification of the other values with
 pairings in the specialized module, like Theorems~\ref{thm:top-layer}
-and~\ref{thm:top-layer-sph} for the top one, is not known.  Irreducible minimal-model sphere
-blocks are not treated here; for the torus, the irreducible traces are
-treated in~\cite{PolzerTraces2026}.
+and~\ref{thm:top-layer-sph} for the top one, is not known.  We do not treat irreducible minimal-model sphere
+blocks; for the torus, the irreducible traces are treated
+in~\cite{PolzerTraces2026}.
 
 The recursion of Theorem~\ref{thm:fixed-charge} expresses the principal parts
 through \(\Delta\)-derivatives of lower coefficients at shifted weights.
@@ -4343,7 +4290,7 @@ functions~\cite[\S3.3]{NivesvivatRibault2021}, and ask how their constructions
 apply at rational \(b^2\)~\cite[\S6]{NivesvivatRibault2021}.  Whether the
 terms of the confluence formulas at rational \(b^2\), where derivatives of
 order higher than two occur at deep layers, can be grouped into blocks of
-logarithmic representations is not addressed here.
+logarithmic representations is a question we do not address.
 
 \appendix
 \section{Proof of Proposition~\ref{prop:h13-nonvanishing}(i)--(ii)}\label{app:h13}
@@ -4361,7 +4308,7 @@ values \(\zeta=-1\) and \(\zeta=2\).  Partitions are denoted \(Z,Z'\); for
 Both parts rest on a count of modes (Lemma~\ref{lem:mode-count}): after a
 rescaling by powers of \(T\), the Gram matrix at level \(M\) has entries in
 \(\mathbb Z[\tfrac12][T,Y]\) and is diagonal at \(T=0\), and the torus matrix
-does not depend on \(\zeta\) at \(T=0\).  Part~(i) follows from this, the Kac
+does not depend on \(\zeta\) at \(T=0\).  We deduce part~(i) from this, the Kac
 determinant formula, and a Fock-space factorization of the Gram matrix that
 keeps odd primes out of the denominators (Lemma~\ref{lem:odd-primes}).  For
 part~(ii) we expand the inverse Gram matrix as a series in \(T\) around its
@@ -4416,7 +4363,7 @@ over \(\mathbb F_\varpi\) in the residue field and, for every \(M\geq0\),
 \end{lemma}
 
 \begin{proof}
-Adjoin \(q_0\) with
+We adjoin \(q_0\) with
 \(q_0^2=-(b+b^{-1})^2/2\) (\(c(b)=1-12q_0^2\)) and \(\alpha\) with
 \(\Delta=\frac12\alpha(\alpha-2q_0)\).  On the Fock module
 \({\mathcal H}(\alpha)\) (\([a_m,a_n]=m\delta_{m+n,0}\),
@@ -4465,6 +4412,31 @@ For every \(i\geq0\) and \(j\in\mathbb Z\), the coefficient \([T^iY^j]\widehat F
 polynomial in \(M\) of degree at most \(2i+2j\), valid for all \(M\geq0\).
 \end{lemma}
 
+\begin{example*}[{The coefficient \([T^0Y^1]\)}]
+At \(T=0\) the Gram matrix is the diagonal matrix of
+Lemma~\ref{lem:mode-count}, and
+\[
+ \widehat F_M(0,Y)=\frac{M!}{2^M}\sum_{Z\vdash M}
+ \frac{Y^{M-\ell(Z)}}{K_Z}\,\widetilde\rho_{Z,Z}(0,Y) .
+\]
+So only \(Z=(1^M)\) and \(Z=(2,1^{M-2})\) contribute to \(Y^1\).  For
+\(Z=(1^M)\) some number \(k\) of the modes \(L_1\) is contracted with modes
+\(L_{-1}\).  There are \(\binom Mk^2k!\) ways to do this, each contraction gives
+\(2Y\), and each of the other \(2(M-k)\) modes is absorbed by \(V_d(1)\) with
+the factor \(-2\).  As \(K_Z=2^MM!\), we get \(\sum_k\binom Mk^2k!\,(Y/2)^k\),
+with the \(Y\)-coefficient \(\frac12M^2\).  For \(Z=(2,1^{M-2})\) all modes are
+absorbed, \(L_{\pm2}\) with the factor \(-4\), so
+\(\widetilde\rho_{Z,Z}(0,0)=16\cdot4^{M-2}\); as \(K_Z=2^M(M-2)!\), the
+\(Y\)-coefficient is \(M(M-1)\).  Hence
+\[
+ [T^0Y^1]\widehat F_M=\tfrac12M^2+M(M-1),
+\]
+of degree \(2=2i+2j\), and the formula is also right at \(M=0\) and \(M=1\),
+where the second partition does not exist.  Each contraction and each part
+\(2\) costs a factor \(Y\) and brings a factor of degree two in \(M\).  The
+proof of the lemma makes this count for every coefficient.
+\end{example*}
+
 \begin{proof}
 In the notation of Lemma~\ref{lem:mode-count}, \(F_M=\Tr(\widetilde G^{-1}\widetilde\rho)\).
 We expand \(\widehat F_M\) as a formal series and, for each coefficient
@@ -4475,11 +4447,11 @@ exponents of \(T\) and \(Y\) that the remaining factors carry (Step~3), and
 show that the finitely many contributions to a fixed \((i,j)\) add up to one
 polynomial in \(M\) (Step~4).
 
-\emph{Step 1: Expansion.}  Expand
+\emph{Step 1: Expansion.}  We expand
 \[
  \widehat F_M=(M!/2^M)Y^M\sum_{r\geq0}(-T)^r\Tr\bigl(D_0^{-1}(G_1D_0^{-1})^r\widetilde\rho\bigr);
 \]
-only \(0\leq r\leq i\) contribute to \([T^iY^j]\).  Put one factor \(T\) into each \(G_1D_0^{-1}\).  A
+only \(0\leq r\leq i\) contribute to \([T^iY^j]\).  We put one factor \(T\) into each \(G_1D_0^{-1}\).  A
 summand of \(\widehat F_M\) is then given by partitions \(Z_0,\dots,Z_r\) of
 \(M\); it is the product of \((-1)^r(M!/2^M)Y^M\), of
 \(D_0(Z_0)^{-1}\), of \(r\) Gram factors \((TG_1D_0^{-1})_{Z_m,Z_{m+1}}\),
@@ -4683,7 +4655,7 @@ We keep the notation of the proof of Proposition~\ref{prop:two-term-criteria}:
 \(d_2=h_{1,-3}(b_\star)\), and \(2\leq s\leq p'-2\) with \(s\equiv\pm1\pmod\varpi\).
 The weights \(d_x\) are those of Section~\ref{sec:mm-layers}, the
 factorization of \(\mathcal N^\pm_k\) into the generic norms is the one displayed
-after Theorem~\ref{thm:top-layer}, and \(o^\pm_k(x)\) and \(e_\pm\) are the
+after Theorem~\ref{thm:top-layer}, and \(o^\pm_k(x)\) and \(o_\pm\) are the
 multiplicities defined at the start of that proof.  The steps are those listed in
 Case~3 there.
 
@@ -4792,52 +4764,17 @@ for all mathematical claims, citations, computations and wording.
 
 The proofs use no computer calculation.  The repository
 \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}
-contains scripts that recompute, in exact arithmetic, the following examples
-and coefficients of the paper.  The Part~I scripts listed in
-\path{AUDIT_MANIFEST.md} (commands, dependencies and hashes) also form the
-ancillary files of the arXiv version; the others are in the repository only.
-\begin{itemize}\setlength{\itemsep}{1pt}
-\item The comparison with Stocco's expressions in the introduction
-  (\path{tools/audit_stocco_comparison.py}).
-\item The Ising norms \(\gamma\) of Proposition~\ref{prop:ising-double-poles} at
-  \(N=7\) and \(N=10\), against direct PBW evaluations; the double-pole
-  coefficient by Shapovalov inversion at \(N=7\), and at \(N=10\) with
-  \texttt{make check-long}, not at \(N=11\);
-  and the Ising norms at levels ten and eleven from the layer formula.
-\item The examples after Theorems~\ref{thm:general-confluence}
-  and~\ref{thm:confluence} (\path{tools/check_c0_level5_example.py}): the two
-  poles in \(t\), their cancellation and both collision moments; with the
-  option \texttt{-{}-torus-direct} it compares both torus moments with
-  Shapovalov inversion at \(N=5\), and it compares both sphere moments with
-  exact sphere blocks at three choices of rational external weights.
-\item The Lee--Yang example in Section~\ref{sec:sharpness}, by Shapovalov
-  inversion up to level four (\path{tools/check_leeyang_level4_example.py}).
-\item The coefficient of \(d^{k+1}\) at \(d=0\) mentioned in
-  Section~\ref{sec:sharpness} (\path{tools/check_d0_coefficient.cpp}): it is
-  nonzero on every strict two-vector level with \(p,p'\leq13\) and \(k\leq3\).
-\item The recursion of Theorem~\ref{thm:fixed-charge}
-  (\path{tools/fixed_charge/fixed_charge_recursion.py}), run from \(H_0=1\) with
-  only the values \(c^{(k)}_{\lambda\to\mu,j}(b_\star)\) and the fixed-charge
-  coefficients already computed; for the tested charges and levels it compares
-  every principal part at every Kac weight with
-  Theorem~\ref{thm:general-confluence} (torus) or Theorem~\ref{thm:confluence}
-  (sphere), and with the option \texttt{-{}-check-cut} it checks the identity
-  of Lemma~\ref{lem:cutting} exactly.
-\item Sections~\ref{sec:diagonal} and~\ref{sec:boundary}
-  (\path{tools/fixed_charge/}): the formula of Theorem~\ref{thm:diagonal}
-  against the recursion of Lemma~\ref{lem:diagonal-values}(i) for bases of
-  layer at most \(7\) and \(D\leq9\); Theorem~\ref{thm:diagonal} and
-  Theorem~\ref{thm:boundary}(i),(ii) against the chain functions of the script
-  above in six and three minimal models; Theorem~\ref{thm:boundary}(iii)
-  against Shapovalov inversion at \(c=0\) (two boundary weights, through levels
-  \(8\) and \(9\)); and Corollary~\ref{cor:chain-values} against Shapovalov
-  inversion at \(c=0\) and at \((p,p')=(2,5)\).
-\item The sphere confluence of Part~II (\texttt{sphere/tools/}), through level
-  seven for \((p,p')=(2,3),(2,5),(3,4)\) and through level three at
-  \(b_\star^2=\sqrt2\), including the \(c=0\) level-five
-  coefficient~\cite[(3.24)]{Ribault2019}, the Ising norm \(\gamma=-700700\),
-  and selected sharpness witnesses through shifted degree four.
-\end{itemize}
+contains scripts that recompute, in exact arithmetic, the examples of the
+paper, the Ising norms \(\gamma\) of Proposition~\ref{prop:ising-double-poles}
+at \(N=7\) and \(N=10\), the Ising double-pole coefficient by Shapovalov
+inversion at \(N=7\) and, with \texttt{make check-long}, at \(N=10\) (not at
+\(N=11\)), the fixed-charge recursion and the formulas of
+Section~\ref{sec:mm-layers} in several minimal models, the sphere confluence
+through level seven in three of them, and the comparison with Stocco's
+expressions.  The file
+\path{tools/CHECKS.md} lists the scripts with their ranges and options.  The
+Part~I scripts in \path{AUDIT_MANIFEST.md} are also the ancillary files of the
+arXiv version.
 
 {\small
 \begin{thebibliography}{GRSS22}

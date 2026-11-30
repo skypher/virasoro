@@ -45,6 +45,8 @@ braided embedding diagram, with explicit rational weights.
 - [`paper.tex`](paper.tex), [`paper.pdf`](paper.pdf) — colliding-poles paper.
 - [`tools/`](tools) — thirteen audit scripts and two shared exact-arithmetic
   libraries for Part I of the colliding-poles paper.
+- [`tools/CHECKS.md`](tools/CHECKS.md) — what each script of the
+  colliding-poles paper checks, with ranges and options.
 - [`irreducible/`](irreducible) — traces paper and its audit script
   (`irreducible/tools/`).
 - [`lean/`](lean) — Lean 4 formalization of the three papers: every numbered

@@ -66,6 +66,13 @@ and the indices `p_1, p_2, q_1, q_2` of its proof are `p̄_1, p̄_2, q̄_1, q̄_
 Proposition 2.7 is Proposition 6.2 with the crossing scalar of Lemma 5.6 and the regularity of Lemma
 6.6, and Proposition 2.8 is Proposition 6.4 with the distinctness of Lemma 6.3; the Lean statements
 listed for them are the full ones.
+Later on 2026-11-30: `paper.tex` proves Proposition 9.1 through Section 8.1 (Corollary 8.9, Lemma 8.5,
+Proposition 8.6); its statement is unchanged, and the Lean proof keeps the former route (blow-up curve and
+large slope).  Notation: in Sections 8.1 and 8.2 the start node `a` is `ν`, the intermediate node `ν` is `ξ`,
+the nodes `x_i` of a chain are `ν_i`, the leading coefficients `ρ_g`, `ρ_ψ`, `ρ̂_ψ` are `𝔯_g`, `𝔯_ψ`, `𝔯̂_ψ`,
+the centres `α`, `β`, `α₀` are `𝔠_e`, `𝔠_o`, `𝔠`, and the boundary momentum `x_0` is `m_0`; the index pair
+`(a,e)` of `𝒜_{r,s}` is `(m,n)` (Sections 6 and 8); `e_±` is `o_±` (Proposition 9.3).  The set `FS` of
+first steps is stated with `L_θ - L_ν` odd and positive, as it was used.  No statement or number changed.
 Theorems A, B and C of the introduction of `paper.tex` restate Theorems 7.3 and 12.6, Theorem 7.14
 with Corollary 7.15, and Theorems 8.1, 8.2, 13.1, 13.3 to 13.5 with Corollary 9.4; their Lean
 statements are those of the restated results, listed below.

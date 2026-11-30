@@ -182,8 +182,8 @@ At the minimal-model charge, the companion paper~\cite{PolzerColliding2026}
 gives their coefficients by a confluence formula and determines their pole
 orders at \(\lambda\) through the Jantzen filtration.
 
-The Verma coefficients at \(\Delta=\lambda\) do not give the irreducible
-traces, even where they are finite: in the Ising model at
+We cannot simply read the irreducible traces off the Verma coefficients at
+\(\Delta=\lambda\), even where these are finite: in the Ising model at
 \(\lambda=\tfrac1{16}\) and \(d=\tfrac12\), the level-two Verma coefficient
 is \(F_2=8/7\) and the trace coefficient is \(-1\)
 (Section~\ref{sec:irr-results}).  The matrix elements of \(V_d(1)\) between
@@ -195,12 +195,11 @@ minimal-model fusion of the weight \(\lambda\) with itself, that is
 exactly when \(d\) lies in a larger set, which also contains the reflected
 weights \(h_{2k+1,-(2m+1)}(b_\star)\) (Theorem~\ref{thm:descent-regularity}).
 
-Let \(d\) be a fusion weight.  Write \(|\mu|\) for the layer of a node \(\mu\)
+Let \(d\) be a fusion weight.  We write \(|\mu|\) for the layer of a node \(\mu\)
 of the embedding diagram of \(M(c_\star,\lambda)\), with \(|\lambda|=0\)
 (Figure~\ref{fig:braided}), and
 \(\mathcal F^{\mathrm{Verma}}_{c_\star,\mu,d}(q)=\sum_NF_N(c_\star,\mu,d)q^N\) for the
-Verma block at \(\mu\) without its leading power of \(q\).  The main result,
-Theorem~\ref{thm:gen-rocha-caridi}, is the identity
+Verma block at \(\mu\) without its leading power of \(q\).  Our main result, Theorem~\ref{thm:gen-rocha-caridi}, is the identity
 \[
  \Tr_{L(c_\star,\lambda)}\bigl(q^{L_0-\lambda}V_d(1)\bigr)
  =\sum_\mu(-1)^{|\mu|}\,\frac{\Psi^\star(\mu)}{\Psi^\star(\lambda)}\,
@@ -239,11 +238,11 @@ blocks and traces.  The inverse of this system has the coefficients
 apart there is one node at either end and there are two on each layer in between,
 and \(1-2+2-\cdots+(-1)^n=0\).
 
-We can compute directly only the ratio on the first layer.  The proof therefore
-goes the other way.  It deforms the central charge along the Kac
-curve of one arrow of the diagram, which gives two-term identities whose
-coefficients are first-layer ratios (Lemma~\ref{lem:degenerate-quotient-t}), and
-these telescope to the main identity.  The expansion of the Verma block above,
+We can compute directly only the ratio on the first layer.  The proof
+therefore goes the other way.  We deform the central charge along the Kac curve of
+one arrow of the diagram and get two-term identities whose coefficients are
+first-layer ratios (Lemma~\ref{lem:degenerate-quotient-t}); these telescope to the
+main identity.  The expansion of the Verma block above,
 with the ratios on all layers, follows from it
 (Theorem~\ref{thm:gen-rocha-caridi}(c)).
 
@@ -251,17 +250,43 @@ with the ratios on all layers, follows from it
 \((R,S)\), the first-layer ratio is the ratio of the \(\Delta\)-derivatives of the
 torus form and of the Shapovalov form on the singular vector of the arrow, taken at
 fixed \(c\) and \(d\) with the PBW coefficients of the singular vector held fixed.
-Theorem~\ref{thm:first-layer-ratio} computes it at generic charge: with \(T=b^2\)
-it is the product of the linear forms \(aT+e\) over the rectangle
+In Theorem~\ref{thm:first-layer-ratio} we compute it at generic charge: with
+\(T=b^2\) it is the product of the linear forms \(aT+e\) over the rectangle
 \([1-R,R]\times[1-S,S]\) shifted by \((k,m)\), divided by the product over the
-rectangle itself, with the zero factor left out in both.  The common part of the
-two rectangles cancels.  What remains are products over \(k+m\) pairs of opposite
-border lines, each a product over an arithmetic progression and hence, by
+rectangle itself, with the zero factor left out in both.  The common part of the two
+rectangles cancels (Figure~\ref{fig:rectangles}).  What remains are products over
+\(k+m\) pairs of opposite border lines, each a product over an arithmetic progression and hence, by
 \(\Gamma(z+1)=z\Gamma(z)\), a quotient of Gamma values.  The arguments depend on
 \((R,S)\) only through the momenta of \(\alpha\) and \(\beta\), so the ratio
 has the form \(\Psi^\star(\beta)/\Psi^\star(\alpha)\)
 (Proposition~\ref{prop:bgg-cocycle}), and a product of ratios along a path in the
 diagram depends only on the ends of the path.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=0.44cm,y=0.44cm,>=stealth,every node/.style={font=\small}]
+ \fill[gray!45] (-3.5,-2.5) rectangle (-1.5,3.5);
+ \fill[gray!45] (-1.5,-2.5) rectangle (4.5,-1.5);
+ \fill[gray!18] (4.5,-1.5) rectangle (6.5,4.5);
+ \fill[gray!18] (-1.5,3.5) rectangle (4.5,4.5);
+ \draw (-3.5,-2.5) rectangle (4.5,3.5);
+ \draw[dashed] (-1.5,-1.5) rectangle (6.5,4.5);
+ \foreach \a in {-3,...,4} \foreach \e in {-2,...,3} \fill (\a,\e) circle (0.9pt);
+ \foreach \a in {5,6} \foreach \e in {-1,...,4} \fill (\a,\e) circle (0.9pt);
+ \foreach \a in {-1,...,4} \fill (\a,4) circle (0.9pt);
+ \draw[line width=0.8pt] (-0.3,-0.3)--(0.3,0.3) (-0.3,0.3)--(0.3,-0.3);
+ \node[below] at (-3,-2.6) {\(1-R\)}; \node[below] at (4,-2.6) {\(R\)};
+ \node[left] at (-3.6,-2) {\(1-S\)}; \node[left] at (-3.6,3) {\(S\)};
+ \node[above] at (6,4.5) {\(R+k\)}; \node[right] at (6.5,4) {\(S+m\)};
+\end{tikzpicture}
+\caption{The two rectangles of Theorem~\ref{thm:first-layer-ratio}, for \(R=4\),
+\(S=3\), \(k=2\), \(m=1\).  A lattice point \((a,e)\) stands for the linear form
+\(aT+e\).  The denominator of the ratio is the product over the rectangle (solid),
+the numerator the product over the shifted rectangle (dashed), both without the
+origin (cross).  The common white part cancels.  The light border strips stay in
+the numerator and the dark ones in the denominator.}
+\label{fig:rectangles}
+\end{figure}
 
 In the Ising model at \(\lambda=\tfrac1{16}\), \(d=\tfrac12\) and in the
 Lee--Yang model at \(\lambda=d=-\tfrac15\), the inserted field has a singular
@@ -269,8 +294,9 @@ vector at level two, and \(q^{\lambda-c_\star/24}\) times the normalized
 irreducible trace is the power \(\eta(\tau)^{2d}\) of the Dedekind function,
 \(\eta(\tau)\) and \(\eta(\tau)^{-2/5}\)~\cite[\S3.1]{GaberdielLang2009}; for
 the Ising energy field see also~\cite[\S3.2]{DiFrancescoSaleurZuber1987}
-and~\cite[\S4.2.4]{BrehmRunkel2022}.  Section~\ref{sec:examples} compares
-both, and three tricritical Ising traces, with the alternating sum.
+and~\cite[\S4.2.4]{BrehmRunkel2022}.  In
+Section~\ref{sec:examples} we compare both, and three tricritical Ising traces,
+with the alternating sum.
 
 For irreducible minimal-model modules, Coulomb-gas screening integrals in
 Felder's Fock-space BRST complex~\cite{Felder1989,FelderSilvotti1989} give
@@ -289,18 +315,19 @@ Theorem~\ref{thm:gen-rocha-caridi} gives every coefficient of the trace, for
 every interior Kac weight of every minimal model and every insertion weight
 that fusion allows.
 
-Section~\ref{sec:recall} recalls the Verma module, the torus form and the
-results of~\cite{PolzerColliding2026} used here.  Section~\ref{sec:setup}
-sets up two-weight Ward identities and the braided orbit,
-Section~\ref{sec:irr-results} states the results,
-Sections~\ref{sec:descent}--\ref{sec:telescoping} prove them, and
-Section~\ref{sec:examples} gives examples.  Section~\ref{sec:scope} lists
-what the paper leaves open.
+In Section~\ref{sec:recall} we recall the Verma module, the torus form and the
+results of~\cite{PolzerColliding2026} that we use.  In Section~\ref{sec:setup} we
+set up two-weight Ward identities and the braided orbit.  We state the results in
+Section~\ref{sec:irr-results}, prove them in
+Sections~\ref{sec:descent}--\ref{sec:telescoping} and give examples in
+Section~\ref{sec:examples}.  In Section~\ref{sec:scope} we list what the paper
+leaves open.
 
 \section{Verma modules, torus forms, and results from the companion paper}\label{sec:recall}
 
-This section fixes notation and states, without proofs, the results
-of~\cite{PolzerColliding2026} used below; each heading gives the number there.
+We fix notation and state, without proofs, the results
+of~\cite{PolzerColliding2026} that we use below; each heading gives the number
+there.
 
 \begin{definition}[Shapovalov and torus matrices~{\cite[Definitions~2.1 and~2.2]{PolzerColliding2026}}]\label{def:matrices}
 Let \(M(c,\Delta)\) be the Verma module of the Virasoro algebra,
@@ -488,11 +515,10 @@ the form \(h_{u,v}(b)+uv\) with \(uv\leq N\).
 
 \section{Two-weight Ward identities and braided orbits}\label{sec:setup}
 
-This section sets up the two tools used below: the two-weight form of the torus pairing, and
-the braided orbit of an interior weight.  Section~\ref{sec:irr-results} states
-the results, and Sections~\ref{sec:descent}--\ref{sec:telescoping} prove them.
+We set up the two tools that we use below: the two-weight form of the torus
+pairing, and the braided orbit of an interior weight.
 
-Write \(v_\Delta=\lvert\Delta\rangle\) and \(B_\Delta=B_{c,\Delta}\) for the
+We write \(v_\Delta=\lvert\Delta\rangle\) and \(B_\Delta=B_{c,\Delta}\) for the
 Shapovalov form on \(M(c,\Delta)\) (Definition~\ref{def:matrices}), whose
 Gram matrices are \(G_N(c,\Delta)\).  Its radical
 \(J(c,\Delta)=\rad B_\Delta\) is the unique maximal proper submodule; it equals
@@ -523,6 +549,9 @@ and, as in~\cite[Proposition~3.2]{PolzerColliding2026},
 \end{equation}
 
 \subsection{Two-weight three-point pairings and fusion polynomials}
+
+To differentiate the torus form in the weight we let its two arguments have
+different weights.  The Ward identity still determines the form.
 
 \begin{lemma}[Two-weight primary Ward identity]\label{lem:two-weight-ward}
 Fix \(c,\Delta_1,\Delta_2,d\in\mathbb{C}\).  There is a unique bilinear form
@@ -648,10 +677,8 @@ The embedding diagrams of Virasoro Verma modules are due to Feigin and
 Fuchs~\cite{FeiginFuchs1984}.  The embedding diagram of Figure~\ref{fig:braided} is the braided form of the
 Bernstein--Gelfand--Gelfand resolution.
 
-Fix coprime \(p,p'\geq2\), \(b_\star^2=-p'/p\), and an interior Kac weight
-\(\lambda=h_{r,s}(b_\star)\), labeled as in Section~\ref{sec:recall}, so that
-\(n_1=p'r+ps<pp'\) and \(n_0=p'r-ps\neq0\).  Define the sequence of
-integers
+We keep \(p\), \(p'\), \(b_\star\), \(\lambda=h_{r,s}(b_\star)\), \(n_0\neq0\) and
+\(n_1<pp'\) of Section~\ref{sec:recall}, and define the sequence of integers
 \begin{equation}\label{eq:bgg-momenta}
  \begin{aligned}
   n^+_{2j}&:=2jpp'+n_0, &\qquad n^-_{2j}&:=2jpp'-n_0 \qquad (j\geq0,\;n^\pm_0=\pm n_0),\\
@@ -672,6 +699,10 @@ nodes of Figure~\ref{fig:braided}.  The orbit consists of the highest weights of
 \(M(c_\star,\lambda)\) (Lemma~\ref{lem:bgg-arrows}(i)), and
 Theorem~\ref{thm:gen-rocha-caridi} writes the irreducible trace as an
 alternating sum of Verma blocks at these weights.
+
+We call the arrows of Figure~\ref{fig:braided} \emph{primitive}.  The next lemma
+collects what we need about them: where they lead, which Kac labels they have, and
+in what direction the two Kac curves at a node leave it.
 
 \begin{lemma}[Structure and arithmetic of primitive arrows]\label{lem:bgg-arrows}
 Let \(\mu\in\mathcal{O}_{p,p'}(r,s)\) lie at layer \(k\geq0\).  Thus
@@ -781,17 +812,9 @@ similarly \(\ell^-_1=(p-r)(p'-s)<\min(p'(p-r),p(p'-s))<\min(\ell^+_2,\ell^-_2)\)
 
 \section{Irreducible minimal-model traces}\label{sec:irr-results}
 
-In a Virasoro minimal model \(\mathcal{M}(p,p')\) with coprime integers
-\(p,p'\geq2\) and central charge \(c_\star=1-6(p'-p)^2/(pp')\), the physical
-highest-weight representation at an interior Kac weight
-\(\lambda=h_{r,s}(b_\star)\) (\(0<r<p\), \(0<s<p'\), \(b_\star^2=-p'/p\)) is the
-irreducible quotient \(L(c_\star,\lambda)=M(c_\star,\lambda)/J(c_\star,\lambda)\)
-of Section~\ref{sec:setup}.  When the external operator is the identity (\(d=0\)),
-the torus trace is the minimal-model character, expressed by Rocha--Caridi
-\cite{RochaCaridi1985} as an alternating sum of Verma characters over the
-embedding diagram of \(M(c_\star,\lambda)\) (Figure~\ref{fig:braided}).  For a
-primary insertion \(V_d(1)\) whose pairing descends to \(L(c_\star,\lambda)\)
-(Theorem~\ref{thm:descent-regularity}), define
+For a primary insertion \(V_d(1)\) whose pairing descends to the irreducible
+quotient \(L(c_\star,\lambda)=M(c_\star,\lambda)/J(c_\star,\lambda)\)
+(Theorem~\ref{thm:descent-regularity}), we define
 \begin{equation}\label{eq:irr-trace-def}
  \mathcal{T}^{\mathrm{irr}}_{c_\star,\lambda,d}(q)
  =\Tr_{L(c_\star,\lambda)}\bigl(q^{L_0-\lambda}V_d(1)\bigr)
@@ -819,16 +842,14 @@ Their first-order terms give the ratio \(\sigma^\pm_1/\gamma^\pm_1\)
 decomposition~\eqref{eq:jantzen-trace-decomp}, which accounts for the
 difference.
 
-Theorem~\ref{thm:descent-regularity} decides when
-the torus form descends to the irreducible module and when the Verma
-coefficients are regular; it is proved in Section~\ref{sec:descent}.
-Theorem~\ref{thm:first-layer-ratio} computes the first-layer ratio at generic
-charge (Section~\ref{sec:cocycle}).  Theorem~\ref{thm:gen-rocha-caridi}, the
-generalized Rocha--Caridi identity, is proved in
-Section~\ref{sec:telescoping}: each quotient
-\(M(c_\star,\mu)/M(c_\star,\nu_1)\) is deformed along
-\(b^2=b_\star^2+\delta\), which gives a two-term trace identity, and these
-identities telescope along the braided diagram.
+Theorem~\ref{thm:descent-regularity} decides when the torus form descends to the
+irreducible module and when the Verma coefficients are regular; we prove it in
+Section~\ref{sec:descent}.  In Theorem~\ref{thm:first-layer-ratio} we compute the
+first-layer ratio at generic charge (Section~\ref{sec:cocycle}).  We prove
+Theorem~\ref{thm:gen-rocha-caridi}, the generalized Rocha--Caridi identity, in
+Section~\ref{sec:telescoping}: we deform each quotient
+\(M(c_\star,\mu)/M(c_\star,\nu_1)\) along \(b^2=b_\star^2+\delta\) to get a two-term
+trace identity, and these identities telescope along the braided diagram.
 
 \begin{theorem}[Fusion descent and Verma regularity]\label{thm:descent-regularity}
 Let \(p,p'\geq2\) be coprime, \(b_\star^2=-p'/p\), and
@@ -1012,15 +1033,14 @@ unmodified truncated recursion, without expanding in \(b-b_\star\).
 
 \section{Fusion descent, the torus form on the Jantzen filtration, and regularity}\label{sec:descent}
 
-This section proves Theorem~\ref{thm:descent-regularity}.  The torus form
+We now prove Theorem~\ref{thm:descent-regularity}.  The torus form
 descends to \(L(c_\star,\lambda)\) exactly when it pairs each of the two
 singular vectors of the first layer with the highest-weight vector to zero,
-and Lemma~\ref{lem:fusion-injective} identifies the fusion set and the
-reflected set as the common roots of the fusion polynomials and of the torus
-norms of these two vectors.  Proposition~\ref{prop:jantzen-vertex} follows the
-torus form through the Jantzen filtration, and
-Lemma~\ref{lem:joint-holomorphicity} gives the joint regularity in
-\((b,\Delta)\) of part~(iv).
+and in Lemma~\ref{lem:fusion-injective} we identify the fusion set and the
+reflected set as the common roots of the fusion polynomials and of the torus norms
+of these two vectors.  In Proposition~\ref{prop:jantzen-vertex} we follow the torus
+form through the Jantzen filtration, and in Lemma~\ref{lem:joint-holomorphicity} we
+prove the joint regularity in \((b,\Delta)\) of part~(iv).
 
 \begin{lemma}[Intersection of primitive fusion and residue roots]\label{lem:fusion-injective}
 Let \(p,p'\geq2\) be coprime and \(0<r<p\), \(0<s<p'\).
@@ -1091,8 +1111,9 @@ on PBW length, using
 gives \(\psi(U(\Vir_-)w,M(c_\star,\nu))=0\).  Symmetry yields the other slot.
 \end{proof}
 
-Fix a fusion weight \(d\in\mathcal{F}_{p,p'}(r,s)\) and an orbit weight
-\(\mu\in\mathcal{O}_{p,p'}(r,s)\) at layer \(k_0\geq0\).  Identify \(M(c_\star,\mu+x)_N[[x]]\) with
+We now follow the torus form down the Jantzen filtration.  We fix a fusion weight
+\(d\in\mathcal{F}_{p,p'}(r,s)\) and an orbit weight
+\(\mu\in\mathcal{O}_{p,p'}(r,s)\) at layer \(k_0\geq0\).  We identify \(M(c_\star,\mu+x)_N[[x]]\) with
 \(\mathbb{C}[[x]]^{p(N)}\) via the PBW basis.  For \(i\geq0\), define the
 \(x\)-adic Jantzen lattice
 \begin{equation}\label{eq:x-adic-jantzen}
@@ -1152,7 +1173,7 @@ Proposition~\ref{prop:fusion-poly}(ii),
 \(\rho^{(0)}(w^\pm_{k_0+1},v_\mu)=0\).  Lemma~\ref{lem:ward-induction} gives
 \(J^1(c_\star,\mu)\subset\rad\rho^{(0)}\).
 
-Now assume~(i) holds for \(i-1\geq0\).  If \(a(x),b(x)\in\mathcal{J}^{(i)}\),
+Now we assume that~(i) holds for \(i-1\geq0\).  If \(a(x),b(x)\in\mathcal{J}^{(i)}\),
 then \(a(x),b(x)\in\mathcal{J}^{(i-1)}\) and
 \(a(0),b(0)\in J^i\subset\rad\rho^{(i-1)}\), so
 \[
@@ -1197,7 +1218,7 @@ Lemma~\ref{lem:ward-induction}, applied to the PBW descendants of
 \(\rho^{(i)}(w^{\epsilon'}_{k_0+i+1},J^i)=0\).  The second induction there gives
 \(\rho^{(i)}(J^{i+1},J^i)=0\), the inductive step for~(i).
 
-For~(ii), fix \(N\geq0\).  Since \(2\) is a unit in the discrete valuation
+For~(ii), we fix \(N\geq0\).  Since \(2\) is a unit in the discrete valuation
 ring \(\mathbb{C}[[x]]\), the nondegenerate symmetric matrix
 \(G_N(c_\star,\mu+x)\) is congruent over
 \(\mathrm{GL}_{p(N)}(\mathbb{C}[[x]])\) to a diagonal matrix.  Let
@@ -1208,7 +1229,7 @@ local Smith exponents and \(u_a(0)\neq0\).  Thus
 \(v_a(x)\in\mathcal{J}^{(e_a)}_N\), and for each \(i\geq0\) the vectors
 \(\{v_a(0):e_a=i\}\) project to a basis of \(J^i_N/J^{i+1}_N\) diagonalizing
 the nondegenerate \(i\)-th Jantzen form \(\bar B^i_N\) with diagonal
-entries \(u_a(0)\).  Computing the trace in this basis yields
+entries \(u_a(0)\).  When we compute the trace in this basis, we get
 \[
  F_N(c_\star,\mu+x,d)
  =\Tr\bigl((U^{\mathsf{T}}G_NU)^{-1}(U^{\mathsf{T}}\rho_NU)\bigr)
@@ -1245,7 +1266,7 @@ function \(F_N(c(b),\Delta,d(b))\in\mathbb{Q}(b,\Delta)\) is regular at
 \end{lemma}
 
 \begin{proof}
-Work in the Laurent-polynomial ring \(\mathbb{Q}[b,b^{-1},\Delta]\).  By the
+We work in the Laurent-polynomial ring \(\mathbb{Q}[b,b^{-1},\Delta]\).  By the
 Kac determinant formula,
 \[
  \det G_N(c(b),\Delta)
@@ -1364,8 +1385,8 @@ gives
 
 \section{The first-layer ratio and its values at minimal-model charges}\label{sec:cocycle}
 
-This section proves Theorem~\ref{thm:first-layer-ratio}, and then shows that
-the first-layer ratios specialize at \(b_\star\) to nonzero rationals, each
+We prove Theorem~\ref{thm:first-layer-ratio} and then show that the first-layer
+ratios specialize at \(b_\star\) to nonzero rationals, each
 the quotient of the Gamma products~\eqref{eq:psi-star} at the two ends of
 its arrow (Proposition~\ref{prop:bgg-cocycle}).
 
@@ -1373,13 +1394,14 @@ its arrow (Proposition~\ref{prop:bgg-cocycle}).
 The numerator and the denominator of \(c_{R,S}\) are derivatives along the
 diagonal of the two-weight pairing \(f_d(x_1,x_2)\) of \(\chi_{R,S}\) with
 itself.  This pairing is symmetric, and when one weight sits at the Kac weight
-it factors through fusion polynomials.  So its diagonal derivative is a
-derivative of \(P_{R,S}\) times a value of \(P_{R,S}\), and dividing the cases
-\(d=h_{2k+1,2m+1}(b)\) and \(d=0\) gives~\eqref{eq:box-formula}.  The
+it factors through fusion polynomials.  So its diagonal
+derivative is a derivative of \(P_{R,S}\) times a value of \(P_{R,S}\), and we
+obtain~\eqref{eq:box-formula} by dividing the cases \(d=h_{2k+1,2m+1}(b)\) and
+\(d=0\).  The
 factorization through \(\Psi_{2k+1,2m+1}\) then follows from
 \(\Gamma(z+1)=z\Gamma(z)\).
 
-Fix generic \(b\in\mathbb{C}^\times\), \(T=b^2\), \(R,S\geq1\), and
+We fix generic \(b\in\mathbb{C}^\times\), \(T=b^2\), \(R,S\geq1\), and
 \(0\leq k\leq R-1\), \(0\leq m\leq S-1\).  Let \(\mathcal{X}_{R,S}\in U(\Vir_-)_{RS}\)
 be the constant-coefficient PBW operator such that
 \(\chi_{R,S}(b)=\mathcal{X}_{R,S}v_{h_{R,S}(b)}\).  For any \(d\in\mathbb{C}\),
@@ -1405,8 +1427,8 @@ Lemma~\ref{lem:two-weight-ward} gives, for every
  =\rho_{h_{R,S}(b)+x_1,\,h_{R,S}(b);\,d}\bigl(v_{h_{R,S}(b)+x_1},\chi_{R,S}(b)\bigr)\,
   \rho_{h_{R,S}(b)+x_1,\,h_{R,-S}(b);\,d}\bigl(u,v_{h_{R,-S}(b)}\bigr).
 \end{multline*}
-Apply \eqref{eq:two-weight-sym} and Proposition~\ref{prop:fusion-poly}(ii)
-to the first factor, and substitute
+We apply~\eqref{eq:two-weight-sym} and then
+Proposition~\ref{prop:fusion-poly}(ii) to the first factor, and we substitute
 \(u=\mathcal{X}_{R,S}v_{h_{R,S}(b)+x_1}\).  This yields
 \[
  \begin{aligned}
@@ -1449,7 +1471,7 @@ Dividing \eqref{eq:f-diag-deriv} for \(d=h_{2k+1,2m+1}(b)\) by
  \end{aligned}
 \end{equation}
 
-To evaluate \eqref{eq:ratio-from-P}, rescale the momenta in
+To evaluate \eqref{eq:ratio-from-P}, we rescale the momenta in
 \eqref{eq:P-RS-def} by \(L_i:=b\Lambda_i\).  Then
 \(\Delta_1=(Q^2-L_1^2/T)/4\), and the chain rule gives
 \(\partial_{\Delta_1}=(-2T/L_1)\partial_{L_1}\).  Put \(L_{\mathrm{in}}:=RT+S\).
@@ -1490,8 +1512,9 @@ four quadrants partition \([1-R,R]\times[1-S,S]\setminus\{(-k,-m)\}\), and the
 total sign \((-1)^{2RS-1}\) and power of \(2b\) are independent of \((k,m)\).
 Dividing by the case \(k=m=0\) gives \eqref{eq:box-formula}.
 
-For the Gamma factorization \eqref{eq:gamma-potential}, cancel the common
-intersection between the two boxes in \eqref{eq:box-formula} in two steps:
+For the Gamma factorization \eqref{eq:gamma-potential}, we cancel the common part
+of the two rectangles in \eqref{eq:box-formula} (Figure~\ref{fig:rectangles}) in two
+steps:
 first shift \(e\) by \(m\) at fixed \(a\in[1-R,R]\), then shift \(a\) by \(k\)
 at fixed \(e\in[1-S+m,S+m]\).  This writes \eqref{eq:box-formula} as
 \begin{equation}\label{eq:two-step-box}
@@ -1628,16 +1651,16 @@ since each node has arrows to both nodes of the next layer
 
 \section{The Rocha--Caridi identity by telescoping along the diagram}\label{sec:telescoping}
 
-This section proves Theorem~\ref{thm:gen-rocha-caridi} and
+We prove Theorem~\ref{thm:gen-rocha-caridi} and
 Corollary~\ref{cor:collision-free}.  Lemma~\ref{lem:degenerate-quotient-t} is a
-two-term identity at one node \(\mu\) of the diagram with arrows to \(\nu_1\)
-and \(\nu_2\).  Its proof deforms the charge along the Kac curve of the arrow
-\(\mu\to\nu_1\), where the Verma module at \(\mu\) has a single proper
-submodule, and lets the deformation go to zero; the quotient
+two-term identity at one node \(\mu\) of the diagram with arrows to \(\nu_1\) and
+\(\nu_2\).  To prove it we deform the charge along the Kac curve of the arrow
+\(\mu\to\nu_1\), where the Verma module at \(\mu\) has a single proper submodule, and
+let the deformation go to zero; the quotient
 \(M(c_\star,\mu)/M(c_\star,\nu_1)\) then has length two, which brings in the
-trace at \(\nu_2\).  The proof of Theorem~\ref{thm:gen-rocha-caridi} rescales
-these identities by the ratios \(\Omega\) and sums them with alternating signs along
-a chain of nodes, in which the traces at the intermediate nodes cancel.
+trace at \(\nu_2\).  To prove Theorem~\ref{thm:gen-rocha-caridi} we rescale these identities by the
+ratios \(\Omega\) and sum them with alternating signs along a chain of nodes, in
+which the traces at the intermediate nodes cancel.
 
 \begin{lemma}[Two-term identity at a node]\label{lem:degenerate-quotient-t}
 Let \(b_\star^2=-p'/p\) (\(p,p'\geq2\) coprime), let
@@ -1673,7 +1696,7 @@ step (Step~3), so the trace over the quotient tends to the irreducible trace at
 \(\mu\) plus \(\Omega_{u,v}(\mu\to\nu_2)\) times the irreducible trace at
 \(\nu_2\) (Step~4).
 
-Set \(T_0:=b_\star^2=-p'/p\).  Let \(\delta\) be a formal deformation
+We set \(T_0:=b_\star^2=-p'/p\).  Let \(\delta\) be a formal deformation
 parameter, with \(T(\delta):=T_0+\delta\) and \(b(\delta):=\sqrt{T(\delta)}\) near
 \(b_\star\).  Put \(\Delta_1(\delta):=h_{R_1,S_1}(b(\delta))\),
 \(\Delta_2(\delta):=h_{R_2,S_2}(b(\delta))\), and
@@ -1681,7 +1704,7 @@ parameter, with \(T(\delta):=T_0+\delta\) and \(b(\delta):=\sqrt{T(\delta)}\) ne
 \(0\leq k<R_i\) and \(0\leq m<S_i\) for \(i=1,2\).
 
 \emph{Step 1: Generic-\(\delta\) splitting.}
-Fix generic \(\delta\neq0\) so that \(T(\delta)\) is irrational.  Then the module
+We fix generic \(\delta\neq0\), so that \(T(\delta)\) is irrational.  Then the module
 \(M\bigl(c(b(\delta)),\Delta_1(\delta)\bigr)\) has a unique proper nonzero
 submodule, generated by the singular vector \(\chi_{R_1,S_1}(b(\delta))\), which
 has weight \(h_{R_1,-S_1}(b(\delta))=\Delta_1(\delta)+R_1S_1\).  Denote its
@@ -1715,7 +1738,7 @@ generic \(\delta\neq0\),
 By Proposition~\ref{prop:fusion-poly}(i), \(\chi_{R_1,S_1}(b(\delta))\) specializes
 regularly to the nonzero singular vector \(\chi_{R_1,S_1}(b_\star)\), whose
 embedding is injective~\cite[the paragraph preceding Corollary~5.2]{IoharaKoga2011}.
-Complete its specialized descendants at level \(N\) to a basis of
+We complete its specialized descendants at level \(N\) to a basis of
 \(M(c_\star,\mu)_N\) and lift the complement as constant PBW families.  The
 full matrix is invertible modulo \(\delta\), hence over \(\mathbb{C}[[\delta]]\).
 Thus \(\mathcal{V}_N:=V_{R_1,S_1}(b(\delta))_N\) is free over \(\mathbb{C}[[\delta]]\) of
@@ -1794,7 +1817,7 @@ submodules of \(V_0\) are \(V_0\), \(L(c_\star,\nu_2)\) and \(0\), this forces
 \(J_\delta^2=0\).
 
 \emph{Step 4: Taking \(\delta\to0\).}
-Diagonalize \(\bar B_{V,\delta}\) by congruence on \(\mathcal{V}_N\) over
+We diagonalize \(\bar B_{V,\delta}\) by congruence on \(\mathcal{V}_N\) over
 \(\mathbb{C}[[\delta]]\):
 \[
  U(\delta)^{\mathsf{T}}\bar B_{V,\delta}U(\delta)
@@ -1875,9 +1898,8 @@ by \(\Omega_{u,v}(\lambda\to\mu)q^{\mu-\lambda}\) yields
  =\widetilde{\mathcal{F}}(\mu)-\widetilde{\mathcal{F}}(\nu_1)
 \end{equation}
 for every \(\mu\in\mathcal{O}_{p,p'}(r,s)\) with primitive children
-\(\{\nu_1,\nu_2\}\).  Apply \eqref{eq:scaled-two-term} along the alternating
-chain \(\mu_0:=\lambda\), \(\mu_1:=\mu^-_1\), \(\mu_2:=\mu^+_2\),
-\(\mu_3:=\mu^-_3\), \(\ldots\).  At step \(j\geq0\) choose
+\(\{\nu_1,\nu_2\}\).  We apply \eqref{eq:scaled-two-term} along the alternating chain \(\mu_0:=\lambda\), \(\mu_1:=\mu^-_1\), \(\mu_2:=\mu^+_2\),
+\(\mu_3:=\mu^-_3\), \(\ldots\).  At step \(j\geq0\) we choose
 \(\nu_2=\mu_{j+1}\); the other child is \(\nu_1=\mu^{\epsilon_j}_{j+1}\) with
 \(\epsilon_j=(-1)^j\):
 \[
@@ -1885,7 +1907,7 @@ chain \(\mu_0:=\lambda\), \(\mu_1:=\mu^-_1\), \(\mu_2:=\mu^+_2\),
  =\widetilde{\mathcal{F}}(\mu_j)-\widetilde{\mathcal{F}}(\mu^{(-1)^j}_{j+1})
  \qquad (j\geq0).
 \]
-Fix \(N\) and take \(K\) with \(\min(\ell^+_{K+1},\ell^-_{K+1})>N\).  The
+We fix \(N\) and take \(K\) with \(\min(\ell^+_{K+1},\ell^-_{K+1})>N\).  The
 alternating sum \(\sum_{j=0}^K(-1)^j\) leaves
 \(\widetilde{\mathcal{T}}(\lambda)+(-1)^K\widetilde{\mathcal{T}}(\mu_{K+1})\equiv
 \mathcal{T}^{\mathrm{irr}}_{c_\star,\lambda,d}(q)\) modulo \(q^{N+1}\) on the left
@@ -1944,7 +1966,7 @@ for that \(j\).
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{cor:collision-free}]
-By duality take \(d(b)=h_{1,2m+1}(b)\) with \(0\leq m<\min(s,p'-s)\).  The
+By duality we may take \(d(b)=h_{1,2m+1}(b)\) with \(0\leq m<\min(s,p'-s)\).  The
 residue multiplier \(\mathcal{R}_{R,S}(b,h_{1,2m+1}(b))\) vanishes identically
 unless \(S\leq m\) (for \(S>m\) the product in
 Definition~\ref{def:generic-residue} has the factor with indices \(1\) and

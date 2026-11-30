@@ -179,8 +179,7 @@ Ribault calls the large-weight limit the most important piece of the
 derivation of the recursion and notes that a complete derivation appears to
 be missing~\cite[\S4.3.4]{Ribault2026}; Zamolodchikov's argument uses
 semiclassical monodromy, a degree argument and a comparison at
-\(c=1\)~\cite{Zamolodchikov1987}.  Theorem~\ref{thm:large-delta} proves the
-limit: for every \(N\geq0\) and every
+\(c=1\)~\cite{Zamolodchikov1987}.  In Theorem~\ref{thm:large-delta} we prove the limit: for every \(N\geq0\) and every
 \((c,\Delta_1,\dots,\Delta_4)\in\mathbb C^5\),
 \[
  \lim_{\Delta\to\infty}H_N(c,\Delta,\Delta_1,\Delta_2,\Delta_3,\Delta_4)=\delta_{N,0}.
@@ -210,12 +209,11 @@ corners, and the factor that depends on \(c\) comes from the Weyl anomaly.
 Our proof obtains these factors in the Fock space, and the Gaussian
 determinant from a kernel on the same torus.
 
-The proof is a saddle-point computation.  Take
-\(c=1+24\eta^2>1\), real external weights and \(\Delta=\omega^2+\eta^2\) with
+The proof is a saddle-point computation.  We take \(c=1+24\eta^2>1\), real external
+weights and \(\Delta=\omega^2+\eta^2\) with
 \(\omega>0\).  The Feigin--Fuchs realization identifies the Verma module with a
 Fock space of oscillators \(u_m\), and the block pairs two solutions \(F\) of
-the Ward equations there.  After the rescaling
-\(u_m=\omega\sigma_m\), \(F=\exp(\omega^2S)\) with \(S\) a series in
+the Ward equations there.  When we rescale \(u_m=\omega\sigma_m\), \(F=\exp(\omega^2S)\) with \(S\) a series in
 \(\omega^{-1}\), so \(\omega^2\) plays the
 role of \(1/\hbar\), and as \(\omega\to\infty\) the coefficientwise Gaussian
 calculation of the pairing is centered at a saddle point
@@ -227,10 +225,10 @@ Section~\ref{sec:asymp}: the value at the saddle point
 the external weights (Lemma~\ref{lem:ext-exponents}) and in
 \(\eta^2=(c-1)/24\) (Lemma~\ref{lem:central-charge}).  The Gaussian
 calculation defines the last correction only through the Ward hierarchy.
-Lemma~\ref{lem:central-charge} evaluates it by a comparison at \(c=2\): the
+In Lemma~\ref{lem:central-charge} we evaluate it by a comparison at \(c=2\): the
 product of two Gaussian Ward solutions on two \(c=1\) Fock modules solves the
-\(c=2\) Ward equations exactly, and decomposing the tensor product into
-\(c=2\) Verma modules gives an identity that determines the exponent.
+\(c=2\) Ward equations exactly, and when we decompose the tensor product into \(c=2\)
+Verma modules, we get an identity that determines the exponent.
 Lemma~\ref{lem:fock-verma}(iii) extends the limit to complex parameters.
 
 Be\c{s}ken--Datta--Kraus obtain the leading exponential \((16q)^\Delta\)
@@ -243,10 +241,9 @@ Sun and Sun prove that the normalized sphere block is analytic in \(z\) for
 external momenta \cite[Theorem~1.2]{GhosalRemySunSun2022}; their theorem gives
 no large-\(\Delta\) limit.
 
-Section~\ref{sec:setup} fixes definitions and normalizations, and
-Section~\ref{sec:asymp} proves the limit.  Appendix~\ref{app:gaussian}
-contains the finite-sum bookkeeping for the Gaussian calculation of
-Proposition~\ref{prop:gaussian-limit}.
+In Section~\ref{sec:setup} we fix definitions and normalizations, and in
+Section~\ref{sec:asymp} we prove the limit.  Appendix~\ref{app:gaussian} contains the
+finite sums of the Gaussian calculation of Proposition~\ref{prop:gaussian-limit}.
 
 \section{Definitions and normalizations}\label{sec:setup}
 
@@ -371,8 +368,7 @@ over the common denominator \(\det G_N(c,\Delta)\) with polynomial numerator
 
 Since \(\mathcal B=\widetilde\Phi H\), the theorem says that
 \((16q/z)^{-\Delta}\mathcal B\) tends to \((16q/z)^{-\Delta}\widetilde\Phi\),
-which does not depend on \(\Delta\).  The proof obtains this limit as a product
-of four factors.  With \(z=z(q)\) and \(\theta_4^4=(1-z)\theta_3^4\),
+which does not depend on \(\Delta\).  We obtain this limit as a product of four factors.  With \(z=z(q)\) and \(\theta_4^4=(1-z)\theta_3^4\),
 \[
  \widetilde\Phi
  =\Bigl(\frac{16q}{z}\Bigr)^{\Delta-\frac{c-1}{24}}
@@ -384,15 +380,15 @@ In the order written, the factors are the value at the saddle point
 (Lemma~\ref{lem:saddle}), the Gaussian determinant
 (Lemma~\ref{lem:bergman-det}), the terms linear in the external weights
 (Lemma~\ref{lem:ext-exponents}) and the term linear in
-\(\eta^2=(c-1)/24\) (Lemma~\ref{lem:central-charge}).  The proof of the
-theorem at the end of the section multiplies them.
+\(\eta^2=(c-1)/24\) (Lemma~\ref{lem:central-charge}).  At the end of the section we multiply them.
 
 \subsection{Fock--Verma equivalence and the \texorpdfstring{\(\omega^{-1}\)}{1/omega}-expansion}
 
-Parameterize \(c=1+24\eta^2\) and \(\Delta=\omega^2+\eta^2\) with
+We first move the problem to a Fock space, where the block is a pairing of two solutions of the Ward equations.  We parameterize \(c=1+24\eta^2\) and
+\(\Delta=\omega^2+\eta^2\) with
 \(\eta,\omega\in\mathbb R_{>0}\).  The polynomial Fock space
 \(\mathcal F_{\eta,\omega}=\mathbb C[u_1,u_2,\dots]\) is graded by
-\(\deg u_m=m\).  Index the monomials \(u^\alpha=\prod_m u_m^{\alpha_m}\) by
+\(\deg u_m=m\).  We index the monomials \(u^\alpha=\prod_m u_m^{\alpha_m}\) by
 \(\alpha=(\alpha_1,\alpha_2,\dots)\).  For polynomials
 \(A(\bar u)=\sum_\alpha A_\alpha\bar u^\alpha\) and
 \(B(u)=\sum_\alpha B_\alpha u^\alpha\) in two sets of variables, define the
@@ -482,6 +478,9 @@ Zariski-dense real open set \(\{c>1,\ \Delta_i\in\mathbb R\}\) forces every
 coefficient of \(\Delta^d\) (\(d\geq d_N\)) in \(P_N\) to vanish
 identically as a polynomial in \((c,\Delta_1,\dots,\Delta_4)\).
 \end{proof}
+
+As \(\omega\to\infty\) the solution \(F\) is the exponential of \(\omega^2\) times a
+series in \(\omega^{-1}\).  We need its first three terms.
 
 \begin{lemma}[Oscillator expansion in \(\omega^{-1}\)]
 \label{lem:lambda-expansion}
@@ -591,6 +590,8 @@ uniqueness gives the stated decomposition and \(\iota\)-evenness of
 \(S^{(2)}\).
 \end{proof}
 
+We can now expand the pairing around its saddle point.
+
 \begin{proposition}[Gaussian form of the large-\(\omega\) limit]\label{prop:gaussian-limit}
 In the setting of Lemma~\ref{lem:lambda-expansion}, the function
   \(-2\sum_m m z^{-m}\sigma_m\bar\sigma_m+S^{(0)}(\sigma)+\widetilde S^{(0)}(\bar\sigma)\),
@@ -621,7 +622,7 @@ first gives \(\mathcal I_0\), the second vanishes by the parity of
 of this is algebraic modulo \(z^{N+1}\); Appendix~\ref{app:gaussian} checks
 that every sum that occurs is finite.
 
-Fix \(N\geq0\).  We work algebraically in the ring
+We fix \(N\geq0\) and work algebraically in the ring
 \(\mathbb C[[z]]/(z^{N+1})\).  Let \(D=\mathrm{diag}(1,\dots,N)\).  The
 unperturbed negative Hessian is
 \(Q_0=\bigl(\begin{smallmatrix}0&2D\\2D&0\end{smallmatrix}\bigr)\).  By Lemma~\ref{lem:fock-verma}(ii), the
@@ -709,16 +710,15 @@ from~\eqref{eq:universal-limit} and the Gaussian evaluations above.  Since
 The substitution \(p=p(w)=4w/(1+w)^2\) maps the unit disc \(|w|<1\) onto the
 plane cut along \([1,\infty)\) and satisfies \(p(w)=p(1/w)\).  In the
 coefficients \(t_n\) it introduces, the quadratic part of \(S^{(0)}\) becomes
-diagonal (Lemma~\ref{lem:saddle}(ii)).  The saddle point is then obtained by
-comparing the positive and negative powers of \(w\) in a function that is
-symmetric under \(w\leftrightarrow1/w\); this splitting is the Wiener--Hopf
-step~\eqref{eq:wh-identity}.  Lemma~\ref{lem:bergman-det} computes the
-Gaussian determinant from a kernel \(W(x_1,x_2)\) built from the Gaussian
+diagonal (Lemma~\ref{lem:saddle}(ii)).  We then obtain the saddle point by comparing the positive and
+negative powers of \(w\) in a function that is symmetric under
+\(w\leftrightarrow1/w\); this splitting is the Wiener--Hopf
+step~\eqref{eq:wh-identity}.  In Lemma~\ref{lem:bergman-det} we compute the Gaussian
+determinant from a kernel \(W(x_1,x_2)\) built from the Gaussian
 covariance.  After multiplication by \(Y(x_1)Y(x_2)\), where
 \(Y(x)^2=x(x-z)(x-1)\), this kernel becomes a rational function with a double
 pole on the diagonal, so \(W\) is a symmetric kernel on the elliptic curve
-\(Y^2=x(x-z)(x-1)\) of the type of the Bergman kernel.  The determinant is
-read off from its regularized diagonal.  Figure~\ref{fig:x-plane} shows the
+\(Y^2=x(x-z)(x-1)\) of the type of the Bergman kernel.  We read the determinant off its regularized diagonal.  Figure~\ref{fig:x-plane} shows the
 regions of the \(x\)-plane that the two lemmas use.
 
 \begin{figure}[ht]
@@ -891,20 +891,20 @@ As formal power series in \(z\),
 \end{lemma}
 
 \begin{proof}
-The proof assembles the Gaussian covariance into a kernel \(W(x_1,x_2)\).
-Steps~1 and~2 show that, coefficientwise in \(z\), \(Y(x_1)W(x_1,x_2)\)
+We assemble the Gaussian covariance into a kernel \(W(x_1,x_2)\).  In Steps~1
+and~2 we show that, coefficientwise in \(z\), \(Y(x_1)W(x_1,x_2)\)
 continues to a meromorphic function of \(x_1\) on \(\mathbb P^1\) whose only
 pole is at \(x_1=x_2\), with principal part
 \(Y(x_2)/(x_1-x_2)^2+Y'(x_2)/(x_1-x_2)\); with the symmetry of \(W\),
-Liouville's theorem then determines \(W\) up to one series \(C(z)\).  Step~3
-fixes \(C(z)\) by a zero-mode condition and obtains \(z\) times the
-logarithmic derivative of the determinant as the sum of the residues of
+Liouville's theorem then determines \(W\) up to one series \(C(z)\).  In Step~3 we fix
+\(C(z)\) by a zero-mode condition and obtain \(z\) times the logarithmic derivative
+of the determinant as the sum of the residues of
 \(\frac x2W_{\mathrm{no}}(x,x)\) at \(x=0\) and \(x=z\)
 (Figure~\ref{fig:x-plane}).  The first paragraph and the bounds in
 Steps~1 and~2 make every series converge coefficientwise in \(z\), so that
 these arguments apply.
 
-Set \(D=\mathrm{diag}(1,2,\dots)\), \(B^{(z)}_{m,n}=z^{m+n}B_{m,n}\),
+We set \(D=\mathrm{diag}(1,2,\dots)\), \(B^{(z)}_{m,n}=z^{m+n}B_{m,n}\),
 \(M_1=D^{-1}B^{(z)}\) and \(M_2=D^{-1}B\), and form the formal Neumann series
 \(K_{12}:=\sum_{r\geq0}(M_1M_2)^r\) and \(K_{21}:=\sum_{r\geq0}(M_2M_1)^r\) in
 \(M_\infty(\mathbb Q[[z]])\); we work coefficientwise in \(z\).  Since
@@ -986,7 +986,7 @@ Fix \(0<|x_2|<1\) and use \(D+BK_{12}M_1=DK_{21}\) and \(BK_{12}=DK_{21}M_2\):
   \(x_1=\infty\).
 \end{itemize}
 Put \(Y(x):=\sqrt{x(x-z)(x-1)}\), so that \(Y(x)\sim x^{3/2}\) at \(\infty\).
-Multiply the inner patch by \(\sqrt{x_1-1}\), which is holomorphic on
+We multiply the inner patch by \(\sqrt{x_1-1}\), which is holomorphic on
 \(|x_1|<1\), and the outer patch by \(\sqrt{1-z/x_1}\), coefficientwise in
 \(z\), with consistent branch choice.  Then each coefficient
 \([z^j](Y(x_1)W(x_1,x_2))\) extends to a single-valued meromorphic function on
@@ -1103,17 +1103,15 @@ One has
 The series \(\Phi_c^{\mathrm{raw}}\) is defined through the solutions
 \(S^{(1)}_c\) and \(S^{(2)}_c\) of the Ward hierarchy, which are not known in
 closed form.  We obtain it by computing one quantity at \(c=2\) in two ways.
-Step~1 decomposes the tensor product of two \(c=1\) Fock modules into \(c=2\)
+In Step~1 we decompose the tensor product of two \(c=1\) Fock modules into \(c=2\)
 Verma modules; the product of two Gaussian Ward solutions then becomes a sum of
-\(c=2\) blocks with coefficients \(c_n(\omega^2)\).  Steps~2 and~3 compute the
-limits of these coefficients as \(\omega\to\infty\).  Step~2 builds the
-large-\(\omega\) primaries from states of the neutral boson by an operator
-\(U(W)\), and in Step~3 the adjoint \(U(W)^\dagger\) acts on the boson current
-as a conformal map, which makes the limit explicit.  Step~4 applies
-Proposition~\ref{prop:gaussian-limit} at \(c=2\) to each block and solves for
-\(\Phi_c^{\mathrm{raw}}\).
+\(c=2\) blocks with coefficients \(c_n(\omega^2)\).  In Steps~2 and~3 we compute the limits of these coefficients as
+\(\omega\to\infty\).  In Step~2 we build the large-\(\omega\) primaries from states of
+the neutral boson by an operator \(U(W)\), and in Step~3 the adjoint \(U(W)^\dagger\) acts on the boson current
+as a conformal map, which makes the limit explicit.  In Step~4 we apply Proposition~\ref{prop:gaussian-limit}
+at \(c=2\) to each block and solve for \(\Phi_c^{\mathrm{raw}}\).
 
-Consider the unitary tensor product
+We consider the unitary tensor product
 \(\mathcal H_\omega:=\mathcal F_{0,\omega}^{(1)}\otimes\mathcal F_{0,0}^{(2)}\)
 of two \(c=1\) Fock modules.  The first has oscillators \(v_m\) and weight
 \(\omega^2\), \(\omega>0\); the second has oscillators \(u_m\) and weight
@@ -1202,8 +1200,8 @@ In the pairing \(\langle P_w,F_1F_2\rangle\), each monomial in
 \(\overline{W_m}=i\bar v_m/\omega\) paired against the charged Gaussian
 \(F_1(v)\) evaluates by Wick's theorem to the product of saddle means
 \(W_{*,m}:=\frac{iA_m}{2m}=\frac{1}{m\cdot 4^m}\binom{2m}{m}\in\mathbb R\)
-plus \(O(\omega^{-2})\) from quadratic contractions.  Take the adjoint of
-\(U(W)\) level by level for real \(W\) and evaluate at \(W_*\).  Then
+plus \(O(\omega^{-2})\) from quadratic contractions.  We take the adjoint of \(U(W)\) level by level for real \(W\) and evaluate at
+\(W_*\).  Then
 \[
  c_n^\infty:=\lim_{\omega\to\infty}c_n(\omega^2)
  =\bigl\|\bigl(U(W_*)^\dagger F_2\bigr)_n\bigr\|_{\mathcal F^{(2)}}^2.
@@ -1263,8 +1261,7 @@ Computing its level-\(n\) Fock norm squared from~\eqref{eq:fock-ip} gives
   =\prod_{m=1}^\infty(1-q^{2m})^{-1/2}.
 \end{align*}
 
-\emph{Step 4 (Matching~\eqref{eq:c2-decomp}).}  Divide~\eqref{eq:c2-decomp}
-by \((16q/z)^{\omega^2}\) and take the limit \(\omega\to\infty\)
+\emph{Step 4 (Matching~\eqref{eq:c2-decomp}).}  We divide~\eqref{eq:c2-decomp} by \((16q/z)^{\omega^2}\) and take the limit \(\omega\to\infty\)
 coefficientwise; at order \(z^N\) the sum has \(0\leq n\leq N\).  By
 Lemma~\ref{lem:lambda-expansion}, Proposition~\ref{prop:gaussian-limit} and Lemmas~\ref{lem:saddle}--\ref{lem:ext-exponents}, at \(c=2\)
 (\(\eta^2=\frac{1}{24}\), \(\Delta_j-\frac{1}{16}=\frac{1}{16}\)):
@@ -1307,7 +1304,7 @@ Lemmas~\ref{lem:saddle}--\ref{lem:central-charge} with
   \theta_3^{\frac{c-1}{2}-4(\Delta_1+\Delta_2+\Delta_3+\Delta_4)}\\
  &=\Bigl(\frac{16q}{z}\Bigr)^{-\Delta}\widetilde\Phi(c,\Delta,\Delta_i;q(z)).
 \end{align*}
-Divide by the \(\Delta\)-independent last expression and use
+We divide by the \(\Delta\)-independent last expression and use
 \(\mathcal B=\widetilde\Phi H\) from~\eqref{eq:H-def}.  This gives
 \(\lim_{\Delta\to\infty}H_N=\delta_{N,0}\) for every \(N\geq0\), and
 Lemma~\ref{lem:fock-verma}(iii) extends the limit to all
@@ -1337,7 +1334,7 @@ also~\cite[(2.13)]{IorgovLisovyyTykhyy2013}.
 \appendix
 \section{Finite sums in the Gaussian calculation}\label{app:gaussian}
 
-This appendix gives the finiteness statements used in the proof of
+We prove the finiteness statements used in the proof of
 Proposition~\ref{prop:gaussian-limit}, in the notation of that proof: \(N\geq0\)
 is fixed, all computations take place in \(\mathbb C[[z]]/(z^{N+1})\),
 \(D=\mathrm{diag}(1,\dots,N)\), \(M_1=D^{-1}B^{(z)}\) and \(M_2=D^{-1}B\).
@@ -1373,7 +1370,7 @@ shifts and \(\omega^{-1}\)-extractions therefore take place in
 
 \section{Generating-function identities}\label{app:gf}
 
-This appendix verifies the identities left to it in the proofs of
+We verify the identities left to this appendix in the proofs of
 Lemmas~\ref{lem:saddle}(i) and~\ref{lem:ext-exponents}.  Put
 \(s_1=\sqrt{1-p}\), \(s_2=\sqrt{1-y}\) and \(s_3=\sqrt{1-x}\), so that
 \(A(p)=-2i(s_1^{-1}-1)\), \(B(p,y)=-py/(2s_1s_2(s_1+s_2)^2)\) and
