@@ -474,9 +474,9 @@ embedding diagram, \(D\) layers apart, the leading part of the chains in
 \(b-b_\star\) is a rational function of the rescaled weight with \(D\) simple
 poles.  Regularity makes it vanish to order \(D\) at infinity, so it is known up
 to one constant, the top coefficient.  The values that go with derivatives follow
-by cutting the chains: the differences in their denominators telescope separately
-over the nodes of the two parities, and the two sums give a recursion that the
-hypergeometric coefficients solve.
+by cutting the chains: the link factors in their denominators are differences, whose
+sums telescope separately over the nodes of the two parities, and the two sums give
+a recursion that the hypergeometric coefficients solve.
 
 \subsection{Related work}
 
@@ -2238,11 +2238,10 @@ Proposition~\ref{prop:top-ratios} we compare the top values along a chain, by
 evaluating $\operatorname{Lead}_{\theta\to\mu}$ at one point.  In
 Lemma~\ref{lem:diagonal-values} we express the diagonal values through positions
 alone, and in Theorem~\ref{thm:diagonal} we compute them by cutting the chains.
-The denominators of a chain are then the differences
-$\pi_{\nu_{i+1}}-\pi_{\nu_{i-1}}$ between nodes two steps apart.  They telescope
-separately over the even-numbered and over the odd-numbered nodes of the chain,
-and this gives two cutting identities in place of the one of
-Lemma~\ref{lem:cutting}.
+The link factors in the normalized denominator of a chain are the differences
+$\pi_{\nu_{i+1}}-\pi_{\nu_{i-1}}$ between nodes two steps apart.  Their sums in the
+cutting identity telescope separately over the two parities, and this gives two
+cutting identities in place of the one of Lemma~\ref{lem:cutting}.
 
 \begin{lemma}[Labels between nodes]\label{lem:node-labels}
 \begin{enumerate}
@@ -2556,9 +2555,9 @@ that is, $\sum_if_{2i}(l,D)x^i={}_2F_1(-n,-n-l;1-D-l;x)$.
 \end{theorem}
 
 Lemma~\ref{lem:cutting} cuts a chain at every link at once.  On the diagonal we
-can do better, because the normalized coefficients $\hat{\mathfrak r}_\psi$ have
-the denominators $\pi_{\nu_{i+1}}-\pi_{\nu_{i-1}}$ and the nodes of a chain
-alternate in parity.  The sum of these differences over the nodes $\nu_i$ of one
+can do better, because the link factors in the denominator of the normalized
+coefficient $\hat{\mathfrak r}_\psi$ are the differences
+$\pi_{\nu_{i+1}}-\pi_{\nu_{i-1}}$, and the nodes of a chain alternate in parity.  The sum of these differences over the nodes $\nu_i$ of one
 parity telescopes by itself, so there are two cutting identities: one cuts the
 chains at the nodes of the parity of $\nu$, the other at the nodes of the other
 parity.  On the diagonal a cut contributes only at the two nodes of the layer
