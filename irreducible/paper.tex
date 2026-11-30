@@ -76,7 +76,7 @@ traces in minimal models}
 \author{Leslie P. Polzer}
 \newcommand{\authoraffiliation}{Independent Researcher}
 \newcommand{\authoremail}{polzer@fastmail.com}
-\date{November 29, 2026}
+\date{November 30, 2026}
 
 \makeatletter
 \renewcommand{\section}{%
@@ -194,23 +194,74 @@ minimal-model fusion of the weight \(\lambda\) with itself, that is
 \(0\leq m<\min(s,p'-s)\).  All Verma coefficients are regular at \(\lambda\)
 exactly when \(d\) lies in a larger set, which also contains the reflected
 weights \(h_{2k+1,-(2m+1)}(b_\star)\) (Theorem~\ref{thm:descent-regularity}).
-For the fusion weights, Theorem~\ref{thm:gen-rocha-caridi} writes the trace
-as an alternating sum of Verma blocks over the weights of the embedding
-diagram, as in the Rocha--Caridi character formula, with a nonzero rational
-weight in front of each block.  The block at the weight \(\mu\) of the
-diagram is weighted by \(\Psi^\star(\mu)/\Psi^\star(\lambda)\), where
-\(\Psi^\star\) is an explicit product of Gamma values at the Coulomb-gas
-momentum of the weight~\eqref{eq:psi-star}.  For an arrow \(\alpha\to\beta\) of
-the diagram, the quotient \(\Psi^\star(\beta)/\Psi^\star(\alpha)\) is the ratio of the \(\Delta\)-derivatives of the torus form
-and of the Shapovalov form on the singular vector of that arrow, taken at
-fixed \(c\) and \(d\) with the PBW coefficients of the singular vector held
-fixed.  Theorem~\ref{thm:first-layer-ratio} gives this ratio at generic
-charge as a quotient of two products of linear forms in \(b^2\), and
-Proposition~\ref{prop:bgg-cocycle} identifies it at \(b_\star\) with the
-quotient of the two Gamma products, a nonzero rational number.  At \(d=0\)
-every weight is \(1\), and the formula is the Rocha--Caridi formula.
-With the confluence formula for the Verma blocks, the identity computes
-every coefficient of the trace by a finite algebraic calculation.
+
+Let \(d\) be a fusion weight.  Write \(|\mu|\) for the layer of a node \(\mu\)
+of the embedding diagram of \(M(c_\star,\lambda)\), with \(|\lambda|=0\)
+(Figure~\ref{fig:braided}), and
+\(\mathcal F^{\mathrm{Verma}}_{c_\star,\mu,d}(q)=\sum_NF_N(c_\star,\mu,d)q^N\) for the
+Verma block at \(\mu\) without its leading power of \(q\).  The main result,
+Theorem~\ref{thm:gen-rocha-caridi}, is the identity
+\[
+ \Tr_{L(c_\star,\lambda)}\bigl(q^{L_0-\lambda}V_d(1)\bigr)
+ =\sum_\mu(-1)^{|\mu|}\,\frac{\Psi^\star(\mu)}{\Psi^\star(\lambda)}\,
+ q^{\mu-\lambda}\,\mathcal F^{\mathrm{Verma}}_{c_\star,\mu,d}(q),
+\]
+summed over all nodes \(\mu\), where \(\Psi^\star(\mu)\) is an explicit product of Gamma
+values at the Coulomb-gas momentum of \(\mu\)~\eqref{eq:psi-star}.  The quotients
+\(\Omega(\lambda\to\mu)=\Psi^\star(\mu)/\Psi^\star(\lambda)\) are nonzero rational
+numbers.  At \(d=0\) they all equal \(1\), and the identity is the Rocha--Caridi
+formula.  With the confluence formula for the Verma blocks, it computes every
+coefficient of the trace by a finite algebraic calculation.
+
+\emph{Where the signs come from.}  They arise as for characters.  The Verma
+module \(M(c_\star,\lambda)\) has one composition factor \(L(c_\star,\nu)\) for
+each node \(\nu\).  It lies in the Jantzen layer \(|\nu|\), where the Shapovalov
+form vanishes to order \(|\nu|\) at \(\Delta=\lambda\).  For a fusion weight the
+torus form vanishes there to at least the same order.  In the trace
+\(F_N=\Tr(G_N^{-1}\rho_N)\) these zeros cancel, and the factor \(L(c_\star,\nu)\)
+contributes its own trace times the ratio of the coefficients of
+\((\Delta-\lambda)^{|\nu|}\) in the two forms on its highest-weight vector
+(Proposition~\ref{prop:jantzen-vertex}).  This ratio turns out to be
+\(\Omega(\lambda\to\nu)\), so
+\[
+ \mathcal F^{\mathrm{Verma}}_{c_\star,\lambda,d}(q)
+ =\sum_\nu\Omega(\lambda\to\nu)\,q^{\nu-\lambda}\,
+ \Tr_{L(c_\star,\nu)}\bigl(q^{L_0-\nu}V_d(1)\bigr).
+\]
+The same holds with any node \(\mu\) in place of \(\lambda\), where \(\nu\) runs
+over \(\mu\) and the nodes below it.  Since
+\(\Omega(\lambda\to\mu)\Omega(\mu\to\nu)=\Omega(\lambda\to\nu)\), multiplying the
+identity at \(\mu\) by \(\Omega(\lambda\to\mu)q^{\mu-\lambda}\) removes all
+coefficients: it becomes
+\(\widetilde{\mathcal F}(\mu)=\sum_{\nu}\widetilde{\mathcal T}(\nu)\) for the rescaled
+blocks and traces.  The inverse of this system has the coefficients
+\((-1)^{|\nu|-|\mu|}\), because between two nodes that are \(n\geq1\) layers
+apart there is one node at either end and there are two on each layer in between,
+and \(1-2+2-\cdots+(-1)^n=0\).
+
+We can compute directly only the ratio on the first layer.  The proof therefore
+goes the other way.  It deforms the central charge along the Kac
+curve of one arrow of the diagram, which gives two-term identities whose
+coefficients are first-layer ratios (Lemma~\ref{lem:degenerate-quotient-t}), and
+these telescope to the main identity.  The expansion of the Verma block above,
+with the ratios on all layers, follows from it
+(Theorem~\ref{thm:gen-rocha-caridi}(c)).
+
+\emph{Where the Gamma values come from.}  For an arrow \(\alpha\to\beta\) of label
+\((R,S)\), the first-layer ratio is the ratio of the \(\Delta\)-derivatives of the
+torus form and of the Shapovalov form on the singular vector of the arrow, taken at
+fixed \(c\) and \(d\) with the PBW coefficients of the singular vector held fixed.
+Theorem~\ref{thm:first-layer-ratio} computes it at generic charge: with \(T=b^2\)
+it is the product of the linear forms \(aT+e\) over the rectangle
+\([1-R,R]\times[1-S,S]\) shifted by \((k,m)\), divided by the product over the
+rectangle itself, with the zero factor left out in both.  The common part of the
+two rectangles cancels.  What remains are products over \(k+m\) pairs of opposite
+border lines, each a product over an arithmetic progression and hence, by
+\(\Gamma(z+1)=z\Gamma(z)\), a quotient of Gamma values.  The arguments depend on
+\((R,S)\) only through the momenta of \(\alpha\) and \(\beta\), so the ratio
+has the form \(\Psi^\star(\beta)/\Psi^\star(\alpha)\)
+(Proposition~\ref{prop:bgg-cocycle}), and a product of ratios along a path in the
+diagram depends only on the ends of the path.
 
 In the Ising model at \(\lambda=\tfrac1{16}\), \(d=\tfrac12\) and in the
 Lee--Yang model at \(\lambda=d=-\tfrac15\), the inserted field has a singular
@@ -248,152 +299,86 @@ what the paper leaves open.
 
 \section{Verma modules, torus forms, and results from the companion paper}\label{sec:recall}
 
-This section fixes notation and collects the results of~\cite{PolzerColliding2026}
-used below.  Every numbered statement in it is quoted
-from~\cite{PolzerColliding2026}, where it is proved; the heading gives its
-number there.
+This section fixes notation and states, without proofs, the results
+of~\cite{PolzerColliding2026} used below; each heading gives the number there.
 
-\begin{definition}[Virasoro Verma module~{\cite[Definition~2.1]{PolzerColliding2026}}]
-The Virasoro algebra has generators \(L_n\) (\(n\in\mathbb Z\)) and central
-element \(C\), with
-\([L_m,L_n]=(m-n)L_{m+n}+\frac{C}{12}(m^3-m)\delta_{m+n,0}\).
-The Verma module \(M(c,\Delta)\) is generated by \(\lvert\Delta\rangle\) with
-\(L_0\lvert\Delta\rangle=\Delta\lvert\Delta\rangle\),
-\(L_n\lvert\Delta\rangle=0\) (\(n>0\)), on which \(C\) acts by the central
-charge \(c\in\mathbb C\).
-For a partition \(Y=(y_1\geq\cdots\geq y_\ell)\), set
-\(L_{-Y}=L_{-y_1}\cdots L_{-y_\ell}\), \(|Y|=\sum_i y_i\), and
-\(\ell(Y)=\ell\).  Write \(\langle\Delta|\) for the linear functional on
-\(M(c,\Delta)\) that maps \(\lvert\Delta\rangle\) to \(1\) and vanishes on
-all positive levels, and \(\omega\) for the anti-involution of the enveloping
-algebra with \(\omega(L_n)=L_{-n}\).  The \emph{Shapovalov form} is the
-symmetric bilinear form
-\(\langle x\lvert\Delta\rangle,y\lvert\Delta\rangle\rangle
-=\langle\Delta|\omega(x)y|\Delta\rangle\) on \(M(c,\Delta)\).
-\end{definition}
-
-\begin{definition}[Shapovalov and torus matrices~{\cite[Definition~2.2]{PolzerColliding2026}}]\label{def:matrices}
-At level \(N\), for partitions \(|Y|=|Y'|=N\) and \(L_Y=L_{y_\ell}\cdots L_{y_1}\), let
+\begin{definition}[Shapovalov and torus matrices~{\cite[Definitions~2.1 and~2.2]{PolzerColliding2026}}]\label{def:matrices}
+Let \(M(c,\Delta)\) be the Verma module of the Virasoro algebra,
+\([L_m,L_n]=(m-n)L_{m+n}+\frac{c}{12}(m^3-m)\delta_{m+n,0}\), with highest-weight
+vector \(\lvert\Delta\rangle\), \(L_0\lvert\Delta\rangle=\Delta\lvert\Delta\rangle\).
+Its level-\(N\) subspace has the PBW (Poincar\'e--Birkhoff--Witt) basis
+\(L_{-Y}\lvert\Delta\rangle=L_{-y_1}\cdots L_{-y_\ell}\lvert\Delta\rangle\), where
+\(Y=(y_1\geq\cdots\geq y_\ell)\) is a partition of \(N\); put
+\(L_Y=L_{y_\ell}\cdots L_{y_1}\).  Let \(\langle\Delta|\) be the
+functional with \(\langle\Delta|\Delta\rangle=1\) that vanishes on positive
+levels, and \(\omega\) the anti-involution with \(\omega(L_n)=L_{-n}\).  The
+\emph{Shapovalov form} pairs \(x\lvert\Delta\rangle\) with
+\(y\lvert\Delta\rangle\) to \(\langle\Delta|\omega(x)y|\Delta\rangle\).  Let
+\(V_d(z)\) be a primary field of weight \(d\) with
+\(\langle\Delta|V_d(z)|\Delta\rangle=z^{-d}\).  The matrices
 \[
  G_N(c,\Delta)_{Y,Y'}=\langle\Delta|L_YL_{-Y'}|\Delta\rangle,
  \qquad
  \rho_N(c,\Delta,d)_{Y,Y'}=\langle\Delta|L_YV_d(1)L_{-Y'}|\Delta\rangle,
 \]
-where \(V_d(z)\) is primary with \(\langle\Delta|V_d(z)|\Delta\rangle=z^{-d}\).
-Thus \(G_N\) is the Gram matrix of the Shapovalov form at level \(N\).  The
-matrix \(\rho_N\) is computed from the primary Ward identity, as in the proof of~\cite[Lemma~2.4]{PolzerColliding2026};
-Lemma~\ref{lem:two-weight-ward} gives the defining property of the
-underlying bilinear form, which we call the \emph{torus form}.  Whenever \(G_N\) is invertible, put
-\(F_N(c,\Delta,d)=\sum_{|Y|=|Y'|=N}(G_N(c,\Delta)^{-1})_{Y,Y'}\rho_N(c,\Delta,d)_{Y,Y'}\).
+for partitions \(Y,Y'\) of \(N\), are the Gram matrices of the Shapovalov form and of the \emph{torus form}, which
+the primary Ward identity determines (Lemma~\ref{lem:two-weight-ward}).  Where
+\(G_N\) is invertible, put
+\(F_N(c,\Delta,d)=\sum_{Y,Y'}(G_N(c,\Delta)^{-1})_{Y,Y'}\rho_N(c,\Delta,d)_{Y,Y'}\).
 \end{definition}
 
-\begin{definition}[Eta-reduced block~{\cite[Definition~2.3]{PolzerColliding2026}}]\label{def:eta-reduced}
-The torus one-point block is
-\(q^{\Delta-c/24}\mathcal F^{\mathrm{Verma}}_{c,\Delta,d}(q)\), where
+\begin{definition}[Verma block and its eta-reduced coefficients~{\cite[Definition~2.3]{PolzerColliding2026}}]\label{def:eta-reduced}
+The torus one-point block is \(q^{\Delta-c/24}\) times
 \(\mathcal F^{\mathrm{Verma}}_{c,\Delta,d}(q)=\sum_{N\geq0}F_N(c,\Delta,d)q^N\).
-Set \(\phi(q)=\prod_{m\geq1}(1-q^m)=\sum_{j\geq0}\eta_jq^j\) and define the
-eta-reduced series
-\(H_\Delta^{(c)}(d\mid q)=\phi(q)\,\mathcal F^{\mathrm{Verma}}_{c,\Delta,d}(q)\).
-The coefficient of \(q^N\) in \(H_\Delta^{(c)}\) is \(H_N=\sum_{j=0}^N\eta_jF_{N-j}\),
-with \(\eta_0=1\) and \(\eta_1=\eta_2=-1\).
+With \(\phi(q)=\prod_{m\geq1}(1-q^m)=\sum_{j\geq0}\eta_jq^j\), its eta-reduced
+coefficients are \(H_N=\sum_{j=0}^N\eta_jF_{N-j}\), so \(H_0=1\).
 \end{definition}
 
-\begin{remark}[Terminology and notation]\label{rem:notation}
-We call \(\Delta\) the \emph{internal weight} and \(d\) the \emph{external
-weight}.  The \(L_0\)-offset \(N\) of a graded component is called its
-\emph{level}.  For a positive Kac label \(a=(r,s)\), we write
-\(\ell_a=rs\) for the level of its singular vector.
-By~\cite[Lemma~2.4]{PolzerColliding2026} and
-Cramer's rule, each \(F_N\) and \(H_N\) is a rational function of
-\((c,\Delta)\) and a polynomial in \(d\), and \(H_0=1\).  For a rational
-function \(f\) of \(\Delta\) and a point \(\lambda\),
-\(\PP_{\Delta=\lambda}f\) denotes the principal part of \(f\) at \(\lambda\),
-the sum of the negative-power terms of its Laurent expansion.
-\(\Res_{\Delta=\lambda}f\) denotes the coefficient of
-\((\Delta-\lambda)^{-1}\).
-Unless \(d\) is specialized, it is an indeterminate and pole
-orders in \(\Delta\) are understood over \(\mathbb Q(c,d)\), or over
-\(\mathbb Q(b_\star,d)\) after fixing \(b=b_\star\).  We write \(\Vir_-\) for the span
-of the \(L_{-n}\), \(n\geq1\), call \(\{L_{-Y}\lvert\Delta\rangle\}\) the PBW
-(Poincar\'e--Birkhoff--Witt) basis, and \(\ord_x\) is the order at \(x=0\).
-\end{remark}
-
-\paragraph{Jantzen layers.}  The following hold at every central charge.
+We call \(\Delta\) the \emph{internal} and \(d\) the \emph{external weight}, write
+\(\Vir_-\) for the span of the \(L_{-n}\), \(n\geq1\), and denote by \(\Res\) the
+residue and by \(\ord_x\) the order at \(x=0\).  By Cramer's rule, \(F_N\) and
+\(H_N\) are rational functions of \((c,\Delta)\) and polynomials in \(d\).  For
+integers \(r,s\) the Kac weights are
+\(h_{r,s}(b)=\frac14((b+b^{-1})^2-(rb+sb^{-1})^2)\) at \(c(b)=1+6(b+b^{-1})^2\).
 
 \begin{definition}[Jantzen layers in the internal weight~{\cite[Definition~5.2]{PolzerColliding2026}}]
 \label{def:jantzen-layers}
 Fix \((c,h)\) and identify \(M(c,h+x)_N\) with \(\mathbb C^{p(N)}\) in the PBW
-basis.  For \(i\geq0\), let \(J^i_N(c,h)\) be the set of \(v\in M(c,h)_N\)
-admitting a polynomial family \(v(x)\) with \(v(0)=v\) and
-\(G_N(c,h+x)\,v(x)\in x^i\,\mathbb C[x]^{p(N)}\), and put
+basis.  For \(i\geq0\), \(J^i_N(c,h)\) is the set of \(v\in M(c,h)_N\) that
+extend to a polynomial family \(v(x)\) with \(v(0)=v\) and
+\(G_N(c,h+x)\,v(x)\in x^i\,\mathbb C[x]^{p(N)}\).  Put
 \(J^i(c,h)=\bigoplus_{N\geq0}J^i_N(c,h)\).
 \end{definition}
 
-For \(c\neq1,25\), this fixed-charge filtration agrees with the Jantzen
+For \(c\neq1,25\) this agrees with the Jantzen
 filtration of~\cite[\S5.5, (5.49)]{IoharaKoga2011}, and it is a Jantzen
-filtration along a curve in the sense of~\cite[\S4 and \S5.2]{Astashkevich1997}.
-Jantzen used the filtration by the order of vanishing of a contravariant
-form, and the identity \(\sum_{i\geq1}\dim J^i_N=\ord_x\det G_N\) of the next
-lemma, for induced representations of semisimple Lie
+filtration along a curve in the sense of~\cite[\S4 and \S5.2]{Astashkevich1997};
+the construction goes back to Jantzen's work on semisimple Lie
 algebras~\cite[\S2, Lemma~3]{Jantzen1977}.
 
-\begin{lemma}[Smith exponents and the Jantzen filtration~{\cite[Lemma~5.3]{PolzerColliding2026}}]
-\label{lem:jantzen-smith}
-Suppose \(\det G_N(c,h+x)\not\equiv0\), with local Smith exponents
-\(e_1,\ldots,e_{p(N)}\) at \(x=0\).  Then
-\(\dim J^i_N(c,h)=\#\{j:e_j\geq i\}\) (\(i\geq1\)) and
-\(\sum_{i\geq1}\dim J^i_N(c,h)=\ord_x\det G_N(c,h+x)\).
-Each \(J^i(c,h)\) is a submodule of \(M(c,h)\), and \(J^1(c,h)\) is the
-radical of the Shapovalov form.
-\end{lemma}
-
-\begin{lemma}[Jantzen forms and the top coefficient~{\cite[Lemma~5.4]{PolzerColliding2026}}]
-\label{lem:top-coefficient}
-Fix \((c,h)\).  For \(i\geq1\) and \(u,v\in J^i_N(c,h)\), choose families
-\(u(x),v(x)\) as in Definition~\ref{def:jantzen-layers} and put
-\(B^i(u,v)=[x^i]\,v(x)^{\mathsf T}G_N(c,h+x)\,u(x)\).
-\begin{enumerate}
-\item[(i)] \(B^i\) is a well-defined symmetric form, and
-\(B^i(L_{-n}u,v)=B^i(u,L_nv)\) for \(n>0\), \(u\in J^i_{N-n}(c,h)\), and
-\(v\in J^i_N(c,h)\).
-\item[(ii)] Suppose \(\det G_N(c,h+x)\not\equiv0\), and let \(k\geq1\) be
-the largest local Smith exponent at \(x=0\).  Then \(B^k\) is
-nondegenerate on \(J^k_N(c,h)\), and
-\([x^{-k}]\,G_N(c,h+x)^{-1}=\iota\,(B^k)^{-1}\iota^*\),
-where \(\iota\colon J^k_N(c,h)\hookrightarrow\mathbb C^{p(N)}\) is the
-inclusion.
-\item[(iii)] Write \(G_N(c,h+x)=G_0+xG_1+x^2G_2+O(x^3)\).  Then
-\(B^1(u,v)=v^{\mathsf T}G_1u\) for \(u,v\in J^1_N(c,h)\), and
-\(B^2(u,v)=v^{\mathsf T}(G_2u+G_1u_1)\) for \(u,v\in J^2_N(c,h)\) and every
-\(u_1\) with \(G_0u_1=-G_1u\).
-\end{enumerate}
-\end{lemma}
-
-\begin{lemma}[First crossing form on a singular submodule~{\cite[Lemma~5.6]{PolzerColliding2026}}]
-\label{lem:singular-crossing}
-Fix \(c\) and let \(\chi=P|h_0\rangle\in M(c,h_0)\) be singular of level
-\(\ell\geq1\), with \(P\in U(\Vir_-)\) held fixed as \(h\) varies.  Set
-\(\beta_\chi=\left.\frac{d}{dh}\langle h|\omega(P)P|h\rangle\right|_{h=h_0}\),
-where \(\omega(L_n)=L_{-n}\).  Then for all partitions \(Y,Y'\) of \(m\),
-\(\left.\frac{d}{dh}\langle h|\omega(P)L_YL_{-Y'}P|h\rangle\right|_{h=h_0}
-=\beta_\chi\,G_m(c,h_0+\ell)_{Y,Y'}\).
+\begin{lemma}[Jantzen layers and Jantzen forms~{\cite[Lemmas~5.3 and~5.4(i)]{PolzerColliding2026}}]
+\label{lem:jantzen-smith}\label{lem:top-coefficient}
+Each \(J^i(c,h)\) is a submodule of \(M(c,h)\), and \(J^1(c,h)\) is the radical of
+the Shapovalov form.  For \(u,v\in J^i_N(c,h)\) with families \(u(x),v(x)\) as in
+Definition~\ref{def:jantzen-layers},
+\(B^i(u,v)=[x^i]\,v(x)^{\mathsf T}G_N(c,h+x)\,u(x)\) is a well-defined symmetric
+form, the \emph{\(i\)-th Jantzen form}, and \(B^i(L_{-n}u,v)=B^i(u,L_nv)\) for
+\(n>0\).
 \end{lemma}
 
 \paragraph{Minimal-model charges.}  Let \(p,p'\geq2\) be
 coprime, let \(b_\star^2=-p'/p\), and let \(\lambda=h_{r,s}(b_\star)\) with
 \(0<r<p\) and \(0<s<p'\).  The labels \((r,s)\) and \((p-r,p'-s)\) give the
-same weight (\cite[Proposition~3.2]{PolzerColliding2026}); we choose the one with
+same weight; we choose the one with
 \(n_1:=p'r+ps<pp'\), and put \(n_0:=p'r-ps\).  Define the layer levels
 \begin{gather*}
  \ell^\pm_{2j}=j(jpp'\pm n_0)\quad(j\geq1),\\
  \ell^+_{2j+1}=(r+jp)(s+jp'),\qquad
  \ell^-_{2j+1}=((j+1)p-r)((j+1)p'-s)\quad(j\geq0),
 \end{gather*}
-put \(\ell_k:=\min(\ell^+_k,\ell^-_k)\), and define the \emph{Jantzen depth}
-at level \(N\) as
-\(j_N(\lambda):=\max(\{0\}\cup\{k\geq1:\ell_k\leq N\})\), the number of layers
-that have reached level \(N\).  Figure~\ref{fig:braided} shows the embedding
-diagram that these levels describe.
+put \(\ell_k:=\min(\ell^+_k,\ell^-_k)\), and let the \emph{Jantzen depth}
+\(j_N(\lambda)\) be the number of \(k\geq1\) with \(\ell_k\leq N\).
+Figure~\ref{fig:braided} shows the embedding diagram that these levels describe.
 
 \begin{figure}[ht]
 \centering
@@ -422,34 +407,21 @@ interior weight \(\lambda\).  A node \(\mu\) stands for the Verma submodule
 \(M(c_\star,\mu)\), and an arrow \(\mu\to\nu\) for the embedding
 \(M(c_\star,\nu)\subset M(c_\star,\mu)\).  Each node of layer \(k\) has arrows to
 both nodes of layer \(k+1\).  The two submodules of layer \(i\) span the
-Jantzen layer \(J^i(c_\star,\lambda)\) (Theorem~\ref{thm:jantzen-smith}), and
+Jantzen layer \(J^i(c_\star,\lambda)\) (Theorem~\ref{thm:top-layer}), and
 \(\max(\ell^+_k,\ell^-_k)<\ell_{k+1}\) (\cite[Section~8]{PolzerColliding2026}).}
 \label{fig:braided}
 \end{figure}
 
-\begin{theorem}[Smith layers at minimal-model charges~{\cite[Theorem~8.1]{PolzerColliding2026}}]
-\label{thm:jantzen-smith}
-In this setting, \(M(c_\star,\lambda)\) has, for every \(k\geq1\), singular
-vectors \(w^\pm_k\) of levels \(\ell^\pm_k\), and with
-\(W^\pm_k=U(\Vir_-)w^\pm_k\), one has
-\(J^i(c_\star,\lambda)=W^+_i+W^-_i\) for \(i\geq1\).  Consequently, at every
-level \(N\), the number of local Smith exponents of \(G_N(c_\star,\lambda+x)\)
-that are at least \(i\) is \(\dim(W^+_i+W^-_i)_N\).  The inverse Shapovalov
-matrix \(G_N(c_\star,\Delta)^{-1}\) has a pole of order exactly
-\(j_N(\lambda)\) at \(\Delta=\lambda\), and \(F_N(c_\star,\Delta,d)\) and
-\(H_N(c_\star,\Delta,d)\) have poles of order at most \(j_N(\lambda)\)
-there.
-\end{theorem}
-
-\begin{theorem}[Top Jantzen layer~{\cite[Theorem~8.2]{PolzerColliding2026}}]\label{thm:top-layer}
-In the setting of Theorem~\ref{thm:jantzen-smith}, put
-\(\mu^\pm_k=\lambda+\ell^\pm_k\),
-\(\gamma^\pm_k=B^k(w^\pm_k,w^\pm_k)\), and
-\(\mathcal N^\pm_k(d)=\langle w^\pm_k|V_d(1)|w^\pm_k\rangle\).
-Let \(k\geq1\) and \(\ell_k\leq N<\ell_{k+1}\).  Then \(j_N(\lambda)=k\);
-for each sign with \(\ell^\pm_k\leq N\), one has \(\gamma^\pm_k\neq0\),
-\(\det G_M(c_\star,\mu^\pm_k)\neq0\) for \(M\leq N-\ell^\pm_k\),
-\(\deg_d\mathcal N^\pm_k=2\ell^\pm_k\), and
+\begin{theorem}[Jantzen layers and the top coefficient~{\cite[Theorems~8.1 and~8.2]{PolzerColliding2026}}]
+\label{thm:jantzen-smith}\label{thm:top-layer}
+For every \(k\geq1\), \(M(c_\star,\lambda)\) has singular vectors \(w^\pm_k\) of
+levels \(\ell^\pm_k\), and \(J^k(c_\star,\lambda)\) is the sum of the submodules they
+generate.  Put \(\mu^\pm_k=\lambda+\ell^\pm_k\),
+\(\gamma^\pm_k=B^k(w^\pm_k,w^\pm_k)\) and
+\(\mathcal N^\pm_k(d)=\langle w^\pm_k|V_d(1)|w^\pm_k\rangle\).  Let
+\(\ell_k\leq N<\ell_{k+1}\).  For each sign with \(\ell^\pm_k\leq N\) one has
+\(\gamma^\pm_k\neq0\) and \(\det G_M(c_\star,\mu^\pm_k)\neq0\) for
+\(M\leq N-\ell^\pm_k\), and
 \begin{equation}\label{eq:top-layer}
  \lim_{\Delta\to\lambda}(\Delta-\lambda)^kH_N(c_\star,\Delta,d)
  =\sum_{\pm:\ \ell^\pm_k\leq N}\frac{\mathcal N^\pm_k(d)}{\gamma^\pm_k}\,
@@ -457,75 +429,60 @@ for each sign with \(\ell^\pm_k\leq N\), one has \(\gamma^\pm_k\neq0\),
 \end{equation}
 \end{theorem}
 
+Summing with the coefficients of \(\phi(q)^{-1}\) gives the same formula with
+\(F_N\) and \(F_{N-\ell^\pm_k}\) in place of \(H_N\) and \(H_{N-\ell^\pm_k}\), since
+the coefficients of level below \(\ell_k\) have poles of order less than \(k\).
+
 \paragraph{Generic residue data.}
 
 \begin{definition}[Generic residue data~{\cite[Definition~6.1]{PolzerColliding2026}}]
 \label{def:generic-residue}
-With \(c(b)\) and \(h_{r,s}(b)\) from~\cite[Definition~3.1]{PolzerColliding2026}
-and \(\Lambda^2=(b+b^{-1})^2-4d\), define
-\[
+With \(\Lambda^2=(b+b^{-1})^2-4d\), put
+\begin{align*}
  {\mathcal N}_{r,s}(b,d)
- =\prod_{\substack{1\leq k\leq2r-1\\k\ {\rm odd}}}
-  \prod_{\substack{1\leq l\leq2s-1\\l\ {\rm odd}}}
+ &=\prod_{k=1,3,\ldots,2r-1}\ \prod_{l=1,3,\ldots,2s-1}
  \frac{\Lambda^2-(kb+lb^{-1})^2}{4}\,
- \frac{\Lambda^2-(kb-lb^{-1})^2}{4},
-\]
-and \({\mathcal R}_{r,s}(b,d)={\mathcal A}_{r,s}(b){\mathcal N}_{r,s}(b,d)\),
-where
-\({\mathcal A}_{r,s}(b)=\frac12\prod_{(a,e)\in[1-r,r]\times[1-s,s]\setminus\{(0,0),(r,s)\}}(ab+eb^{-1})^{-1}\).
+ \frac{\Lambda^2-(kb-lb^{-1})^2}{4},\\
+ {\mathcal A}_{r,s}(b)&=\frac12\prod_{(a,e)}(ab+eb^{-1})^{-1},
+ \qquad {\mathcal R}_{r,s}(b,d)={\mathcal A}_{r,s}(b){\mathcal N}_{r,s}(b,d),
+\end{align*}
+where \((a,e)\) runs over \([1-r,r]\times[1-s,s]\) without \((0,0)\) and \((r,s)\).
 \end{definition}
 
-\begin{proposition}[Crossing scalar and torus norm of singular vectors~{\cite[Proposition~6.2]{PolzerColliding2026}}]
+\begin{proposition}[Normalized singular vectors~{\cite[Proposition~6.2 and Lemmas~5.6 and~6.6]{PolzerColliding2026}}]
 \label{prop:imported-normalizations}
-For positive \(r,s\) and generic \(b\), let \(\chi_{r,s}(b)\) be the
-singular vector of level \(rs\) in \(M(c(b),h_{r,s}(b))\) whose
-\(L_{-1}^{rs}\)-coefficient is \(1\); it exists and is unique by
-\cite[Propositions~5.1, 5.2 and Corollary~5.2]{IoharaKoga2011}
-(with \(t=-b^2\) in their (5.4)).  Let
-\(\beta_{\chi_{r,s}(b)}\) be its crossing scalar from
-Lemma~\ref{lem:singular-crossing}.  Then
+For positive \(r,s\) and generic \(b\) there is a unique singular vector
+\(\chi_{r,s}(b)\) of level \(rs\) in \(M(c(b),h_{r,s}(b))\) with
+\(L_{-1}^{rs}\)-coefficient \(1\).\footnote{\cite[Propositions~5.1, 5.2 and
+Corollary~5.2]{IoharaKoga2011}, with \(t=-b^2\) in their (5.4).}  Write
+\(\chi_{r,s}(b)=\mathcal X\lvert h_{r,s}(b)\rangle\) with
+\(\mathcal X\in U(\Vir_-)\), and let its \emph{crossing scalar} \(\beta_{r,s}(b)\) be
+the value at \(h=h_{r,s}(b)\) of
+\(\frac{d}{dh}\langle h|\omega(\mathcal X)\mathcal X|h\rangle\), with
+\(\mathcal X\) and \(c(b)\) held fixed as \(h\) varies.  Then
 \begin{align}
- \beta_{\chi_{r,s}(b)}&={\mathcal A}_{r,s}(b)^{-1},\label{eq:crossing-normalization}\\
+ \beta_{r,s}(b)&={\mathcal A}_{r,s}(b)^{-1},\label{eq:crossing-normalization}\\
  \langle\chi_{r,s}(b)|V_d(1)|\chi_{r,s}(b)\rangle&={\mathcal N}_{r,s}(b,d).\label{eq:fusion-normalization}
 \end{align}
-The identities specialize wherever the normalized singular vector is regular.
+At every \(b_\star\in\mathbb C^\times\) the vector \(\chi_{r,s}(b)\) is regular,
+its value is a singular vector of level \(rs\) with \(L_{-1}^{rs}\)-coefficient
+\(1\), and~\eqref{eq:fusion-normalization} holds;
+\eqref{eq:crossing-normalization} holds where \({\mathcal A}_{r,s}\) is regular.
 \end{proposition}
 
-\begin{lemma}[Distinct weights and no shifted self-poles away from
-rational \(b^2\)~{\cite[Lemma~6.3]{PolzerColliding2026}}]
-\label{lem:no-generic-shifted-pole}
-For positive labels \((r,s)\) and \((u,v)\), \(h_{r,s}(b)+rs-h_{u,v}(b)\)
-is not the zero rational function of \(b\), nor is
-\(h_{r,s}(b)-h_{u,v}(b)\) when \((r,s)\neq(u,v)\).  If
-\(b_\star\in\mathbb C^\times\) and \(b_\star^2\notin\mathbb Q\), then
-neither function vanishes at \(b_\star\), and every
-\({\mathcal A}_{r,s}\) is regular and nonzero at \(b_\star\).
-\end{lemma}
-
-\begin{proposition}[Generic eta-reduced recursion~{\cite[Proposition~6.4]{PolzerColliding2026}}]
+\begin{proposition}[Generic recursion~{\cite[Lemma~6.3 and Proposition~6.4]{PolzerColliding2026}}]
 \label{prop:generic-recursion}
-Fix \(N\geq1\).  For all \(b\) outside a finite set of algebraic values,
+Let \(N\geq1\).  For all \(b\) outside a finite set of algebraic values,
 \[
  H_N(c(b),\Delta,d)
- =\sum_{\substack{a=(r,s)\in\mathbb Z_{>0}^2\\ \ell_a=rs\leq N}}
+ =\sum_{r,s\geq1,\ rs\leq N}
  \frac{{\mathcal R}_{r,s}(b,d)}{\Delta-h_{r,s}(b)}\,
- H_{N-\ell_a}\bigl(c(b),h_{r,s}(b)+rs,d\bigr)
+ H_{N-rs}\bigl(c(b),h_{r,s}(b)+rs,d\bigr)
 \]
-as an identity of rational functions of \(\Delta\), polynomial in
-\(d\).
+as rational functions of \(\Delta\) and polynomials in \(d\).  For these \(b\) the
+weights \(h_{r,s}(b)\), \(rs\leq N\), are pairwise distinct, and none of them is of
+the form \(h_{u,v}(b)+uv\) with \(uv\leq N\).
 \end{proposition}
-
-\begin{lemma}[Regular normalized singular vectors~{\cite[Lemma~6.6]{PolzerColliding2026}}]
-\label{lem:regular-everywhere}
-For every positive label \((r,s)\) and every \(b_\star\in\mathbb C^\times\),
-the normalized singular vector \(\chi_{r,s}(b)\) of
-Proposition~\ref{prop:imported-normalizations} is regular at \(b_\star\),
-and its value is a singular vector of level \(rs\) in
-\(M(c_\star,h_{r,s}(b_\star))\) with \(L_{-1}^{rs}\)-coefficient \(1\).
-Hence \eqref{eq:fusion-normalization} holds at \(b_\star\), and so does
-\eqref{eq:crossing-normalization} when \({\mathcal A}_{r,s}\) is regular
-there.
-\end{lemma}
 
 \section{Two-weight Ward identities and braided orbits}\label{sec:setup}
 
@@ -669,8 +626,7 @@ in~\eqref{eq:P-RS-roots}.
 By \cite[Theorem~3.1]{Astashkevich1997}, the normalized singular vector has
 PBW coefficients polynomial in \((c,h)\); see also
 \cite[Propositions~5.1--5.2 and Corollary~5.2]{IoharaKoga2011},
-Proposition~\ref{prop:imported-normalizations} and
-Lemma~\ref{lem:regular-everywhere}.  Substituting the Laurent expressions of
+Proposition~\ref{prop:imported-normalizations}.  Substituting the Laurent expressions of
 \(c(b)\) and \(h_{R,S}(b)\) in \(T=b^2\) gives Laurent polynomials in \(T\).
 Their coefficients are rational: the normalized singular-vector equations
 have coefficients in \(\mathbb Q(T)\) and a unique solution, so the PBW
@@ -795,8 +751,7 @@ proving \eqref{eq:RS-small}.  For the normalized singular vector, Proposition~\r
 gives
 \(\gamma_{R,S}(b)^{-1}=\mathcal{A}_{R,S}(b)
 =\frac{1}{2}\prod_{(a,e)\in[1-R,R]\times[1-S,S]\setminus\{(0,0),(R,S)\}}(ab+eb^{-1})^{-1}\),
-and Lemma~\ref{lem:regular-everywhere} gives its specialization at
-\(b_\star\).  By \eqref{eq:RS-small}, no factor has
+and the identity specializes to \(b_\star\) where \(\mathcal A_{R,S}\) is regular.  By \eqref{eq:RS-small}, no factor has
 \((a,e)=(qp,qp')\) with \(q\neq0\).  Hence every factor is nonzero at
 \(b_\star\), and \(\gamma_{R,S}(b_\star)\neq0\).
 
@@ -922,7 +877,7 @@ the nonzero singular vector.  In~\eqref{eq:box-formula} below, the
 \(\Delta\)-derivatives are taken with the PBW coefficients of \(\chi_{R,S}(b)\)
 held fixed, so that \(\chi_{R,S}(b)\) is regarded as a vector of
 \(M(c(b),\Delta)\) for \(\Delta\) near \(h_{R,S}(b)\), as in
-Lemma~\ref{lem:singular-crossing}.  Let
+Proposition~\ref{prop:imported-normalizations}.  Let
 \(\mathrm{Rect}_{R,S}=\{(a,e)\in\mathbb Z^2:1-R\leq a\leq R,\ 1-S\leq e\leq S\}\).
 Then
 \begin{equation}\label{eq:box-formula}
@@ -1313,7 +1268,7 @@ with the recursion multiplier
 \(\mathcal{R}_{R,S}=\mathcal{A}_{R,S}\mathcal{N}_{R,S}\)
 (Definition~\ref{def:generic-residue}).  The shifted coefficient
 \(H_{M-RS}(c(b),h_{R,S}(b)+RS,d(b))\) is finite for generic \(b\) by
-Lemma~\ref{lem:no-generic-shifted-pole}.  The explicit product for
+Proposition~\ref{prop:generic-recursion}.  The explicit product for
 \(\mathcal{N}_{R,S}(b,d)\) vanishes at \(d=h_{u,\pm v}(b)\) for all odd
 \(1\leq u\leq 2R-1\) and \(1\leq v\leq 2S-1\).  Hence, whenever \(R\geq k+1\)
 and \(S\geq m+1\), the multiplier \(\mathcal{R}_{R,S}(b,d(b))\) vanishes
@@ -2173,12 +2128,15 @@ from~\eqref{eq:gen-rocha-caridi} agree with all three closed forms for
 The results concern the interior Kac weights of minimal models and the
 insertion weights in the fusion set, with the reflected set for the
 regularity statement of Theorem~\ref{thm:descent-regularity}.  Traces at the
-boundary weights of Class \(R^+\), whose Jantzen filtrations are given
+boundary weights (momentum divisible by exactly one of \(p\) and \(p'\)), whose Jantzen filtrations are given
 by~\cite[Theorem~6.3(ii)--(iv) and (6.4)]{IoharaKoga2011}, are not treated
 here, and neither are irreducible minimal-model sphere four-point blocks.
 The trace coefficients are computed through the confluence formula for Verma
 blocks~\cite[Theorem~7.3]{PolzerColliding2026}, which
 expands the generic recursion in \(b-b_\star\).
+The Gamma product \(\Psi^\star\) comes out of the first-layer ratios.  We have not
+compared it with the normalizations of screened vertex operators in Felder's
+complex.
 
 \section*{AI-use disclosure}
 
@@ -2313,7 +2271,7 @@ JHEP \textbf{12} (2009) 038,
 L.~P.~Polzer,
 \emph{Colliding poles of Virasoro conformal blocks at rational central
 charge},
-companion manuscript, version of November 29, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
+companion manuscript, version of November 30, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
 
 \bibitem[RC85]{RochaCaridi1985}
 A.~Rocha-Caridi,

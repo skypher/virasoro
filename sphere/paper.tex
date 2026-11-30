@@ -70,7 +70,7 @@ Virasoro blocks}
 \author{Leslie P. Polzer}
 \newcommand{\authoraffiliation}{Independent Researcher}
 \newcommand{\authoremail}{polzer@fastmail.com}
-\date{November 29, 2026}
+\date{November 30, 2026}
 
 \makeatletter
 \renewcommand{\section}{%
@@ -916,24 +916,10 @@ being a finite linear combination of columns of \(M_2\).  The function
 \(\operatorname{Re}\sqrt{1-p}>0\), so Cauchy's inequality gives
 \(|B_{m,n}|\leq C_\rho\rho^{-m-n}\) for every \(0<\rho<1\).  The formal series
 \(\det(I-M(z)^2)^{-1/2}=\exp(\frac12\sum_{k\geq1}\frac1k\Tr(M(z)^{2k}))\) is
-therefore well defined coefficientwise.  Let \(\widetilde M(z)_{m,n}=z^{(m+n)/2}B_{m,n}/\sqrt{mn}\) be the
-symmetrized matrix.  For sufficiently small \(|z|\) the formal series equals
-\(\det_F(I-\widetilde M(z)^2)^{-1/2}\), with the branch equal to \(1\) at
-\(z=0\), where \(\det_F\) is the trace-class Fredholm determinant.  Indeed,
-with \(s_m=z^{m/2}m^{-1/2}\) one has
-\(M(z)_{m,n}=s_m\widetilde M(z)_{m,n}s_n^{-1}\), so in every cyclic product
-\(M(z)_{m_1m_2}M(z)_{m_2m_3}\cdots M(z)_{m_{2k}m_1}\) the factors \(s_{m_i}\)
-cancel, and \(\Tr M(z)^{2k}=\Tr\widetilde M(z)^{2k}\) coefficientwise in
-\(z\); each coefficient involves only finitely many cycles, since a cycle
-has \(z\)-order \(m_1+\dots+m_{2k}\).  (The diagonal matrix
-\(\mathrm{diag}(s_m)^{-1}\) is unbounded on \(\ell^2\) for \(0<|z|<1\), so the
-similarity is used only in this termwise form.)  For small \(|z|\) the
-entries of \(\widetilde M(z)\) are bounded by \(C_\rho(|z|^{1/2}/\rho)^{m+n}\).
-Their absolute sum is then bounded by a geometric double series that tends to
-\(0\) with \(z\), so \(\widetilde M(z)\) is trace class with trace norm less
-than \(1\), and
-\(\log\det_F(I-\widetilde M(z)^2)=-\sum_{k\geq1}\frac1k\Tr\widetilde M(z)^{2k}\)
-is analytic in \(z\) and vanishes at \(z=0\).
+well defined coefficientwise, because the cyclic product
+\(M(z)_{m_1m_2}M(z)_{m_2m_3}\cdots M(z)_{m_{2k}m_1}\) has \(z\)-order
+\(m_1+\dots+m_{2k}\), so that each coefficient involves only finitely many of
+them.
 
 Fix \(x_2\) with \(0<|x_2|<1\), and define the formal power series in \(z\),
 \(W(x_1,x_2):=\frac{1}{(x_1-x_2)^2}+W_{\mathrm{no}}(x_1,x_2)\), where
@@ -1508,7 +1494,7 @@ JHEP \textbf{08} (2015) 088,
 L.~P.~Polzer,
 \emph{Colliding poles of Virasoro conformal blocks at rational central
 charge},
-companion manuscript, version of November 29, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
+companion manuscript, version of November 30, 2026, in \href{https://github.com/skypher/virasoro}{github.com/skypher/virasoro}.
 
 \bibitem[Rib26]{Ribault2026}
 S.~Ribault,

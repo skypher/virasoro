@@ -13,9 +13,9 @@ def auxnums(f):
 def envs(f):
     s = open(f).read(); out = []
     for m in re.finditer(r'\\begin\{(theorem|lemma|proposition|corollary|definition)\}(\[[^\]]*\])?(.*?)\\end\{\1\}', s, re.S):
-        lab = re.search(r'\\label\{([^}]*)\}', m.group(0))
-        if lab:
-            out.append((m.group(1), lab.group(1)))
+        labs = re.findall(r'\\label\{((?:thm|lem|prop|cor|def):[^}]*)\}', m.group(0))
+        for lab in labs:    # traces Section 2 puts two labels on a merged statement
+            out.append((m.group(1), lab))
     return out
 
 def ns_at(s, pos):
@@ -105,6 +105,21 @@ HEAD = ["# Paper results and their Lean statements (papers as of 2026-11-26)", "
         "(statement unchanged).  `irreducible/paper.tex` writes `t = b²` as `T` (and `t⋆`, `t₀` as `T⋆`,",
         "`T₀`) and the momenta `2ϖ_{R,±S}` as `Λ_{R,±S}` (Theorem 4.2, Proposition 6.1 and their proofs).",
         "No statement, definition or number changed; the Lean docstrings keep the old names.",
+        "On 2026-11-30: `paper.tex` proves Theorem 7.3, Lemmas 7.8 and 7.11 and Theorem 12.6 by a contour",
+        "integral around a small circle.  Lemma 7.4 (coefficientwise pole support of a collision germ) is no",
+        "longer used and is gone from the paper; its number is now Remark 7.4.  The Lean proofs of these results",
+        "stay algebraic (Laurent series in `t` and uniqueness of partial fractions); the Lean theorem for the former",
+        "Lemma 7.4, `Virasoro.lem_collision_pole_support` (Virasoro/Proofs/Sec7Pole.lean), is kept.  No other",
+        "statement, definition or number changed.  Notation: the classes of nodes in Section 8.1 are",
+        "parities and the class centres are centres; `P^{(1)}_M`, `P^{(2)}_M` are `Ĥ^{(1)}_M`, `Ĥ^{(2)}_M`",
+        "(Proposition 9.2, Appendix A), `P_N(d)` is `A⋆_{λ,k,N}(d)` (Proposition 9.3, Appendix B), `R_M` is `F̂_M`",
+        "and the indices `p_1, p_2, q_1, q_2` of its proof are `p̄_1, p̄_2, q̄_1, q̄_2` (Lemma A.3), `B_M` is",
+        "`Q_M` (Lemma A.2), `P_χ(d)` is `𝒩_χ(d)` (Lemma 5.5), `B_g` is `Box_g` (Proposition 9.1).",
+        "`irreducible/paper.tex`, Section 2, quotes only what is used, in merged statements: Lemma 2.4 is Lemma",
+        "5.3 (submodules, radical) and Lemma 5.4(i) of `paper.tex`, Theorem 2.5 is Theorems 8.1 and 8.2,",
+        "Proposition 2.7 is Proposition 6.2 with the crossing scalar of Lemma 5.6 and the regularity of Lemma",
+        "6.6, and Proposition 2.8 is Proposition 6.4 with the distinctness of Lemma 6.3; the Lean statements",
+        "listed for them are the full ones.",
         'Theorems A, B and C of the introduction of `paper.tex` restate Theorems 7.3 and 12.6, Theorem 7.14',
         'with Corollary 7.15, and Theorems 8.1, 8.2, 13.1, 13.3 to 13.5 with Corollary 9.4; their Lean',
         'statements are those of the restated results, listed below.',

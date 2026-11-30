@@ -33,6 +33,7 @@ audit-irreducible:
 pdf:
 	pdflatex -interaction=nonstopmode -halt-on-error paper.tex
 	pdflatex -interaction=nonstopmode -halt-on-error paper.tex
+	pdflatex -interaction=nonstopmode -halt-on-error paper.tex
 	$(MAKE) -C sphere pdf
 	$(MAKE) -C irreducible pdf
 

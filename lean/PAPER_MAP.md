@@ -51,6 +51,21 @@ writes Zamolodchikov's elliptic coefficients `H_N` and series `H` as `H^{sph}_N`
 (statement unchanged).  `irreducible/paper.tex` writes `t = b²` as `T` (and `t⋆`, `t₀` as `T⋆`,
 `T₀`) and the momenta `2ϖ_{R,±S}` as `Λ_{R,±S}` (Theorem 4.2, Proposition 6.1 and their proofs).
 No statement, definition or number changed; the Lean docstrings keep the old names.
+On 2026-11-30: `paper.tex` proves Theorem 7.3, Lemmas 7.8 and 7.11 and Theorem 12.6 by a contour
+integral around a small circle.  Lemma 7.4 (coefficientwise pole support of a collision germ) is no
+longer used and is gone from the paper; its number is now Remark 7.4.  The Lean proofs of these results
+stay algebraic (Laurent series in `t` and uniqueness of partial fractions); the Lean theorem for the former
+Lemma 7.4, `Virasoro.lem_collision_pole_support` (Virasoro/Proofs/Sec7Pole.lean), is kept.  No other
+statement, definition or number changed.  Notation: the classes of nodes in Section 8.1 are
+parities and the class centres are centres; `P^{(1)}_M`, `P^{(2)}_M` are `Ĥ^{(1)}_M`, `Ĥ^{(2)}_M`
+(Proposition 9.2, Appendix A), `P_N(d)` is `A⋆_{λ,k,N}(d)` (Proposition 9.3, Appendix B), `R_M` is `F̂_M`
+and the indices `p_1, p_2, q_1, q_2` of its proof are `p̄_1, p̄_2, q̄_1, q̄_2` (Lemma A.3), `B_M` is
+`Q_M` (Lemma A.2), `P_χ(d)` is `𝒩_χ(d)` (Lemma 5.5), `B_g` is `Box_g` (Proposition 9.1).
+`irreducible/paper.tex`, Section 2, quotes only what is used, in merged statements: Lemma 2.4 is Lemma
+5.3 (submodules, radical) and Lemma 5.4(i) of `paper.tex`, Theorem 2.5 is Theorems 8.1 and 8.2,
+Proposition 2.7 is Proposition 6.2 with the crossing scalar of Lemma 5.6 and the regularity of Lemma
+6.6, and Proposition 2.8 is Proposition 6.4 with the distinctness of Lemma 6.3; the Lean statements
+listed for them are the full ones.
 Theorems A, B and C of the introduction of `paper.tex` restate Theorems 7.3 and 12.6, Theorem 7.14
 with Corollary 7.15, and Theorems 8.1, 8.2, 13.1, 13.3 to 13.5 with Corollary 9.4; their Lean
 statements are those of the restated results, listed below.
@@ -98,7 +113,6 @@ statements are those of the restated results, listed below.
 | Definition 7.1 | `def:shifted-laurent` | definitions: Shifted.lean | — |
 | Definition 7.2 | `def:collision-moments` | definitions: `AtildeC`, `MhatC` (Shifted.lean, Statements/Sec4.lean) | — |
 | Theorem 7.3 | `thm:general-confluence` | `Stmt_thm_general_confluence_rev25` | `Virasoro.thm_general_confluence_rev25_of_cited` (Virasoro/Proofs/Rev20261125.lean) |
-| Lemma 7.4 | `lem:collision-pole-support` | `Stmt_lem_collision_pole_support` | `Virasoro.lem_collision_pole_support` (Virasoro/Proofs/Sec7Pole.lean) |
 | Lemma 7.5 | `lem:shifted-valuation-bound` | `Stmt_lem_shifted_valuation_bound` | `Virasoro.lem_shifted_valuation_bound` (Virasoro/Proofs/Sec7Val.lean) |
 | Corollary 7.6 | `cor:pole-bound` | `Stmt_cor_pole_bound` | `Virasoro.cor_pole_bound_of_cited` (Virasoro/Proofs/Rev20261125.lean) |
 | Lemma 7.7 | `lem:precision-budget` | `Stmt_lem_precision_budget` | `Virasoro.lem_precision_budget` (Virasoro/Proofs/Sec7Val.lean) |
@@ -150,19 +164,16 @@ statements are those of the restated results, listed below.
 
 | Paper | Label | Lean statement | Labelled theorem (file) |
 |---|---|---|---|
-| Definition 2.2 | `def:matrices` | `Stmt_def_matrices` | `Virasoro.def_matrices` (Virasoro/Proofs/DefMatrices.lean) |
-| Definition 2.3 | `def:eta-reduced` | definitions: `Hrat`, `HN` (Block.lean, Statements/Prelude.lean) | — |
-| Definition 2.5 | `def:jantzen-layers` | definitions: Jantzen.lean, JantzenForm.lean | — |
-| Lemma 2.6 | `lem:jantzen-smith` | `Stmt_lem_jantzen_smith` | `Virasoro.lem_jantzen_smith` (Virasoro/Proofs/JantzenSub.lean) |
-| Lemma 2.7 | `lem:top-coefficient` | `Stmt_lem_top_coefficient` | `Virasoro.lem_top_coefficient` (Virasoro/Proofs/Sec5TopCoeff.lean) |
-| Lemma 2.8 | `lem:singular-crossing` | `Stmt_lem_singular_crossing` | `Virasoro.lem_singular_crossing` (Virasoro/Proofs/Crossing.lean) |
-| Theorem 2.9 | `thm:jantzen-smith` | `Stmt_thm_jantzen_smith` | `Virasoro.thm_jantzen_smith` (Virasoro/Proofs/Sec5Jantzen.lean) |
-| Theorem 2.10 | `thm:top-layer` | `Stmt_thm_top_layer` | `Virasoro.thm_top_layer_of_cited` (Virasoro/Proofs/Sec5TopLayerFinal.lean) |
-| Definition 2.11 | `def:generic-residue` | definitions: `genA`, `genP`, `genR` (Residue.lean) | — |
-| Proposition 2.12 | `prop:imported-normalizations` | `Stmt_prop_imported_normalizations` | `Virasoro.prop_imported_normalizations` (Virasoro/Proofs/Sec6Norm.lean) |
-| Lemma 2.13 | `lem:no-generic-shifted-pole` | `Stmt_lem_no_generic_shifted_pole` | `Virasoro.lem_no_generic_shifted_pole` (Virasoro/Proofs/Sec6Kac.lean) |
-| Proposition 2.14 | `prop:generic-recursion` | `Stmt_prop_generic_recursion` | `Virasoro.prop_generic_recursion` (Virasoro/Proofs/Sec6Final.lean) |
-| Lemma 2.15 | `lem:regular-everywhere` | `Stmt_lem_regular_everywhere` | `Virasoro.lem_regular_everywhere_of_cited` (Virasoro/Proofs/Sec6Regular.lean) |
+| Definition 2.1 | `def:matrices` | `Stmt_def_matrices` | `Virasoro.def_matrices` (Virasoro/Proofs/DefMatrices.lean) |
+| Definition 2.2 | `def:eta-reduced` | definitions: `Hrat`, `HN` (Block.lean, Statements/Prelude.lean) | — |
+| Definition 2.3 | `def:jantzen-layers` | definitions: Jantzen.lean, JantzenForm.lean | — |
+| Lemma 2.4 | `lem:jantzen-smith` | `Stmt_lem_jantzen_smith` | `Virasoro.lem_jantzen_smith` (Virasoro/Proofs/JantzenSub.lean) |
+| Lemma 2.4 | `lem:top-coefficient` | `Stmt_lem_top_coefficient` | `Virasoro.lem_top_coefficient` (Virasoro/Proofs/Sec5TopCoeff.lean) |
+| Theorem 2.5 | `thm:jantzen-smith` | `Stmt_thm_jantzen_smith` | `Virasoro.thm_jantzen_smith` (Virasoro/Proofs/Sec5Jantzen.lean) |
+| Theorem 2.5 | `thm:top-layer` | `Stmt_thm_top_layer` | `Virasoro.thm_top_layer_of_cited` (Virasoro/Proofs/Sec5TopLayerFinal.lean) |
+| Definition 2.6 | `def:generic-residue` | definitions: `genA`, `genP`, `genR` (Residue.lean) | — |
+| Proposition 2.7 | `prop:imported-normalizations` | `Stmt_prop_imported_normalizations` | `Virasoro.prop_imported_normalizations` (Virasoro/Proofs/Sec6Norm.lean) |
+| Proposition 2.8 | `prop:generic-recursion` | `Stmt_prop_generic_recursion` | `Virasoro.prop_generic_recursion` (Virasoro/Proofs/Sec6Final.lean) |
 | Lemma 3.1 | `lem:two-weight-ward` | `Stmt_lem_two_weight_ward` | `Virasoro.lem_two_weight_ward_of_cited` (Virasoro/Proofs/P2Sec10Ward.lean) |
 | Proposition 3.2 | `prop:fusion-poly` | `Stmt_prop_fusion_poly` | `Virasoro.prop_fusion_poly_of_cited` (Virasoro/Proofs/P2Sec10FusionPoly.lean) |
 | Lemma 3.3 | `lem:bgg-arrows` | `Stmt_lem_bgg_arrows` | `Virasoro.lem_bgg_arrows_of_cited` (Virasoro/Proofs/P2Sec10Arrows.lean) |
